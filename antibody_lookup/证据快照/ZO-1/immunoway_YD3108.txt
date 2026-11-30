@@ -1,0 +1,257 @@
+联系我们
+
+400-8787-807
+
+积分商城
+登录/注册
+快速订购
+ 加入购物车
+产品
+抗体
+一抗
+二抗
+精品
+兔多克隆抗体
+精品
+小鼠单克隆抗体
+重组
+兔单克隆抗体
+磷酸化抗体
+甲基化抗体
+乙酰化抗体
+瓜氨酸化抗体
+泛修饰性抗体
+乳酸化抗体
+泛素化抗体
+流式细胞术抗体
+纳米抗体
+hot
+IHC抗体/即用型
+直标一抗
+同型对照抗体
+内参抗体
+标签抗体
+Polymer酶标二抗
+hot
+IP专用二抗
+抗体套装
+试剂盒
+mIHC/mIF检测试剂盒
+IHC抗体试剂盒
+Sandwich ELISA试剂盒
+Cell Based ELISA试剂盒
+免疫组化试剂盒
+实验试剂
+Western Blot实验试剂
+IHC辅助试剂
+IF辅助试剂
+mIHC/mIF辅助试剂
+实验佐剂
+阳性对照
+重组蛋白
+真核重组蛋白
+原核重组蛋白
+研究领域
+癌症
+免疫学
+心血管
+细胞生物学
+表观遗传学
+干细胞
+代谢
+神经科学
+微生物学
+发育生物学
+信号通路
+查看所有细胞信号转导通路
+定制服务
+抗体定制服务
+病理检测服务
+蛋白免疫功能服务
+蛋白表达服务
+激光切割服务
+支持信息
+实验Protocols
+Western Blot
+IHC
+IF/ICC
+IP
+实验疑难解答
+Western Blot疑难排除
+IHC疑难排除
+IF/ICC疑难排除
+ELISA 疑难排除
+其他常见问题
+网站资源
+基因&蛋白信息库
+文献检索科学网站
+视频与学术研讨会
+实验教学视频
+学术会议
+宣传资料
+产品/专题刊物
+文献中心
+公司简介
+关于我们
+加入我们
+合作伙伴
+联系我们
+我的购物车
+Chinese
+Chinese
+English
+双十一购物狂欢：抗体买一送一！
+双十一购物狂欢：抗体买一送一！
+双十一购物狂欢：抗体买一送一！
+产品
+研究领域
+信号通路
+定制服务
+支持信息
+公司简介
+All Products
+Primary Antibodies
+Secondary Antibodies
+Proteins
+Sandwich ELISA Kits
+IHC reagents
+WB reagents
+
+相关搜索记录
+
+清除记录
+
+搜索建议
+
+首页
+>
+Products
+>
+Proteins
+>
+ZO-1 recombinant protein
+
+Go Back
+
+ZO-1 recombinant protein
+
+-YD3108
+
+说明书
+
+SDS
+
+FAQ
+
+主要信息
+详细信息
+抗原&靶点信息
+信号通路
+详细信息
+组成
+Phosphate-buffered solution
+来源
+Mammalian cells
+纯度
+>90% as determined by SDS-PAGE
+储存
+-15°C to -25°C/1 year (Avoid freeze / thaw cycles)
+抗原&靶点信息
+序列:
+Amino acid:1551-1748,with rabbit FC tag.
+基因名称:
+ZO-1
+蛋白名称:
+Tight junction protein ZO-1 (Tight junction protein 1) (Zona occludens protein 1) (Zonula occludens protein 1)
+数据库链接:
+Organism	基因 ID	SwissProt
+Human	7082;	Q07157;
+背景:
+This gene encodes a protein located on a cytoplasmic membrane surface of intercellular tight junctions. The encoded protein may be involved in signal transduction at cell-cell junctions. Alternative splicing of this gene results in multiple transcript variants. [provided by RefSeq , Jul 2014] ,
+展开内容
+功能:
+Domain:The second PDZ domain mediates interaction with GJA12. ,Function:The N-terminal may be involved in transducing a signal required for tight junction assembly , while the C-terminal may have specific properties of tight junctions. The alpha domain might be involved in stabilizing junctions. ,PTM:Phosphorylated. ,similarity:Belongs to the MAGUK family. ,similarity:Contains 1 guanylate kinase-like domain. ,similarity:Contains 1 PDZ (DHR) domain. ,similarity:Contains 1 SH3 domain. ,similarity:Contains 1 ZU5 domain. ,similarity:Contains 3 PDZ (DHR) domains. ,subcellular location:Movement of ZO-1 from the cytoplasm to membrane is an early event occurring concurrently with cell-cell contact. ,subunit:Interacts with HSPA4 and KIRREL1 (By similarity) . Homodimer , and heterodimer with TJP2/ZO-2 and TJP3/ZO-3. Interacts with occludin , claudins , CGN/cingulin , CXADR , GJA12 , GJD3 and UBN1. ,tissue specificity:The alpha-containing isoform is found in most epithelial cell junctions. The short isoform is found both in endothelial cells and the highly specialized epithelial junctions of renal glomeruli and Sertoli cells of the seminiferous tubules. ,
+展开内容
+细胞定位:
+Cell membrane ; Peripheral membrane protein ; Cytoplasmic side . Cell junction , tight junction . Cell junction . Cell junction , gap junction. Cell projection , podosome . Moves from the cytoplasm to the cell membrane concurrently with cell-cell contact (PubMed:7798316) . At podosomal sites , is predominantly localized in the ring structure surrounding the actin core (PubMed:20930113) . Colocalizes with SPEF1 at sites of cell-cell contact in intestinal epithelial cells (PubMed:31473225) . .
+展开内容
+组织表达:
+The alpha-containing isoform is found in most epithelial cell junctions. The short isoform is found both in endothelial cells and the highly specialized epithelial junctions of renal glomeruli and Sertoli cells of the seminiferous tubules.
+信号通路
+Cellular Processes >> Cellular community - eukaryotes >> Adherens junction
+Cellular Processes >> Cellular community - eukaryotes >> Tight junction
+Cellular Processes >> Cellular community - eukaryotes >> Gap junction
+货号: YD3108
+规格
+价格
+货期
+数量
+500μg
+￥6780
+现货
+
+0
+
+50μg
+￥1360
+现货
+
+0
+
+5μg
+￥260
+现货
+
+0
+
+加入购物车
+
+收藏
+
+定制服务咨询
+Recently Viewed Products
+Clear all
+产品
+一抗
+二抗
+磷酸化抗体
+乙酰化抗体
+瓜氨酸化抗体
+纳米抗体
+hot
+IHC抗体/即用型
+直标一抗
+mIHC/mIF检测试剂盒
+Sandwich ELISA试剂盒
+定制服务
+抗体定制服务
+病理检测服务
+蛋白免疫功能服务
+蛋白表达服务
+激光切割服务
+支持信息
+实验Protocols
+实验疑难解答
+网站资源
+视频与学术研讨会
+宣传资料
+公司简介
+关于我们
+加入我们
+合作伙伴
+联系我们
+
+We believe that every breakthrough in life sciences is the result of collaborative efforts.. Our mission is to empower the scientific community to advance the frontiers of knowledge, accelerate the pace of research, and ultimately contribute to the progress of human health and well-being.
+
+微信公众号
+
+丁香通
+
+小红书
+
+Copyright © 2024 Immunoway Biotechnology Co., LTD. All rights reserved Xiang ICP 苏ICP备15021248号-3
+|
+隐私政策
+|
+使用条款
+×

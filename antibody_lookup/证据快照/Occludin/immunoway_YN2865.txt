@@ -1,0 +1,433 @@
+联系我们
+
+400-8787-807
+
+积分商城
+登录/注册
+快速订购
+ 加入购物车
+产品
+抗体
+一抗
+二抗
+精品
+兔多克隆抗体
+精品
+小鼠单克隆抗体
+重组
+兔单克隆抗体
+磷酸化抗体
+甲基化抗体
+乙酰化抗体
+瓜氨酸化抗体
+泛修饰性抗体
+乳酸化抗体
+泛素化抗体
+流式细胞术抗体
+纳米抗体
+hot
+IHC抗体/即用型
+直标一抗
+同型对照抗体
+内参抗体
+标签抗体
+Polymer酶标二抗
+hot
+IP专用二抗
+抗体套装
+试剂盒
+mIHC/mIF检测试剂盒
+IHC抗体试剂盒
+Sandwich ELISA试剂盒
+Cell Based ELISA试剂盒
+免疫组化试剂盒
+实验试剂
+Western Blot实验试剂
+IHC辅助试剂
+IF辅助试剂
+mIHC/mIF辅助试剂
+实验佐剂
+阳性对照
+重组蛋白
+真核重组蛋白
+原核重组蛋白
+研究领域
+癌症
+免疫学
+心血管
+细胞生物学
+表观遗传学
+干细胞
+代谢
+神经科学
+微生物学
+发育生物学
+信号通路
+查看所有细胞信号转导通路
+定制服务
+抗体定制服务
+病理检测服务
+蛋白免疫功能服务
+蛋白表达服务
+激光切割服务
+支持信息
+实验Protocols
+Western Blot
+IHC
+IF/ICC
+IP
+实验疑难解答
+Western Blot疑难排除
+IHC疑难排除
+IF/ICC疑难排除
+ELISA 疑难排除
+其他常见问题
+网站资源
+基因&蛋白信息库
+文献检索科学网站
+视频与学术研讨会
+实验教学视频
+学术会议
+宣传资料
+产品/专题刊物
+文献中心
+公司简介
+关于我们
+加入我们
+合作伙伴
+联系我们
+我的购物车
+Chinese
+Chinese
+English
+双十一购物狂欢：抗体买一送一！
+双十一购物狂欢：抗体买一送一！
+双十一购物狂欢：抗体买一送一！
+产品
+研究领域
+信号通路
+定制服务
+支持信息
+公司简介
+All Products
+Primary Antibodies
+Secondary Antibodies
+Proteins
+Sandwich ELISA Kits
+IHC reagents
+WB reagents
+
+相关搜索记录
+
+清除记录
+
+搜索建议
+
+首页
+>
+Products
+>
+Primary Antibodies
+>
+OCLN Rabbit pAb
+
+Go Back
+
+OCLN Rabbit pAb
+
+-YN2865
+
+文献引用（4）
+
+说明书
+
+SDS
+
+FAQ
+
+主要信息
+Target
+
+OCLN
+
+Host Species
+
+Rabbit
+
+Reactivity
+
+Human, Mouse, Rat
+
+Applications
+
+WB, IF, ELISA
+
+MW
+
+57kD (Observed)
+
+Conjugate/Modification
+
+Unmodified
+
+详细信息
+相关产品
+抗原&靶点信息
+信号通路
+文献引用(4)
+详细信息
+推荐稀释比
+WB 1:500-2000; IF 1:100-300; ELISA 1:5000-20000; Not yet tested in other applications.
+组成
+Liquid in PBS containing 50% glycerol, 0.5% BSA and 0.02% sodium azide.
+特异性
+OCLN Polyclonal Antibody detects endogenous levels of protein.
+纯化工艺
+The antibody was affinity-purified from rabbit antiserum by affinity-chromatography using epitope-specific immunogen.
+储存
+-15°C to -25°C/1 year (Do not lower than -25°C)
+浓度
+1 mg/ml
+实测条带
+57kD
+修饰
+Unmodified
+克隆性
+Polyclonal
+同种型
+IgG
+相关产品
+Secondary Antibodies
+Goat Anti Mouse IgG(H+L) (HRP)
+RS0001
+
+预览→
+
+Secondary Antibodies
+Goat Anti Rabbit IgG(H+L) (HRP)
+RS0002
+
+预览→
+
+Primary Antibodies
+β-actin (PTR2364) Mouse mAb
+YM3028
+
+预览→
+
+Primary Antibodies
+GAPDH (PTR2304) Mouse mAb
+YM3029
+
+预览→
+
+抗原&靶点信息
+免疫原:
+Synthesized peptide derived from part region of human protein. AA350-400. AA range:166-266
+特异性:
+OCLN Polyclonal Antibody detects endogenous levels of protein.
+基因名称:
+OCLN
+蛋白名称:
+Occludin;OCN
+数据库链接:
+Organism	基因 ID	SwissProt
+Human	100506658;	Q16625;
+Mouse		Q61146;
+Rat		Q6P6T5;
+背景:
+This gene encodes an integral membrane protein that is required for cytokine-induced regulation of the tight junction paracellular permeability barrier. Mutations in this gene are thought to be a cause of band-like calcification with simplified gyration and polymicrogyria (BLC-PMG) , an autosomal recessive neurologic disorder that is also known as pseudo-TORCH syndrome. Alternative splicing results in multiple transcript variants. A related pseudogene is present 1.5 Mb downstream on the q arm of chromosome 5. [provided by RefSeq , Apr 2011] ,
+展开内容
+功能:
+protein complex assembly , cellular amino acid derivative metabolic process , sulfur metabolic process , nucleoside metabolic process , ribonucleoside metabolic process , purine nucleoside metabolic process , macromolecular complex subunit organization , purine ribonucleoside metabolic process , S-adenosylhomocysteine metabolic process , S-adenosylmethionine metabolic process , macromolecular complex assembly , protein complex biogenesis ,
+展开内容
+细胞定位:
+Cell membrane ; Multi-pass membrane protein . Cell junction , tight junction .
+组织表达:
+Localized at tight junctions of both epithelial and endothelial cells. Highly expressed in kidney. Not detected in testis.
+研究领域:
+>>Cell adhesion molecules ;
+>>Tight junction ;
+>>Leukocyte transendothelial migration ;
+>>Pathogenic Escherichia coli infection ;
+>>Hepatitis C
+展开内容
+信号通路
+Cellular Processes >> Cellular community - eukaryotes >> Tight junction
+Organismal Systems >> Immune system >> Leukocyte transendothelial migration
+Environmental Information Processing >> Signaling molecules and interaction >> Cell adhesion molecules
+文献引用（4）
+Filter by
+
+Applications:
+
+WB (4)
+IF (1)
+
+Reactivity:
+
+Human (1)
+Mouse (2)
+others (1)
+
+Sort by:
+
+The Effect of Astaxanthin on Ochratoxin A-Induced Intestinal Injury in Chickens Through RIPK1/RIPK3/MLKL Pathway
+Journal：
+
+Antioxidants
+
+Author：
+
+Ruiwen Fan
+
+Year：
+
+2025
+
+Applications：
+
+WB
+
+Reactivity：
+
+Chicken
+
+Trimethylamine-N-oxide damages astrocytes and lymphatic endothelial cells in the cerebral lymphatic system
+Journal：
+
+IBRO Neuroscience Reports
+
+Author：
+
+Mei-lan Su
+
+Year：
+
+2025
+
+Applications：
+
+WB,IF
+
+Reactivity：
+
+Mouse
+
+ALDH3A1-dependent Nrf2/HO-1/GPX4 pathway supports AHR as a promising therapeutic target for ferroptosis and promotes imperatorin-mediated lung protection
+Journal：
+
+Cell Death Discovery
+
+Author：
+
+Zhixing Cao
+
+Year：
+
+2026
+
+Applications：
+
+WB
+
+Reactivity：
+
+Human
+
+Chitosan–Unconjugated Bilirubin Microspheres Alleviate Dysbiosis, Immune Dysregulation, and Intestinal Barrier Damage in Ulcerative Colitis
+Journal：
+
+Biomolecules
+
+Author：
+
+Xiuhong Wang
+
+Year：
+
+2026
+
+Applications：
+
+WB
+
+Reactivity：
+
+Mouse
+
+1
+货号: YN2865
+规格
+价格
+货期
+数量
+200μL
+￥3780
+一个月
+
+0
+
+100μL
+￥2300
+一个月
+
+0
+
+40μL
+￥960
+一个月
+
+0
+
+加入购物车
+
+收藏
+
+定制服务咨询
+Recently Viewed Products
+Clear all
+产品
+一抗
+二抗
+磷酸化抗体
+乙酰化抗体
+瓜氨酸化抗体
+纳米抗体
+hot
+IHC抗体/即用型
+直标一抗
+mIHC/mIF检测试剂盒
+Sandwich ELISA试剂盒
+定制服务
+抗体定制服务
+病理检测服务
+蛋白免疫功能服务
+蛋白表达服务
+激光切割服务
+支持信息
+实验Protocols
+实验疑难解答
+网站资源
+视频与学术研讨会
+宣传资料
+公司简介
+关于我们
+加入我们
+合作伙伴
+联系我们
+
+We believe that every breakthrough in life sciences is the result of collaborative efforts.. Our mission is to empower the scientific community to advance the frontiers of knowledge, accelerate the pace of research, and ultimately contribute to the progress of human health and well-being.
+
+微信公众号
+
+丁香通
+
+小红书
+
+Copyright © 2024 Immunoway Biotechnology Co., LTD. All rights reserved Xiang ICP 苏ICP备15021248号-3
+|
+隐私政策
+|
+使用条款
+×

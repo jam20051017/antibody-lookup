@@ -1,0 +1,197 @@
+首页
+抗体定制
+目录抗体
+产品与服务
+研究领域
+艾比玛特
+人才计划
+蛋白质研究服务 目录抗体
+产品类型
+经典一抗
+二抗
+标签/内参抗体
+Beads抗体
+病理诊断与药物研发
+直标流式抗体
+模式小物种抗体
+辅助产品
+小分子抑制剂
+核酸研究试剂
+细胞因子
+重组蛋白
+酶标试剂盒
+P30008
+复制
+货号
+规格
+价格(￥)
+P30008S
+50μl
+720
+P30008M
+100μl
+1,320
+
+以上产品均有现货供应
+
+订购咨询： orders@ab-mart.com
+
+订货热线： 4006-123-828
+
+技术支持：15618194176
+
+经销商名录：点击查看
+
+
+
+
+Note:  Application as IHC, only suitable for histochemical staining or fluorescence staining of paraffin-embedded sections. Application as ICC/IF, suitable for histochemical or fluorescent staining of frozen sections, as well as chemical and fluorescent staining at the cellular level.
+
+注意：抗体应用为IHC的，抗体只适合于石蜡切片的组化染色或者荧光染色。
+
+抗体应用为IF/ICC的，抗体适合于冰冻切片的组化染色或者荧光染色，以及细胞水平的化学染色和荧光染色。
+
+ABMART实验方案下载
+
+    蛋白质免疫共沉淀
+
+    蛋白质印迹
+
+    免疫荧光
+
+    免疫组化
+
+    膜再生
+
+    植物BPP法变性蛋白提取
+
+    组织制备成单细胞悬液
+
+标签/内参抗体-GAPDH Rabbit pAb
+Datasheet
+Background
+收起
+
+Glyceraldehyde-3-phosphate dehydrogenase (GAPDH) catalyzes the phosphorylation of glyceraldehyde-3-phosphate during glycolysis. Though differentially expressed from tissue to tissue, GAPDH is thought to be a constitutively expressed housekeeping protein. For this reason, GAPDH mRNA and protein levels are often measured as controls in experiments quantifying specific changes in expression of other targets. Recent work has elucidated roles for GAPDH in apoptosis, gene expression and nuclear transport. GAPDH may also play a role in neurodegenerative pathologies such as Huntington and Alzheimer's diseases.
+
+Reactivity
+收起
+
+Human, Monkey,Bacillussubtilis
+
+Application
+收起
+
+WB
+
+Application Image
+收起
+WB
+
+Recommended Dilution
+收起
+
+WB 1:1000
+
+Molecular Weight
+收起
+
+37 kDa
+
+Immunogen
+收起
+
+This Abmart polyclonal antibody is produced by immunizing animals with a synthetic peptide (KLH-coupled) corresponding to carboxy-terminal residues of human GAPDH.
+
+Source
+收起
+
+Rabbit
+
+Clonality
+收起
+
+Polyclonal
+
+Isotype
+收起
+
+Rabbit IgG
+
+Specificity
+收起
+
+GAPDH Antibody detects endogenous levels of total GAPDH protein.
+
+Buffer
+收起
+
+PBS, pH 7.4, 40% glycerol, and 0.05% Procline300.
+
+Storage Conditions
+收起
+
+Store the product at -20°C. Stable for one year from the date of shipment.
+
+Related Products
+收起
+
+#M20005 b-Tubulin (10B1) Mouse mAb
+
+#M20006 GAPDH (3B3) Mouse mAb
+
+#P30002 b-Actin Antibody
+
+#M21002 Goat Anti-Rabbit IgG-HRP
+
+Important Notes
+收起
+
+Use an anti-RABBIT secondary antibody to detect the antibody.
+
+RRID
+收起
+
+AB_2936506
+
+References
+收起
+Articles(33)
+Images(2)
+咨询在线客服
+
+艾比玛特医药科技（上海）有限公司
+上海市徐汇区桂平路333号聚科生物园区1号楼1-3层
+
+邮箱：market@ab-mart.com
+
+应聘职位：hr@ab-mart.com
+
+订购专线：4006-123-828
+
+销售电话：13916964679（微信同号）
+
+技术支持：15618194176（微信同号）
+
+华南经销商负责（广东，广西，福建，海南）：
+程经理：手机18616261485（微信同号）
+华北经销商负责（北京，天津，河北）：
+徐经理：手机15618191473（微信同号）
+南方经销商负责：
+
+陆经理：手机13122837132（微信同号）
+北方及西南经销商负责：
+
+张经理：手机13122150513（微信同号）
+
+      微信客服
+
+沪ICP备17056956号-2    沪公网安备31010402336882号
+
+公司历史
+研究领域
+产品和服务
+技术讲座
+发表文献
+招贤纳才
+咨询客服

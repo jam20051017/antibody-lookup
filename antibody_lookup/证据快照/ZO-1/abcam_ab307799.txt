@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>ZO-1抗体[HL1185] (ab307799)| Abcam中文官网</title>
+    <link rel="canonical" href="https://www.abcam.cn/products/primary-antibodies/zo-1-antibody-hl1185-ab307799">
+    <meta name="description" content="购买重组ZO1 tight junction蛋白兔单克隆抗体[HL1185](ab307799)，ZO1 tight junction蛋白抗体经WB验证，可与人,小鼠样本反应。2篇文献引用，">
+    <meta property="og:title" content="ZO-1抗体[HL1185] (ab307799)| Abcam中文官网">
+    <meta property="og:description" content="购买重组ZO1 tight junction蛋白兔单克隆抗体[HL1185](ab307799)，ZO1 tight junction蛋白抗体经WB验证，可与人,小鼠样本反应。2篇文献引用，">
+    <meta property="og:url" content="https://www.abcam.cn/products/primary-antibodies/zo-1-antibody-hl1185-ab307799">
+    <meta property="og:image" content="https://content.abcam.com/products/images/zo-1-antibody-hl1185-ab307799--immunocytochemistry-immunofluorescence-img405294.jpg/_jcr_content/renditions/webp-768.webp">
+    <meta property="og:image:secure_url" content="https://content.abcam.com/products/images/zo-1-antibody-hl1185-ab307799--immunocytochemistry-immunofluorescence-img405294.jpg/_jcr_content/renditions/webp-768.webp">
+    <meta property="og:image:alt" content="Immunocytochemistry/ Immunofluorescence - Anti-ZO-1 antibody [HL1185] - BSA and Azide free (AB307799)">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="ZO-1抗体[HL1185] (ab307799)| Abcam中文官网">
+    <meta name="twitter:description" content="购买重组ZO1 tight junction蛋白兔单克隆抗体[HL1185](ab307799)，ZO1 tight junction蛋白抗体经WB验证，可与人,小鼠样本反应。2篇文献引用，">
+    <meta name="twitter:image" content="https://content.abcam.com/products/images/zo-1-antibody-hl1185-ab307799--immunocytochemistry-immunofluorescence-img405294.jpg/_jcr_content/renditions/webp-768.webp">
+    <meta name="published-time" content="2026-09-15T16:12:17">
+    <meta name="modified-time" content="2026-09-15T16:12:17">
+    <meta name="published-pim" content="2023-03-26T23:00:00">
+    <meta name="category-type" content="Primary Antibodies">
+    <meta name="product-slug" content="zo-1-antibody-hl1185-ab307799">
+    <meta name="product-seo-level-one" content="primary-antibodies">
+    <meta name="product-id" content="AB307799">
+    <meta name="clickableuri" content="/en-us/products/primary-antibodies/zo-1-antibody-hl1185-ab307799">
+    <meta name="pageurl" content="/en-us/products/primary-antibodies/zo-1-antibody-hl1185-ab307799">
+    <meta name="template" content="product-detail-page">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org/",
+  "@type": "Product",
+  "name": "ZO-1抗体[HL1185] (ab307799)| Abcam中文官网",
+  "description": "购买重组ZO1 tight junction蛋白兔单克隆抗体[HL1185](ab307799)，ZO1 tight junction蛋白抗体经WB验证，可与人,小鼠样本反应。2篇文献引用，",
+  "brand": {
+    "@type": "Brand",
+    "name": "Abcam Limited"
+  },
+  "sku": "AB307799",
+  "offers": {
+    "@type": "Offer",
+    "url": "https://www.abcam.cn/products/primary-antibodies/zo-1-antibody-hl1185-ab307799",
+    "priceCurrency": "CNY",
+    "price": "10123",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition",
+    "seller": {
+      "@type": "Organization",
+      "name": "Abcam Trading (Shanghai) Co., Ltd."
+    }
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "1",
+    "bestRating": "5",
+    "worstRating": "1",
+    "reviewCount": "1",
+    "ratingCount": "1"
+  },
+  "image": [
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://content.abcam.com/products/images/zo-1-antibody-hl1185-ab307799--immunocytochemistry-immunofluorescence-img405294.jpg",
+      "name": "Immunocytochemistry/ Immunofluorescence - Anti-ZO-1 antibody [HL1185] - BSA and Azide free (AB307799)",
+      "creator": {
+        "@type": "Organization",
+        "name": "Abcam Limited"
+      }
+    }
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Storage buffer",
+      "value": "pH: 7.4\nConstituents: PBS"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Isotype",
+      "value": "IgG"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Clonality",
+      "value": "Monoclonal"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Purification technique",
+      "value": "Affinity purification Protein A"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Form",
+      "value": "Liquid"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Reactive species",
+      "value": [
+        "Human",
+        "Mouse",
+        "Dog",
+        "Cat",
+        "Rat"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Host species",
+      "value": "Rabbit"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Applications",
+      "value": [
+        "WB",
+        "ICC/IF"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Citation Count",
+      "value": 22
+    }
+  ]
+}</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="preload" href="/eds/styles/styles.css" as="style">
+    <link rel="preload" href="/eds/placeholders.json" as="fetch" crossorigin=""><!-- TRANSLATION SCRIPT (runs before main JS) -->
+    <script>
+  (function () {
+    function getLocale() {
+      const host = window.location.hostname;
+      const pathname = window.location.pathname;
+      const pathLocale = pathname.split('/')[1]?.toLowerCase();
+      if (pathLocale === 'jp-ja') return 'ja-jp';
+      if (pathLocale === 'ko-kr' || pathLocale === 'ko') return 'ko';
+      if (host.includes('.co.jp') || host.includes('-jp')) return 'ja-jp';
+      if (host.includes('.cn') || host.includes('-cn')) return 'zh-cn';
+      const locale = pathname.split('/')[1];
+      return locale ? locale.toLowerCase() : 'en-us';
+    }
+
+    function getContentLanguage(locale) {
+      const normalizedLocale = (locale || '').toLowerCase();
+      // Live locales for content-language. Add future locales here.
+      const contentLanguageByLocale = {
+        ko: 'ko',
+        'ko-kr': 'ko',
+        // 'en-us': 'en',
+        // 'zh-cn': 'zh',
+        // 'ja-jp': 'ja',
+        // 'jp-ja': 'ja',
+      };
+
+      return contentLanguageByLocale[normalizedLocale] || '';
+    }
+
+    const locale = getLocale();
+    const contentLanguage = getContentLanguage(locale);
+    if (contentLanguage) {
+      const meta = document.createElement('meta');
+      meta.setAttribute('http-equiv', 'content-language');
+      meta.setAttribute('content', contentLanguage);
+      document.head.appendChild(meta);
+    }
+
+    if (locale !== 'en-us') {
+      const script = document.createElement('script');
+      script.src = 'https://www.onelink-edge.com/moxie.min.js';
+      script.setAttribute('referrerpolicy', 'no-referrer-when-downgrade');
+      script.setAttribute('type', 'text/javascript');
+      script.setAttribute('data-oljs', locale === 'ja-jp' || locale === 'zh-cn' ? 'P40B9-6A17-377D-0038' : 'P2CB2-36A8-D4D6-47C9');
+      document.head.appendChild(script);
+    }
+  })();
+</script>
+    <script src="/eds/scripts/aem.js" type="module"></script>
+    <script src="/eds/scripts/scripts.js" type="module"></script>
+    <link rel="stylesheet" href="/eds/styles/styles.css">
+    <noscript>
+      <style>
+    body {
+      display: block;
+    }
+  </style>
+      <div class="js-disabled-warning" style="text-align: center; padding: 20px;">JavaScript is disabled in your browser. Please enable JavaScript to view this website.</div>
+    </noscript>
+  </head>
+  <body>
+    <header></header>
+    <main>
+      <div>
+        <div class="breadcrumb">
+          <div>
+            <div></div>
+          </div>
+        </div>
+        <div class="product-header reduced-width">
+          <div>
+            <div><em>AB307799</em></div>
+            <div>
+              <h1 id="重组anti-zo-1抗体hl1185---bsa-and-azide-free">重组Anti-ZO-1抗体[HL1185] - BSA and Azide free</h1>
+              <h2 id="anti-zo-1-antibody-hl1185---bsa-and-azide-free">Anti-ZO-1 antibody [HL1185] - BSA and Azide free</h2>
+              <ul>
+                <li>Recombinant</li>
+                <li><a href="#">了解详情</a></li>
+              </ul>
+              <p><em>1</em></p>
+              <p></p>
+              <p><em>(1 Review)</em></p>
+              <p>|</p>
+              <p><em>(22 Publications)</em></p>
+            </div>
+            <div>
+              <p>Rabbit Recombinant Monoclonal ZO1 tight junction protein antibody. Carrier free. Suitable for WB, ICC/IF and reacts with Human, Mouse, Dog, Cat, Rat samples. Cited in 22 publications. Immunogen corresponding to Recombinant Fragment Protein within Human TJP1.</p>
+              <p>查看别名</p>
+              <p>ZO1, TJP1, Tight junction protein 1, Tight junction protein ZO-1, Zona occludens protein 1, Zonula occludens protein 1</p>
+            </div>
+          </div>
+        </div>
+        <div class="product-overview reduced-width">
+          <div>
+            <div>1 Images</div>
+          </div>
+          <div>
+            <div>
+              <img src="https://content.abcam.com/products/images/zo-1-antibody-hl1185-ab307799--immunocytochemistry-immunofluorescence-img405294.jpg/_jcr_content/renditions/webp-768.webp" alt="Immunocytochemistry/ Immunofluorescence - Anti-ZO-1 antibody [HL1185] - BSA and Azide free (AB307799)" loading="lazy">
+            </div>
+            <div>
+              <ul>
+                <li>ICC/IF</li>
+              </ul>
+              <p><strong>Supplier Data</strong></p>
+              <h6 id="immunocytochemistry-immunofluorescence---anti-zo-1-antibody-hl1185---bsa-and-azide-free-ab307799">Immunocytochemistry/ Immunofluorescence - Anti-ZO-1 antibody [HL1185] - BSA and Azide free (AB307799)</h6>
+              <p>ZO-1 antibody [HL1185] (ab307799) detects ZO-1 protein at cell membrane by immunofluorescent analysis in A341 cells fixed in 4% paraformaldehyde at RT for 15 min. ZO-1 stained by ab307799 diluted at 1/500 (green). Fluoroshield with DAPI (blue)</p>
+            </div>
+          </div>
+        </div>
+        <div class="product-keyfacts pdp-key-facts reduced-width expand-block">
+          <div>
+            <div>
+              <h3 id="关键信息">关键信息</h3>
+            </div>
+          </div>
+          <div>
+            <div>
+              <h6 id="宿主种属">宿主种属</h6>
+              <p>Rabbit</p>
+            </div>
+            <div>
+              <h6 id="克隆">克隆</h6>
+              <p>Monoclonal</p>
+            </div>
+            <div>
+              <h6 id="克隆号">克隆号</h6>
+              <p>HL1185</p>
+            </div>
+            <div>
+              <h6 id="亚型">亚型</h6>
+              <p>IgG</p>
+            </div>
+            <div>
+              <h6 id="不含载体蛋白">不含载体蛋白</h6>
+              <p>Yes</p>
+            </div>
+            <div>
+              <h6 id="反应种属">反应种属</h6>
+              <p>Human, Mouse, Dog, Cat, Rat</p>
+            </div>
+            <div>
+              <h6 id="应用">应用</h6>
+              <p>WB, ICC/IF</p>
+              <p><a href="#">applications</a></p>
+            </div>
+            <div>
+              <h6 id="免疫原">免疫原</h6>
+              <p>Recombinant Fragment Protein within Human TJP1. The exact immunogen used to generate this antibody is proprietary information.</p>
+              <p><a href="https://www.uniprot.org/uniprot/Q07157">Q07157</a></p>
+            </div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="related-products reduced-width">
+          <div>
+            <div>
+              <h3 id="搭配使用产品">搭配使用产品</h3>
+            </div>
+            <div>
+              <h5 id="sample-prep--detection-kits">Sample Prep &#x26; Detection Kits</h5>
+              <p>AB269901</p>
+              <p><a href="/products/conjugation-kits/alkaline-phosphatase-conjugation-kit-animal-free-lightning-link-ab269901">Alkaline Phosphatase Conjugation Kit (Animal Free) - Lightning-Link®</a></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/alkaline-phosphatase-conjugation-kit-animal-free-lightning-link-ab269901--schematic-diagram-img450545.jpg" alt="Schematic Diagram - Alkaline Phosphatase Conjugation Kit (Animal Free) - Lightning-Link® (AB269901)" loading="lazy">
+              </p>
+              <ul>
+                <li>0</li>
+                <li>0</li>
+              </ul>
+            </div>
+            <div>
+              <h5 id="sample-prep--detection-kits-1">Sample Prep &#x26; Detection Kits</h5>
+              <p>AB269893</p>
+              <p><a href="/products/conjugation-kits/latex-conjugation-kit-400nm-red-ab269893">Latex Conjugation Kit - 400nm Red</a></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/latex-conjugation-kit-400nm-red-ab269893--functional-studies-img53018.jpg" alt="Functional Studies - Latex Conjugation Kit - 400nm Red (AB269893)" loading="lazy">
+              </p>
+              <ul>
+                <li>0</li>
+                <li>0</li>
+              </ul>
+            </div>
+            <div>
+              <h5 id="primary-antibodies">Primary Antibodies</h5>
+              <p>AB216327</p>
+              <p><a href="/products/primary-antibodies/occludin-antibody-epr20992-ab216327">Anti-Occludin antibody [EPR20992]</a></p>
+              <p></p>
+              <p><em>RabMAb|Recombinant|KO Validated|20ul selling size</em></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/occludin-antibody-epr20992-ab216327--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img68696.jpg" alt="Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Occludin antibody [EPR20992] (AB216327)" loading="lazy">
+              </p>
+              <ul>
+                <li>4</li>
+                <li>7</li>
+              </ul>
+            </div>
+            <div>
+              <h5 id="secondary-antibodies">Secondary Antibodies</h5>
+              <p>AB205718</p>
+              <p><a href="/products/secondary-antibodies/goat-rabbit-igg-h-l-hrp-ab205718">Goat Anti-Rabbit IgG H&#x26;L (HRP)</a></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/goat-rabbit-igg-h-l-hrp-ab205718--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img135900.jpg" alt="Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Goat Anti-Rabbit IgG H&#x26;L (HRP) (AB205718)" loading="lazy">
+              </p>
+              <ul>
+                <li>5</li>
+                <li>8</li>
+              </ul>
+            </div>
+            <div>
+              <h5 id="primary-antibodies-1">Primary Antibodies</h5>
+              <p>AB131259</p>
+              <p><a href="/products/primary-antibodies/claudin-5-antibody-epr7583-ab131259">Anti-Claudin 5 antibody [EPR7583]</a></p>
+              <p></p>
+              <p><em>RabMAb|Recombinant|20ul selling size</em></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/claudin-5-antibody-epr7583-ab131259--western-blot-img105262.jpg" alt="Western blot - Anti-Claudin 5 antibody [EPR7583] (AB131259)" loading="lazy">
+              </p>
+              <ul>
+                <li>4</li>
+                <li>7</li>
+              </ul>
+            </div>
+            <div>
+              <h5 id="secondary-antibodies-1">Secondary Antibodies</h5>
+              <p>AB150077</p>
+              <p><a href="/products/secondary-antibodies/goat-rabbit-igg-h-l-alexa-fluor-488-ab150077">Goat Anti-Rabbit IgG H&#x26;L (Alexa Fluor® 488)</a></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/goat-rabbit-igg-h-l-alexa-fluor-488-ab150077--immunocytochemistry-immunofluorescence-img85558.jpg" alt="Immunocytochemistry/ Immunofluorescence - Goat Anti-Rabbit IgG H&#x26;L (Alexa Fluor® 488) (AB150077)" loading="lazy">
+              </p>
+              <ul>
+                <li>5</li>
+                <li>20</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-reactivity reduced-width">
+          <div>
+            <div>
+              <h3 id="反应性数据">反应性数据</h3>
+            </div>
+          </div>
+          <div>
+            <div>{ "title": "Reactivity Data", "filters": { "stats": ["", "Species", "Dilution Info", "Notes"], "tabs": { "all-applications": {"fullname" : "All Applications", "shortname": "All Applications"}, "WB" : {"fullname" : "Western blot", "shortname":"WB"}, "ICCIF" : {"fullname" : "Immunocytochemistry/ Immunofluorescence", "shortname":"ICC/IF"} }, "product-promise": { "all": "all", "testedAndGuaranteed": "tested", "guaranteed": "expected", "predicted": "predicted", "notRecommended": "not-recommended" } }, "values": { "Human": { "WB-species-checked": "testedAndGuaranteed", "WB-species-dilution-info": "1/1000", "WB-species-notes": "&#x3C;p>&#x3C;/p>", "ICCIF-species-checked": "testedAndGuaranteed", "ICCIF-species-dilution-info": "1/100 - 1/1000", "ICCIF-species-notes": "&#x3C;p>&#x3C;/p>" }, "Mouse": { "WB-species-checked": "testedAndGuaranteed", "WB-species-dilution-info": "1/1000", "WB-species-notes": "&#x3C;p>&#x3C;/p>", "ICCIF-species-checked": "guaranteed", "ICCIF-species-dilution-info": "", "ICCIF-species-notes": "" }, "Rat": { "WB-species-checked": "testedAndGuaranteed", "WB-species-dilution-info": "1/1000", "WB-species-notes": "&#x3C;p>&#x3C;/p>", "ICCIF-species-checked": "guaranteed", "ICCIF-species-dilution-info": "", "ICCIF-species-notes": "" }, "Cat": { "WB-species-checked": "testedAndGuaranteed", "WB-species-dilution-info": "1/1000", "WB-species-notes": "&#x3C;p>&#x3C;/p>", "ICCIF-species-checked": "guaranteed", "ICCIF-species-dilution-info": "", "ICCIF-species-notes": "" }, "Dog": { "WB-species-checked": "testedAndGuaranteed", "WB-species-dilution-info": "1/1000", "WB-species-notes": "&#x3C;p>&#x3C;/p>", "ICCIF-species-checked": "guaranteed", "ICCIF-species-dilution-info": "", "ICCIF-species-notes": "" } } }</div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-notes reduced-width">
+          <div>
+            <div>
+              <h3 id="产品详情">产品详情</h3>
+            </div>
+          </div>
+          <div>
+            <div>
+              <p><strong>What are the advantages of a recombinant monoclonal antibody?</strong><br>This product is a recombinant monoclonal antibody, which offers several advantages including:</p>
+              <ul>
+                <li>- High batch-to-batch consistency and reproducibility</li>
+                <li>- Improved sensitivity and specificity</li>
+                <li>- Long-term security of supply</li>
+                <li>- Animal-free batch production</li>
+              </ul>
+              <p>For more information, read more on <a href="/products/primary-antibodies/monoclonal-recombinant-antibodies/recombinant-antibodies">recombinant antibodies</a>.</p>
+              <p><strong>Conjugation ready</strong><br>Our carrier-free antibodies are typically supplied in a PBS-only formulation, purified and free of BSA, sodium azide and glycerol. This conjugation-ready format is designed for use with fluorochromes, metal isotopes, oligonucleotides, and enzymes, which makes them ideal for antibody labelling, functional and cell-based assays, flow-based assays (e.g. mass cytometry) and Multiplex Imaging applications.</p>
+              <p>Use our <a href="/products/conjugation-kits">conjugation kits</a> for antibody conjugates that are ready-to-use in as little as 20 minutes with 1 minute hands-on-time and 100% antibody recovery: available for fluorescent dyes, HRP, biotin and gold.</p>
+            </div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-storage-info reduced-width">
+          <div>
+            <div>
+              <h3 id="性能和储存信息">性能和储存信息</h3>
+            </div>
+          </div>
+          <div>
+            <div>
+              <h5 id="形式">形式</h5>
+            </div>
+            <div>Liquid</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="纯化工艺">纯化工艺</h5>
+            </div>
+            <div>Affinity purification Protein A</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="存储溶液">存储溶液</h5>
+            </div>
+            <div>pH: 7.4 Constituents: PBS</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="运输条件">运输条件</h5>
+            </div>
+            <div>Blue Ice</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="推荐的短期储存时间">推荐的短期储存时间</h5>
+            </div>
+            <div>1-2 weeks</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="推荐的短期储存条件">推荐的短期储存条件</h5>
+            </div>
+            <div>+4°C</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="推荐的长期储存条件">推荐的长期储存条件</h5>
+            </div>
+            <div>+4°C</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="分装信息">分装信息</h5>
+            </div>
+            <div>Upon delivery aliquot</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="储存信息">储存信息</h5>
+            </div>
+            <div>Avoid freeze / thaw cycle</div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-supplementary-info reduced-width">
+          <div>
+            <div>
+              <h3 id="补充信息">补充信息</h3>
+              <p>This supplementary information is collated from multiple sources and compiled automatically.</p>
+            </div>
+          </div>
+          <div>
+            <div>The ZO1 tight junction protein also known as TJP1 is a critical component of tight junctions in epithelial and endothelial cells. It is a 225 kDa protein that plays a mechanical role in stabilizing cell-cell junctions by linking the actin cytoskeleton to tight junction membrane proteins. ZO1 is expressed in various tissues including the liver kidney and brain where it is essential for maintaining cell polarity and permeability barriers. It acts as a scaffold facilitating the organization of other tight junction proteins.</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="biological-function-summary">Biological function summary</h5>
+              <p>ZO1 tight junction protein maintains cellular barriers and regulates paracellular permeability. This protein forms part of the tight junction complex with other proteins like occludin and claudins contributing to cellular integrity. ZO1's presence at tight junctions helps control the passage of ions and molecules between cells therefore ensuring selective permeability while protecting tissue function. Its ability to interact with multiple proteins enables it to coordinate complex signaling mechanisms that are important for cell adhesion and communication.</p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <h5 id="pathways">Pathways</h5>
+              <p>The tight junction protein ZO1 participates in important signaling pathways like the epithelial barrier formation pathway and the actin cytoskeleton regulation pathway. It interacts with proteins like ZO2 and ZO3 which are critical for enhancing barrier function and cytoskeletal dynamics. By participating in these pathways ZO1 helps mediate both the structural and signaling functions necessary for maintaining tissue homeostasis and responding to cellular stress or injury.</p>
+            </div>
+          </div>
+          <div>
+            <div>ZO1 protein plays a role in conditions such as inflammatory bowel disease (IBD) and cancer. In IBD the disruption of ZO1 leads to compromised intestinal barriers contributing to disease pathogenesis. The loss or mislocalization of ZO1 has been associated with tumorigenesis in cancers where its interaction with other junctional proteins like claudins could influence cancer cell invasiveness. Understanding ZO1's involvement in these disorders provides insights into potential therapeutic targets for improving epithelial barrier function.</div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-protocols reduced-width">
+          <div>
+            <div>
+              <h3 id="产品实验方案">产品实验方案</h3>
+            </div>
+          </div>
+          <div>
+            <div>For this product, it's our understanding that no specific protocols are required. You can visit:</div>
+            <div>
+              <ul>
+                <li>Visit the <a href="/technical-resources/protocols">General protocols</a></li>
+                <li>Visit the <a href="/technical-resources/troubleshooting">Troubleshooting</a></li>
+              </ul>
+            </div>
+          </div>
+          <div>
+            <div></div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-target-data reduced-width">
+          <div>
+            <div>
+              <h3 id="靶点信息">靶点信息</h3>
+            </div>
+          </div>
+          <div>
+            <div>TJP1, TJP2, and TJP3 are closely related scaffolding proteins that link tight junction (TJ) transmembrane proteins such as claudins, junctional adhesion molecules, and occludin to the actin cytoskeleton (PubMed : 7798316, PubMed : 9792688). Forms a multistranded TJP1/ZO1 condensate which elongates to form a tight junction belt, the belt is anchored at the apical cell membrane via interaction with PATJ (By similarity). The tight junction acts to limit movement of substances through the paracellular space and as a boundary between the compositionally distinct apical and basolateral plasma membrane domains of epithelial and endothelial cells. Necessary for lumenogenesis, and particularly efficient epithelial polarization and barrier formation (By similarity). Plays a role in the regulation of cell migration by targeting CDC42BPB to the leading edge of migrating cells (PubMed : 21240187). Plays an important role in podosome formation and associated function, thus regulating cell adhesion and matrix remodeling (PubMed : 20930113). With TJP2 and TJP3, participates in the junctional retention and stability of the transcription factor DBPA, but is not involved in its shuttling to the nucleus (By similarity). May play a role in mediating cell morphology changes during ameloblast differentiation via its role in tight junctions (By similarity).</div>
+          </div>
+          <div>
+            <div><a href="/targets/tjp1/1431">See full target information TJP1</a></div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-publications reduced-width">
+          <div>
+            <div>
+              <h3 id="文献-22">文献 (22)</h3>
+              <p>Recent publications for all applications. Explore the <a href="/products/publications?productId=ab307799">full list</a> and refine your search</p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <p>CNS neuroscience &#x26; therapeutics 31:e70606 <a href="https://www.ncbi.nlm.nih.gov/pubmed/40916543?dopt=Abstract">PubMed40916543</a></p>
+              <p>2025</p>
+            </div>
+            <div>Neuroprotective Effects of Transcranial Pulsed Current Stimulation: Modulation of Microglial Polarization in Traumatic Brain Injury.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Peng Yao,Bingkai Ren,Qianhui Zhou,Yang Bai,Zhen Feng</div>
+          </div>
+          <div>
+            <div>
+              <p>Cell death discovery 11:417 <a href="https://www.ncbi.nlm.nih.gov/pubmed/40883266?dopt=Abstract">PubMed40883266</a></p>
+              <p>2025</p>
+            </div>
+            <div>METTL3-mediated m6A modification of circCDKAL1 regulates macrophage M1 polarization and nasal epithelial cell barrier function in allergic rhinitis through IGF2BP2/JARID2/HMGB1 axis.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Jiabin Zhan,Dan Luo,Yunlong Fu,Yu Zhou,Rui Li,Xin Wei</div>
+          </div>
+          <div>
+            <div>
+              <p>Cellular and molecular life sciences : CMLS 82:262 <a href="https://www.ncbi.nlm.nih.gov/pubmed/40580316?dopt=Abstract">PubMed40580316</a></p>
+              <p>2025</p>
+            </div>
+            <div>NR4A2 attenuates early brain injury after intracerebral hemorrhage by promoting M2 microglial polarization via TLR4/TRAF6/NF-κB pathway inhibition.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Di Hu,Cheng Huang,Ling Tang,Jiawen Lei,Jiaqi Wang,Wenzheng Hu,Minshan Chen,Siyuan Song,Lin Lu,Pingyi Xu</div>
+          </div>
+          <div>
+            <div>
+              <p>Antioxidants (Basel, Switzerland) 14: <a href="https://www.ncbi.nlm.nih.gov/pubmed/40563324?dopt=Abstract">PubMed40563324</a></p>
+              <p>2025</p>
+            </div>
+            <div>Dynamic Transcriptomic and Cellular Remodeling Underlie Cuprizone-Induced Demyelination and Endogenous Repair in the CNS.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Yantuanjin Ma,Tianyi Liu,Zhipeng Li,Wei Wei,Qiting Zhao,Shufen Wang</div>
+          </div>
+          <div>
+            <div>
+              <p>Frontiers in physiology 16:1538733 <a href="https://www.ncbi.nlm.nih.gov/pubmed/40529994?dopt=Abstract">PubMed40529994</a></p>
+              <p>2025</p>
+            </div>
+            <div>Modulation of gut microbiota and immune response by soy peptides mitigates irinotecan induced intestinal toxicity.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Yongfa Jing,Dongli Yan</div>
+          </div>
+          <div>
+            <div>
+              <p>Diabetology &#x26; metabolic syndrome 17:182 <a href="https://www.ncbi.nlm.nih.gov/pubmed/40448159?dopt=Abstract">PubMed40448159</a></p>
+              <p>2025</p>
+            </div>
+            <div>Gamma -aminobutyric acid ameliorates neurological impairments in type 1 diabetes mellitus mice by regulating the "gut flora-LPS-TLR4-NF-ΚB" signalling Axis.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Jiao Wang,Lihai Zhang,Xianhe Wang,Jing Dong,Jiaxin Li</div>
+          </div>
+          <div>
+            <div>
+              <p>BMC medicine 23:285 <a href="https://www.ncbi.nlm.nih.gov/pubmed/40361123?dopt=Abstract">PubMed40361123</a></p>
+              <p>2025</p>
+            </div>
+            <div>Gut microbiota-derived glutathione from metformin treatment alleviates intestinal ferroptosis induced by ischemia/reperfusion.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Fangyan Wang,Xinyu Wang,Chaoyi Wang,Wangxin Yan,Junpeng Xu,Zhengyang Song,Mingli Su,Jingjing Zeng,Qiannian Han,Gaoyi Ruan,Eryao Zhang,Wantie Wang</div>
+          </div>
+          <div>
+            <div>
+              <p>Glia 73:1565-1588 <a href="https://www.ncbi.nlm.nih.gov/pubmed/40183383?dopt=Abstract">PubMed40183383</a></p>
+              <p>2025</p>
+            </div>
+            <div>Role of Cx43 and ACKR3 in Modulating Astrocytic Response and Neuronal Survival Post-Subarachnoid Hemorrhage.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Jian Yan,Shenhao Xie,DianDa Chen,Jinlin Xiao,ErMing Zeng,Tao Hong,Jian Duan</div>
+          </div>
+          <div>
+            <div>
+              <p>Drug design, development and therapy 19:771-791 <a href="https://www.ncbi.nlm.nih.gov/pubmed/39925879?dopt=Abstract">PubMed39925879</a></p>
+              <p>2025</p>
+            </div>
+            <div>Metagenomic Sequencing Combined with Metabolomics to Explore Gut Microbiota and Metabolic Changes in Mice with Acute Myocardial Infarction and the Potential Mechanism of Allicin.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Yijie Gao,Gaofeng Qin,Shichao Liang,Jiajie Yin,Baofu Wang,Hong Jiang,Mengru Liu,Fangyuan Luo,Xianlun Li</div>
+          </div>
+          <div>
+            <div>
+              <p>iScience 27:111517 <a href="https://www.ncbi.nlm.nih.gov/pubmed/39759008?dopt=Abstract">PubMed39759008</a></p>
+              <p>2025</p>
+            </div>
+            <div>The mesenteric adipokine SFRP5 alleviated intestinal epithelial apoptosis improving barrier dysfunction in Crohn's disease.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Xiaofeng Zhang,Lugen Zuo,Xue Song,Wenjing Zhang,Zi Yang,Zhiyuan Wang,Yibing Guo,Sitang Ge,Lian Wang,Yueyue Wang,Zhijun Geng,Jing Li,Jianguo Hu</div>
+          </div>
+          <div>
+            <div><a href="/products/publications?productId=ab307799">View all publications</a></div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="customer-reviews reduced-width">
+          <div>
+            <div></div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-buybox">
+          <div>
+            <div></div>
+          </div>
+        </div>
+        <div class="product-downloads">
+          <div>
+            <div></div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>right-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="recently-viewed">
+          <div>
+            <div></div>
+          </div>
+        </div>
+        <div class="product-pricing hidden">
+          <div>
+            <div>Price: Starts from ¥10123</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-promise reduced-width">
+          <div>
+            <div>
+              <h3 id="abcam-product-promise">Abcam Product Promise</h3>
+            </div>
+          </div>
+          <div>
+            <div>我们致力于为您的研究提供高质量的试剂，为您科研的每一步提供支持。若我们的产品未能达到预期性能，我们向您提供 Abcam Product Promise 保障。</div>
+            <div>详情请参阅我们的<a href="/legal/product-promise-terms-conditions">条款与条件。</a></div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <p>Please note: All products are 'FOR RESEARCH USE ONLY. NOT FOR USE IN DIAGNOSTIC OR THERAPEUTIC PROCEDURES'.</p>
+        <p>For licensing inquiries, please contact partnerships@abcam.com</p>
+      </div>
+    </main>
+    <footer></footer>
+  </body>
+</html>

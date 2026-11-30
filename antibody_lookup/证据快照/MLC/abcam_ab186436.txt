@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>MLC1抗体[EPR10942(2)] - N-terminal (ab186436)| Abcam中文官网</title>
+    <link rel="canonical" href="https://www.abcam.cn/products/primary-antibodies/mlc1-antibody-epr109422-n-terminal-ab186436">
+    <meta name="description" content="兔重组单克隆MLC1抗体[EPR10942(2)]，经蛋白质印迹验证、并经人样本检测。被1篇文献引用。">
+    <meta property="og:title" content="MLC1抗体[EPR10942(2)] - N-terminal (ab186436)| Abcam中文官网">
+    <meta property="og:description" content="兔重组单克隆MLC1抗体[EPR10942(2)]，经蛋白质印迹验证、并经人样本检测。被1篇文献引用。">
+    <meta property="og:url" content="https://www.abcam.cn/products/primary-antibodies/mlc1-antibody-epr109422-n-terminal-ab186436">
+    <meta property="og:image" content="https://content.abcam.com/products/images/mlc1-antibody-epr109422-n-terminal-ab186436--western-blot-img81747.jpg/_jcr_content/renditions/webp-768.webp">
+    <meta property="og:image:secure_url" content="https://content.abcam.com/products/images/mlc1-antibody-epr109422-n-terminal-ab186436--western-blot-img81747.jpg/_jcr_content/renditions/webp-768.webp">
+    <meta property="og:image:alt" content="Western blot - Anti-MLC1 antibody [EPR10942(2)] - N-terminal (AB186436)">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="MLC1抗体[EPR10942(2)] - N-terminal (ab186436)| Abcam中文官网">
+    <meta name="twitter:description" content="兔重组单克隆MLC1抗体[EPR10942(2)]，经蛋白质印迹验证、并经人样本检测。被1篇文献引用。">
+    <meta name="twitter:image" content="https://content.abcam.com/products/images/mlc1-antibody-epr109422-n-terminal-ab186436--western-blot-img81747.jpg/_jcr_content/renditions/webp-768.webp">
+    <meta name="published-time" content="2026-09-15T16:26:55">
+    <meta name="modified-time" content="2026-09-15T16:26:55">
+    <meta name="published-pim" content="2014-03-27T11:41:46">
+    <meta name="category-type" content="Primary Antibodies">
+    <meta name="product-slug" content="mlc1-antibody-epr109422-n-terminal-ab186436">
+    <meta name="product-seo-level-one" content="primary-antibodies">
+    <meta name="product-id" content="AB186436">
+    <meta name="clickableuri" content="/en-us/products/primary-antibodies/mlc1-antibody-epr109422-n-terminal-ab186436">
+    <meta name="pageurl" content="/en-us/products/primary-antibodies/mlc1-antibody-epr109422-n-terminal-ab186436">
+    <meta name="template" content="product-detail-page">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org/",
+  "@type": "Product",
+  "name": "MLC1抗体[EPR10942(2)] - N-terminal (ab186436)| Abcam中文官网",
+  "description": "兔重组单克隆MLC1抗体[EPR10942(2)]，经蛋白质印迹验证、并经人样本检测。被1篇文献引用。",
+  "brand": {
+    "@type": "Brand",
+    "name": "Abcam Limited"
+  },
+  "sku": "AB186436",
+  "offers": {
+    "@type": "Offer",
+    "url": "https://www.abcam.cn/products/primary-antibodies/mlc1-antibody-epr109422-n-terminal-ab186436",
+    "priceCurrency": "CNY",
+    "price": "2515",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition",
+    "seller": {
+      "@type": "Organization",
+      "name": "Abcam Trading (Shanghai) Co., Ltd."
+    }
+  },
+  "image": [
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://content.abcam.com/products/images/mlc1-antibody-epr109422-n-terminal-ab186436--western-blot-img81747.jpg",
+      "name": "Western blot - Anti-MLC1 antibody [EPR10942(2)] - N-terminal (AB186436)",
+      "creator": {
+        "@type": "Organization",
+        "name": "Abcam Limited"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://content.abcam.com/products/images/mlc1-antibody-epr109422-n-terminal-ab186436--western-blot-img81749.jpg",
+      "name": "Western blot - Anti-MLC1 antibody [EPR10942(2)] - N-terminal (AB186436)",
+      "creator": {
+        "@type": "Organization",
+        "name": "Abcam Limited"
+      }
+    }
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Storage buffer",
+      "value": "pH: 7.2 - 7.4\nPreservative: 0.01% Sodium azide\nConstituents: PBS, 40% Glycerol (glycerin, glycerine), 0.05% BSA"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Isotype",
+      "value": "IgG"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Clonality",
+      "value": "Monoclonal"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Purification technique",
+      "value": "Affinity purification Protein A"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Form",
+      "value": "Liquid"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Reactive species",
+      "value": [
+        "Human"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Host species",
+      "value": "Rabbit"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Applications",
+      "value": [
+        "WB"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Citation Count",
+      "value": 2
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Concentration",
+      "value": "0.488 mg/mL"
+    }
+  ]
+}</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="preload" href="/eds/styles/styles.css" as="style">
+    <link rel="preload" href="/eds/placeholders.json" as="fetch" crossorigin=""><!-- TRANSLATION SCRIPT (runs before main JS) -->
+    <script>
+  (function () {
+    function getLocale() {
+      const host = window.location.hostname;
+      const pathname = window.location.pathname;
+      const pathLocale = pathname.split('/')[1]?.toLowerCase();
+      if (pathLocale === 'jp-ja') return 'ja-jp';
+      if (pathLocale === 'ko-kr' || pathLocale === 'ko') return 'ko';
+      if (host.includes('.co.jp') || host.includes('-jp')) return 'ja-jp';
+      if (host.includes('.cn') || host.includes('-cn')) return 'zh-cn';
+      const locale = pathname.split('/')[1];
+      return locale ? locale.toLowerCase() : 'en-us';
+    }
+
+    function getContentLanguage(locale) {
+      const normalizedLocale = (locale || '').toLowerCase();
+      // Live locales for content-language. Add future locales here.
+      const contentLanguageByLocale = {
+        ko: 'ko',
+        'ko-kr': 'ko',
+        // 'en-us': 'en',
+        // 'zh-cn': 'zh',
+        // 'ja-jp': 'ja',
+        // 'jp-ja': 'ja',
+      };
+
+      return contentLanguageByLocale[normalizedLocale] || '';
+    }
+
+    const locale = getLocale();
+    const contentLanguage = getContentLanguage(locale);
+    if (contentLanguage) {
+      const meta = document.createElement('meta');
+      meta.setAttribute('http-equiv', 'content-language');
+      meta.setAttribute('content', contentLanguage);
+      document.head.appendChild(meta);
+    }
+
+    if (locale !== 'en-us') {
+      const script = document.createElement('script');
+      script.src = 'https://www.onelink-edge.com/moxie.min.js';
+      script.setAttribute('referrerpolicy', 'no-referrer-when-downgrade');
+      script.setAttribute('type', 'text/javascript');
+      script.setAttribute('data-oljs', locale === 'ja-jp' || locale === 'zh-cn' ? 'P40B9-6A17-377D-0038' : 'P2CB2-36A8-D4D6-47C9');
+      document.head.appendChild(script);
+    }
+  })();
+</script>
+    <script src="/eds/scripts/aem.js" type="module"></script>
+    <script src="/eds/scripts/scripts.js" type="module"></script>
+    <link rel="stylesheet" href="/eds/styles/styles.css">
+    <noscript>
+      <style>
+    body {
+      display: block;
+    }
+  </style>
+      <div class="js-disabled-warning" style="text-align: center; padding: 20px;">JavaScript is disabled in your browser. Please enable JavaScript to view this website.</div>
+    </noscript>
+  </head>
+  <body>
+    <header></header>
+    <main>
+      <div>
+        <div class="breadcrumb">
+          <div>
+            <div></div>
+          </div>
+        </div>
+        <div class="product-header reduced-width">
+          <div>
+            <div><em>AB186436</em></div>
+            <div>
+              <h1 id="重组anti-mlc1抗体epr109422---n-terminal">重组Anti-MLC1抗体[EPR10942(2)] - N-terminal</h1>
+              <h2 id="anti-mlc1-antibody-epr109422---n-terminal">Anti-MLC1 antibody [EPR10942(2)] - N-terminal</h2>
+              <ul>
+                <li>RabMAb</li>
+                <li>Recombinant</li>
+                <li><a href="#">了解详情</a></li>
+              </ul>
+              <p>Be the first to review this product! <a href="https://www.abcam.com/reviews/submit-review?productCode=">Submit a review</a></p>
+              <p>|</p>
+              <p><em>(2 Publications)</em></p>
+            </div>
+            <div>
+              <p>Rabbit Recombinant Monoclonal MLC1 antibody. N-terminal. Suitable for WB and reacts with Human samples. Cited in 2 publications.</p>
+              <p>查看别名</p>
+              <p>KIAA0027, WKL1, MLC1, Membrane protein MLC1, Megalencephalic leukoencephalopathy with subcortical cysts protein 1</p>
+            </div>
+          </div>
+        </div>
+        <div class="product-overview reduced-width">
+          <div>
+            <div>2 Images</div>
+          </div>
+          <div>
+            <div>
+              <img src="https://content.abcam.com/products/images/mlc1-antibody-epr109422-n-terminal-ab186436--western-blot-img81747.jpg/_jcr_content/renditions/webp-768.webp" alt="Western blot - Anti-MLC1 antibody [EPR10942(2)] - N-terminal (AB186436)" loading="lazy">
+            </div>
+            <div>
+              <ul>
+                <li>WB</li>
+              </ul>
+              <p><strong>Supplier Data</strong></p>
+              <h6 id="western-blot---anti-mlc1-antibody-epr109422---n-terminal-ab186436">Western blot - Anti-MLC1 antibody [EPR10942(2)] - N-terminal (AB186436)</h6>
+              <p>The observed MW is lower than the predicted 41kDa, which may be due to the high hydrophobicity of the protein.</p>
+              <p>All lanes:</p>
+              <p>Western blot - Anti-MLC1 antibody [EPR10942(2)] - N-terminal (ab186436) at 1/1000 dilution</p>
+              <p>All lanes:</p>
+              <p>Human hippocampus lysate at 10 µg</p>
+              <p><strong>Secondary</strong></p>
+              <p>All lanes:</p>
+              <p>Anti-Rabbit IgG (HRP), specific to the non-reduced form of IgG at 1/1000 dilution</p>
+              <p>Predicted band size: 41 kDa</p>
+              <p><em>false</em></p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <img src="https://content.abcam.com/products/images/mlc1-antibody-epr109422-n-terminal-ab186436--western-blot-img81749.jpg/_jcr_content/renditions/webp-768.webp" alt="Western blot - Anti-MLC1 antibody [EPR10942(2)] - N-terminal (AB186436)" loading="lazy">
+            </div>
+            <div>
+              <ul>
+                <li>WB</li>
+              </ul>
+              <p><strong>Supplier Data</strong></p>
+              <h6 id="western-blot---anti-mlc1-antibody-epr109422---n-terminal-ab186436-1">Western blot - Anti-MLC1 antibody [EPR10942(2)] - N-terminal (AB186436)</h6>
+              <p>The observed MW is lower than the predicted 41kDa, which may be due to the high hydrophobicity of the protein.</p>
+              <p>All lanes:</p>
+              <p>Western blot - Anti-MLC1 antibody [EPR10942(2)] - N-terminal (ab186436) at 1/10000 dilution</p>
+              <p>All lanes:</p>
+              <p>Human hypothalamus lysate at 20 µg</p>
+              <p><strong>Secondary</strong></p>
+              <p>All lanes:</p>
+              <p>Anti-Rabbit IgG (HRP), specific to the non-reduced form of IgG at 1/1000 dilution</p>
+              <p>Predicted band size: 41 kDa</p>
+              <p><em>false</em></p>
+            </div>
+          </div>
+        </div>
+        <div class="product-variations reduced-width">
+          <div>
+            <div>
+              <h3 id="不同偶联物与剂型-1">不同偶联物与剂型 (1)</h3>
+            </div>
+          </div>
+          <div>
+            <div>
+              <ul>
+                <li>
+                  <p><a href="/products/primary-antibodies/mlc1-antibody-epr109422-bsa-and-azide-free-ab250888">Carrier free</a></p>
+                  <p>Anti-MLC1 antibody [EPR10942(2)] - BSA and Azide free</p>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="product-keyfacts pdp-key-facts reduced-width expand-block">
+          <div>
+            <div>
+              <h3 id="关键信息">关键信息</h3>
+            </div>
+          </div>
+          <div>
+            <div>
+              <h6 id="宿主种属">宿主种属</h6>
+              <p>Rabbit</p>
+            </div>
+            <div>
+              <h6 id="克隆">克隆</h6>
+              <p>Monoclonal</p>
+            </div>
+            <div>
+              <h6 id="克隆号">克隆号</h6>
+              <p>EPR10942(2)</p>
+            </div>
+            <div>
+              <h6 id="亚型">亚型</h6>
+              <p>IgG</p>
+            </div>
+            <div>
+              <h6 id="不含载体蛋白">不含载体蛋白</h6>
+              <p>No</p>
+            </div>
+            <div>
+              <h6 id="反应种属">反应种属</h6>
+              <p>Human</p>
+            </div>
+            <div>
+              <h6 id="应用">应用</h6>
+              <p>WB</p>
+              <p><a href="#">applications</a></p>
+            </div>
+            <div>
+              <h6 id="免疫原">免疫原</h6>
+              <p>The exact immunogen used to generate this antibody is proprietary information.</p>
+            </div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="related-products reduced-width">
+          <div>
+            <div>
+              <h3 id="搭配使用产品">搭配使用产品</h3>
+            </div>
+            <div>
+              <h5 id="primary-antibodies">Primary Antibodies</h5>
+              <p>AB16667</p>
+              <p><a href="/products/primary-antibodies/ki67-antibody-sp6-ab16667">Anti-Ki67 antibody [SP6]</a></p>
+              <p></p>
+              <p><em>BOND RX™ Validated|KO Validated|RabMAb|Advanced Validation|Recombinant|20ul selling size</em></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/ki67-antibody-sp6-ab16667--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img417456.jpg" alt="Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Ki67 antibody [SP6] (AB16667)" loading="lazy">
+              </p>
+              <ul>
+                <li>5</li>
+                <li>133</li>
+              </ul>
+            </div>
+            <div>
+              <h5 id="primary-antibodies-1">Primary Antibodies</h5>
+              <p>AB157747</p>
+              <p><a href="/products/primary-antibodies/myosin-light-chain-phospho-s1-antibody-ab157747">Anti-Myosin light chain (phospho S1) antibody</a></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/myosin-light-chain-phospho-s1-antibody-ab157747--immunocytochemistry-immunofluorescence-img129255.jpg" alt="Immunocytochemistry/ Immunofluorescence - Anti-Myosin light chain (phospho S1) antibody (AB157747)" loading="lazy">
+              </p>
+              <ul>
+                <li>0</li>
+                <li>0</li>
+              </ul>
+            </div>
+            <div>
+              <h5 id="primary-antibodies-2">Primary Antibodies</h5>
+              <p>AB92721</p>
+              <p><a href="/products/primary-antibodies/myosin-light-chain-2-antibody-epr3741-ab92721">Anti-Myosin Light Chain 2 antibody [EPR3741]</a></p>
+              <p></p>
+              <p><em>20ul selling size|BOND RX™ Validated|RabMAb|Recombinant</em></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/myosin-light-chain-2-antibody-epr3741-ab92721--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img179167.jpg" alt="Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Myosin Light Chain 2 antibody [EPR3741] (AB92721)" loading="lazy">
+              </p>
+              <ul>
+                <li>3</li>
+                <li>5</li>
+              </ul>
+            </div>
+            <div>
+              <h5 id="assay-kits">Assay Kits</h5>
+              <p>AB227903</p>
+              <p><a href="/products/elisa-kits/human-cdkn2a-p16ink4a-elisa-kit-ab227903">Human CDKN2A/p16INK4a ELISA Kit</a></p>
+              <p></p>
+              <p><em>Recombinant|SimpleStep</em></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/human-cdkn2a-p16ink4a-elisa-kit-ab227903--elisa-img447930.jpg" alt="ELISA - Human CDKN2A/p16INK4a ELISA Kit (AB227903)" loading="lazy">
+              </p>
+              <ul>
+                <li>0</li>
+                <li>0</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-reactivity reduced-width">
+          <div>
+            <div>
+              <h3 id="反应性数据">反应性数据</h3>
+            </div>
+          </div>
+          <div>
+            <div>{ "title": "Reactivity Data", "filters": { "stats": ["", "Species", "Dilution Info", "Notes"], "tabs": { "all-applications": {"fullname" : "All Applications", "shortname": "All Applications"}, "WB" : {"fullname" : "Western blot", "shortname":"WB"} }, "product-promise": { "all": "all", "testedAndGuaranteed": "tested", "guaranteed": "expected", "predicted": "predicted", "notRecommended": "not-recommended" } }, "values": { "Human": { "WB-species-checked": "testedAndGuaranteed", "WB-species-dilution-info": "1/1000 - 1/10000", "WB-species-notes": "&#x3C;p>&#x3C;/p>" } } }</div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-notes reduced-width">
+          <div>
+            <div>
+              <h3 id="产品详情">产品详情</h3>
+            </div>
+          </div>
+          <div>
+            <div>
+              <p><strong>Patented technology</strong><br>Our RabMAb<sup>®</sup> technology is a patented hybridoma-based technology for making rabbit monoclonal antibodies. For details on our patents, please refer to <a href="/legal/rabmab-patents">RabMAb<sup>®</sup> patents</a>.</p>
+              <p><strong>What are the advantages of a recombinant monoclonal antibody?</strong><br>This product is a recombinant monoclonal antibody, which offers several advantages including:</p>
+              <ul>
+                <li>- High batch-to-batch consistency and reproducibility</li>
+                <li>- Improved sensitivity and specificity</li>
+                <li>- Long-term security of supply</li>
+                <li>- Animal-free batch production</li>
+              </ul>
+              <p>For more information, read more on <a href="/products/primary-antibodies/monoclonal-recombinant-antibodies/recombinant-antibodies">recombinant antibodies</a>.</p>
+            </div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-storage-info reduced-width">
+          <div>
+            <div>
+              <h3 id="性能和储存信息">性能和储存信息</h3>
+            </div>
+          </div>
+          <div>
+            <div>
+              <h5 id="形式">形式</h5>
+            </div>
+            <div>Liquid</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="纯化工艺">纯化工艺</h5>
+            </div>
+            <div>Affinity purification Protein A</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="存储溶液">存储溶液</h5>
+            </div>
+            <div>pH: 7.2 - 7.4 Preservative: 0.01% Sodium azide Constituents: PBS, 40% Glycerol (glycerin, glycerine), 0.05% BSA</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="运输条件">运输条件</h5>
+            </div>
+            <div>Conditional Ambient</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="推荐的短期储存时间">推荐的短期储存时间</h5>
+            </div>
+            <div>1-2 weeks</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="推荐的短期储存条件">推荐的短期储存条件</h5>
+            </div>
+            <div>+4°C</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="推荐的长期储存条件">推荐的长期储存条件</h5>
+            </div>
+            <div>-20°C</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="分装信息">分装信息</h5>
+            </div>
+            <div>Upon delivery aliquot</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="储存信息">储存信息</h5>
+            </div>
+            <div>Avoid freeze / thaw cycle</div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-supplementary-info reduced-width">
+          <div>
+            <div>
+              <h3 id="补充信息">补充信息</h3>
+              <p>This supplementary information is collated from multiple sources and compiled automatically.</p>
+            </div>
+          </div>
+          <div>
+            <div>MLC1 also known as the Megalencephalic Leukoencephalopathy with subcortical Cysts 1 protein is a membrane protein with a molecular mass of approximately 24 kDa. It expresses mainly in the brain especially in astrocytes and oligodendrocytes. MLC1 localizes in the perivascular astrocytic processes which indicates its involvement in maintaining ion homeostasis in the brain. Its primary function revolves around cellular processes related to water and ion transport.</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="biological-function-summary">Biological function summary</h5>
+              <p>The MLC1 protein is linked to the regulation of ion channels and is part of a larger protein complex on the astrocyte cell membranes. This complex plays a role in the astrocytic response to osmotic stress contributing to cellular volume regulation. MLC1 influences critical cellular mechanisms through its interactions with other proteins in the complex helping to stabilize ion concentrations and supporting proper brain function under various stress conditions.</p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <h5 id="pathways">Pathways</h5>
+              <p>MLC1 contributes significantly to the osmoregulatory signaling pathways and modulates the astrocyte-neuron communication network. It has interactions with proteins like GlialCAM and ClC-2 which are essential components of the regulatory pathways controlling astrocyte ion homeostasis. These pathways ensure the maintenance of electrochemical gradients important for neuronal signaling and overall brain homeostasis.</p>
+            </div>
+          </div>
+          <div>
+            <div>MLC1 links directly to megalencephalic leukoencephalopathy with subcortical cysts (MLC) a rare neurodegenerative disorder. Mutations in the MLC1 gene often result in dysfunctional protein which leads to improper ion and water balance in the brain. This condition associates with cognitive and motor deficits. It also connects with the GlialCAM protein which can exacerbate or contribute to the development of MLC when mutated highlighting the importance of the MLC1-GlialCAM interaction in maintaining brain health.</div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-protocols reduced-width">
+          <div>
+            <div>
+              <h3 id="产品实验方案">产品实验方案</h3>
+            </div>
+          </div>
+          <div>
+            <div>For this product, it's our understanding that no specific protocols are required. You can visit:</div>
+            <div>
+              <ul>
+                <li>Visit the <a href="/technical-resources/protocols">General protocols</a></li>
+                <li>Visit the <a href="/technical-resources/troubleshooting">Troubleshooting</a></li>
+              </ul>
+            </div>
+          </div>
+          <div>
+            <div></div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-target-data reduced-width">
+          <div>
+            <div>
+              <h3 id="靶点信息">靶点信息</h3>
+            </div>
+          </div>
+          <div>
+            <div>Transmembrane protein mainly expressed in brain astrocytes that may play a role in transport across the blood-brain and brain-cerebrospinal fluid barriers (PubMed : 22328087). Regulates the response of astrocytes to hypo-osmosis by promoting calcium influx (PubMed : 22328087). May function as regulatory protein of membrane protein complexes such as ion channels (Probable).</div>
+          </div>
+          <div>
+            <div><a href="/targets/mlc1/32625">See full target information MLC1</a></div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-publications reduced-width">
+          <div>
+            <div>
+              <h3 id="文献-2">文献 (2)</h3>
+              <p>Recent publications for all applications. Explore the <a href="/products/publications?productId=ab186436">full list</a> and refine your search</p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <p>The Journal of neuroscience : the official journal of the Society for Neuroscience 43:8043-8057 <a href="https://www.ncbi.nlm.nih.gov/pubmed/37722850?dopt=Abstract">PubMed37722850</a></p>
+              <p>2023</p>
+            </div>
+            <div>Glial Cell Adhesion Molecule (GlialCAM) Determines Proliferative versus Invasive Cell States in Glioblastoma.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Arpan De,John M Lattier,John E Morales,Jack R Kelly,Xiaofeng Zheng,Zhihua Chen,Sumod Sebastian,Zahra Nassiri Toosi,Jason T Huse,Frederick F Lang,Joseph H McCarty</div>
+          </div>
+          <div>
+            <div>
+              <p>Scientific reports 8:12389 <a href="https://www.ncbi.nlm.nih.gov/pubmed/30120299?dopt=Abstract">PubMed30120299</a></p>
+              <p>2018</p>
+            </div>
+            <div>Transcriptional network analysis of human astrocytic endfoot genes reveals region-specific associations with dementia status and tau pathology.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Matthew J Simon,Marie X Wang,Charles F Murchison,Natalie E Roese,Erin L Boespflug,Randall L Woltjer,Jeffrey J Iliff</div>
+          </div>
+          <div>
+            <div><a href="/products/publications?productId=ab186436">View all publications</a></div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="customer-reviews reduced-width">
+          <div>
+            <div></div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-buybox">
+          <div>
+            <div></div>
+          </div>
+        </div>
+        <div class="product-downloads">
+          <div>
+            <div></div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>right-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="recently-viewed">
+          <div>
+            <div></div>
+          </div>
+        </div>
+        <div class="product-pricing hidden">
+          <div>
+            <div>Price: Starts from ¥2515</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-promise reduced-width">
+          <div>
+            <div>
+              <h3 id="abcam-product-promise">Abcam Product Promise</h3>
+            </div>
+          </div>
+          <div>
+            <div>我们致力于为您的研究提供高质量的试剂，为您科研的每一步提供支持。若我们的产品未能达到预期性能，我们向您提供 Abcam Product Promise 保障。</div>
+            <div>详情请参阅我们的<a href="/legal/product-promise-terms-conditions">条款与条件。</a></div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <p>Please note: All products are 'FOR RESEARCH USE ONLY. NOT FOR USE IN DIAGNOSTIC OR THERAPEUTIC PROCEDURES'.</p>
+        <p>For licensing inquiries, please contact partnerships@abcam.com</p>
+      </div>
+    </main>
+    <footer></footer>
+  </body>
+</html>

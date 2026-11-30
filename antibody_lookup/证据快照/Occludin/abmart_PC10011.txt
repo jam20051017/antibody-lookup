@@ -1,0 +1,226 @@
+首页
+抗体定制
+目录抗体
+产品与服务
+研究领域
+艾比玛特
+人才计划
+蛋白质研究服务 目录抗体
+产品类型
+经典一抗
+二抗
+标签/内参抗体
+Beads抗体
+病理诊断与药物研发
+直标流式抗体
+模式小物种抗体
+辅助产品
+小分子抑制剂
+核酸研究试剂
+细胞因子
+重组蛋白
+酶标试剂盒
+PC10011
+复制
+货号
+规格
+价格(￥)
+PC10011S
+50ul
+2,100
+PC10011M
+100ul
+3,900
+
+以上产品均有现货供应
+
+订购咨询： orders@ab-mart.com
+
+订货热线： 4006-123-828
+
+技术支持：15618194176
+
+经销商名录：点击查看
+
+
+
+
+Note:  Application as IHC, only suitable for histochemical staining or fluorescence staining of paraffin-embedded sections. Application as ICC/IF, suitable for histochemical or fluorescent staining of frozen sections, as well as chemical and fluorescent staining at the cellular level.
+
+注意：抗体应用为IHC的，抗体只适合于石蜡切片的组化染色或者荧光染色。
+
+抗体应用为IF/ICC的，抗体适合于冰冻切片的组化染色或者荧光染色，以及细胞水平的化学染色和荧光染色。
+
+ABMART实验方案下载
+
+    蛋白质免疫共沉淀
+
+    蛋白质印迹
+
+    免疫荧光
+
+    免疫组化
+
+    膜再生
+
+    植物BPP法变性蛋白提取
+
+    组织制备成单细胞悬液
+
+经典一抗-Occludin Rabbit pAb
+Datasheet
+Background
+收起
+
+This gene encodes an integral membrane protein which is located at tight junctions. This protein may be involved in the formation and maintenance of the tight junction. The possibility of several alternatively spliced products has been suggested but the full nature of these products has not been described. [provided by RefSeq].
+
+Alternative Name
+收起
+
+Occludin, Occludin-1; Occludin1; Occludin 1; FLJ08163; BLCPMG; FLJ18079; FLJ77961; FLJ94056; MGC34277; Occludin; OCLN; OCLN_HUMAN; Tight junction protein occludin.
+
+Reactivity
+收起
+
+Mouse,Rat,Human
+
+Application
+收起
+
+WB,IP,FC
+
+Recommended Dilution
+收起
+
+WB 1:500-1:2000
+IP 1:50-1:200
+FC 2µg/Test
+
+Application Image
+收起
+FC
+WB
+	
+
+Blank control: Mouse kidney. Primary Antibody (green line): Rabbit Anti-Occludin antibody (PC10011) Dilution: 3μg /10^6 cells; Isotype Control Antibody (orange line): Rabbit IgG . Secondary Antibody : Goat anti-rabbit IgG-PE Dilution: 1μg /test. Protocol The cells were incubated in 5%BSA to block non-specific protein-protein interactions for 30 min at at room temperature .Cells stained with Primary Antibody for 30 min at room temperature. The secondary antibody used for 40 min at room temperature. Acquisition of 20,000 events was performed.
+
+
+	
+
+Blank control: MCF7. Primary Antibody (green line): Rabbit Anti-Occludin antibody (PC10011) Dilution: 1μg /10^6 cells; Isotype Control Antibody (orange line): Rabbit IgG . Secondary Antibody : Goat anti-rabbit IgG-FITC Dilution: 1μg /test. Protocol The cells were incubated in 5%BSA to block non-specific protein-protein interactions for 30 min at room temperature .Cells stained with Primary Antibody for 30 min at room temperature. The secondary antibody used for 40 min at room temperature. Acquisition of 20,000 events was performed.
+
+
+	
+
+Blank control(blue): 293T(fixed with 2% paraformaldehyde (10 min) and then permeabilized with ice-cold 90% methanol for 30 min on ice). Primary Antibody: Rabbit Anti-Occludin/FITC Conjugated antibody (PC10011 /FITC), Dilution: 1μg in 100 μL 1X PBS containing 0.5% BSA; Isotype Control Antibody: Rabbit IgG/FITC(orange) ,used under the same conditions.
+
+Molecular Weight
+收起
+
+59kD
+
+Gene ID
+收起
+
+18260
+
+UniProt Accession
+收起
+
+Q61146
+
+Database Link
+收起
+
+https://www.uniprot.org/uniprotkb/Q61146
+
+Subcellular Location
+收起
+
+Membrane; Multi-pass membrane protein. Cell junction, tight junction.
+
+Specificity
+收起
+
+Localized at tight junctions of both epithelial and endothelial cells. Highly expressed in kidney. Not detected in testis.
+
+Immunogen
+收起
+
+KLH conjugated synthetic peptide derived from human Occludin
+
+Source
+收起
+
+Rabbit
+
+Clonality
+收起
+
+Polyclonal
+
+Isotype
+收起
+
+IgG
+
+Purification Method
+收起
+
+affinity purified by Protein A
+
+Formulation
+收起
+
+Liquid
+
+Buffer
+收起
+
+0.01M TBS (pH7.4) with 1% BSA, 0.02% Proclin300 and 50% Glycerol.
+
+Storage Conditions
+收起
+
+Shipped at 4℃. Store at -20℃ for one year. Avoid repeated freeze/thaw cycles.
+
+References
+收起
+Articles(1)
+咨询在线客服
+
+艾比玛特医药科技（上海）有限公司
+上海市徐汇区桂平路333号聚科生物园区1号楼1-3层
+
+邮箱：market@ab-mart.com
+
+应聘职位：hr@ab-mart.com
+
+订购专线：4006-123-828
+
+销售电话：13916964679（微信同号）
+
+技术支持：15618194176（微信同号）
+
+华南经销商负责（广东，广西，福建，海南）：
+程经理：手机18616261485（微信同号）
+华北经销商负责（北京，天津，河北）：
+徐经理：手机15618191473（微信同号）
+南方经销商负责：
+
+陆经理：手机13122837132（微信同号）
+北方及西南经销商负责：
+
+张经理：手机13122150513（微信同号）
+
+      微信客服
+
+沪ICP备17056956号-2    沪公网安备31010402336882号
+
+公司历史
+研究领域
+产品和服务
+技术讲座
+发表文献
+招贤纳才
+咨询客服

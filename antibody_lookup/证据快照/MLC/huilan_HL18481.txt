@@ -1,0 +1,1 @@
+{"apps": "WB,IHC,mIHC,IF", "react": "Human,Mouse,Rat", "host": "Rabbit"}

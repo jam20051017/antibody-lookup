@@ -1,0 +1,1 @@
+{"react": "Human,Mouse,Rat", "apps": "WB,IHC,IF,ELISA", "host": "Rabbit", "type": "Rabbit Polyclonal antibody"}

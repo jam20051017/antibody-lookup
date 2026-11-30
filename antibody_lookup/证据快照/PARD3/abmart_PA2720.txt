@@ -1,0 +1,196 @@
+首页
+抗体定制
+目录抗体
+产品与服务
+研究领域
+艾比玛特
+人才计划
+蛋白质研究服务 目录抗体
+产品类型
+经典一抗
+二抗
+标签/内参抗体
+Beads抗体
+病理诊断与药物研发
+直标流式抗体
+模式小物种抗体
+辅助产品
+小分子抑制剂
+核酸研究试剂
+细胞因子
+重组蛋白
+酶标试剂盒
+PA2720
+复制
+货号
+规格
+价格(￥)
+PA2720S
+50μl
+2,100
+PA2720M
+100μl
+3,900
+
+以上产品均有现货供应
+
+订购咨询： orders@ab-mart.com
+
+订货热线： 4006-123-828
+
+技术支持：15618194176
+
+经销商名录：点击查看
+
+
+
+
+Note:  Application as IHC, only suitable for histochemical staining or fluorescence staining of paraffin-embedded sections. Application as ICC/IF, suitable for histochemical or fluorescent staining of frozen sections, as well as chemical and fluorescent staining at the cellular level.
+
+注意：抗体应用为IHC的，抗体只适合于石蜡切片的组化染色或者荧光染色。
+
+抗体应用为IF/ICC的，抗体适合于冰冻切片的组化染色或者荧光染色，以及细胞水平的化学染色和荧光染色。
+
+ABMART实验方案下载
+
+    蛋白质免疫共沉淀
+
+    蛋白质印迹
+
+    免疫荧光
+
+    免疫组化
+
+    膜再生
+
+    植物BPP法变性蛋白提取
+
+    组织制备成单细胞悬液
+
+经典一抗-PARD3 Antibody
+Datasheet
+Background
+收起
+
+Rabbit polyclonal antibody to PARD3
+
+Alternative Name
+收起
+
+Partitioning defective 3 homolog (PAR-3) (PARD-3) (Atypical PKC isotype-specific-interacting protein) (ASIP) (CTCL tumor antigen se2-5) (PAR3-alpha) PARD3 PAR3 PAR3A
+
+Reactivity
+收起
+
+Human,Mouse,Rat,Chicken
+
+Application
+收起
+
+WB,IHC
+
+Application Image
+收起
+WB
+IHC
+
+Western blot analysis of PARD3 expression in HeLa (A), A431 (B), MCF7 (C) whole cell lysates.
+
+Recommended Dilution
+收起
+
+WB 1:500-1:1000
+IHC 1:50-1:200
+
+Molecular Weight
+收起
+
+152kD
+
+Gene Symbol
+收起
+
+PARD3
+
+UniProt Accession
+收起
+
+q8tew0
+
+Database Link
+收起
+
+https://www.uniprot.org/uniprotkb/q8tew0
+
+Source
+收起
+
+Rabbit
+
+Clonality
+收起
+
+Polyclonal
+
+Isotype
+收起
+
+Rabbit IgG
+
+Specificity
+收起
+
+Recognizes endogenous levels of PARD3 protein.
+
+Research Area
+收起
+
+Cell adhesion #Cell cycle
+
+Buffer
+收起
+
+PBS, pH 7.3, 30% glycerol, and 0.01% sodium azide.
+
+Storage Conditions
+收起
+
+Store at -20°C long term.
+
+咨询在线客服
+
+艾比玛特医药科技（上海）有限公司
+上海市徐汇区桂平路333号聚科生物园区1号楼1-3层
+
+邮箱：market@ab-mart.com
+
+应聘职位：hr@ab-mart.com
+
+订购专线：4006-123-828
+
+销售电话：13916964679（微信同号）
+
+技术支持：15618194176（微信同号）
+
+华南经销商负责（广东，广西，福建，海南）：
+程经理：手机18616261485（微信同号）
+华北经销商负责（北京，天津，河北）：
+徐经理：手机15618191473（微信同号）
+南方经销商负责：
+
+陆经理：手机13122837132（微信同号）
+北方及西南经销商负责：
+
+张经理：手机13122150513（微信同号）
+
+      微信客服
+
+沪ICP备17056956号-2    沪公网安备31010402336882号
+
+公司历史
+研究领域
+产品和服务
+技术讲座
+发表文献
+招贤纳才
+咨询客服

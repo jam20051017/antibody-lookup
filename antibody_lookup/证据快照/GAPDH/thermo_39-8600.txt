@@ -1,0 +1,230 @@
+一抗
+应用
+靶标种属
+联系我们
+货号直购
+登录
+Loading ...
+Primary Antibodies › GAPDH Antibodies
+
+Invitrogen
+
+GAPDH Monoclonal Antibody (ZG003) 
+ 高级验证
+ 88个已发表图片
+ 116 篇参考文献
+查看其他81个GAPDH抗体
+
+促销 
+
+货号 39-8600
+ 
+Price (CNY)
+979.00
+Special offer
+Online exclusive
+Ends: 31-Dec-2026
+1,399.00
+Save 420.00
+100 µg
+ 
+有货
+查看价格
+
+批量或定制请求
+添加到购物车
+ 说明书
+ 证书
+ 实验方案
+ 问题与答案
+ 技术支持
+ 3D 表位 新
+抗体检测数据 (8)
+已发表图片 (88)
+高级验证 (1)
+Application
+
+图: 1 / 97
+
+GAPDH Antibody (39-8600) in ICC/IF
+Immunofluorescence analysis of GAPDH was performed using 70% confluent log phase HeLa cells. The cells were fixed with 4% paraformaldehyde for 10 minutes, permeabilized with 0.1% Triton™ X-100 for 15 minutes, and blocked with 2% BSA for 45 minutes at room temperature. The cells were labeled with GAPDH Monoclonal Antibody (ZG003) (Product # 39-8600) at 2 µg/mL in 0.1% BSA, incubated at 4 degree celsius overnight and then labeled with Donkey anti-Mouse IgG (H+L) Highly Cross-Adsorbed Secondary Antibody, Alexa Fluor™ Plus 488 (Product # A3276... View More
+
+Please note: We are reviewing Western blot images included in the antibody testing data in our catalog, including those provided by third parties. Unless expressly labeled or annotated as “raw-unedited”, Western blot images included in the antibody testing data in our catalog may have been edited, optimized or otherwise adjusted for presentation.
+
+产品信息
+应用
+建议稀释比
+已发表文章
+免疫印迹 (WB)
+0.5-2 µg/mL
+查看103篇已发表文章
+免疫组化 (IHC)
+-
+查看3篇已发表文章
+免疫组化（石蜡） (IHC (P))
+1:20-1:200
+-
+免疫细胞化学 (ICC/IF)
+1-2 µg/mL
+查看3篇已发表文章
+流式细胞分析 (Flow)
+-
+查看1篇已发表文章
+酶联免疫吸附实验 (ELISA)
+Assay-dependent
+-
+其他PubMed (Misc)
+-
+查看6篇已发表文章
+产品规格
+种属反应
+Human, Mouse
+已发表种属
+Dog, Guinea pig, Human, Mouse, Rabbit, Rat
+宿主/亚型
+Mouse / IgG1, kappa
+分类
+Monoclonal
+类型
+Antibody
+克隆号
+ZG003
+抗原
+Recombinant full-length human GAPDH protein
+3D表位/免疫原
+偶联物
+Unconjugated
+形式
+Liquid
+浓度
+0.5 mg/mL
+规格
+100 µg
+纯化类型
+Protein A
+保存液
+PBS, pH 7.4
+内含物
+0.1% sodium azide
+保存条件
+-20°C
+运输条件
+Ambient (domestic); Wet ice (international)
+RRID
+AB_2533438
+靶标信息
+
+GAPDH (Glyceraldehyde-3-phosphate dehydrogenase) is a catalytic enzyme commonly known to be involved in glycolysis. GAPDH exists as a tetramer of identical 37-kDa subunits and catalyzes the reversible reduction of 1,3-bisphosphoglycerate to glyceraldehyde 3-phosphophate in the presence of NADPH. Apart from playing a key role in glycolysis, GAPDH is ubiquitously expressed and displays other activities unrelated to its glycolytic function. GAPDH is reported to be involved in the processes of DNA replication, DNA repair, nuclear RNA export, membrane fusion and microtubule bundling. Studies provide evidence of GAPDH playing an essential part in gene expression observed in apoptosis and as part of the cellular phenotype of age-related neurodegenerative diseases. Further, GAPDH is involved in other cellular processes ranging from membrane fusion, and neuronal apoptosis in cancer. GAPDH is reported to bind to a variety of other proteins, including the amyloid precursor protein, mutations in which cause some forms of Alzheimer's disease (AD), and the polyglutamine tracts of Huntingtin, the protein product aberrant forms of which are causative of Huntington's disease. Associations between GAPDH, actin and tubulin have also be reported. Since GAPDH is expressed at high levels in most tissues, it is useful as protein loading control in Western Blot analysis.
+
+仅用于科研。不用于诊断过程。未经明确授权不得转售。
+
+生物信息学
+
+蛋白别名: AAG9; aging-associated gene 9 protein; EC 1.2.1.12; epididymis secretory protein Li 278; epididymis secretory sperm binding protein Li 162eP; GAPD; GAPDH; GAPDH-2; glyceraldehyde 3-phosphate dehydrogenase (EC 1.2.1.12); glyceraldehyde-3-phosphate dehydrogenase; glyceraldehyde-3-phosphate dehydrogenase (EC 1.2.1.12); HGNC:4141; MGC88685; OCAS, p38 component; Oct1 coactivator in S phase, 38 Kd component; peptidyl-cysteine S-nitrosylase GAPDH; similar to Homo sapiens glyceraldehyde-3-phosphate dehydrogenase (GAPDH) mRNA with GenBank Accession Number M33197.1; spermatogenic cell-specific glyceraldehyde 3-phosphate dehydrogenase 2; spermatogenic glyceraldehyde-3-phosphate dehydrogenase; unnamed protein product
+
+查看更多
+
+基因别名: G3PD; GAPD; Gapd-s; GAPD2; GAPDH-2; GAPDS; HEL-S-162eP; HEL-S-278; HSD-35
+
+UniProt ID: (Human) P04406, (Human) O14556, (Mouse) P16858, (Mouse) Q64467
+
+Entrez Gene ID: (Human) 2597, (Human) 26330, (Mouse) 14433, (Mouse) 14447
+
+功能
+glyceraldehyde-3-phosphate dehydrogenase (NAD+) (phosphorylating) activity
+protein binding
+microtubule binding
+oxidoreductase activity, acting on the aldehyde or oxo group of donors, NAD or NADP as acceptor
+aspartic-type endopeptidase inhibitor activity
+peptidyl-cysteine S-nitrosylase activity
+identical protein binding
+NADP binding
+NAD binding
+disordered domain specific binding
+enzyme binding
+参与通路
+glucose metabolic process
+glycolytic process
+sperm motility
+positive regulation of glycolytic process
+microtubule cytoskeleton organization
+gluconeogenesis
+regulation of macroautophagy
+negative regulation of translation
+positive regulation of type I interferon production
+peptidyl-cysteine S-trans-nitrosylation
+positive regulation of I-kappaB kinase/NF-kappaB signaling
+protein stabilization
+neuron apoptotic process
+canonical glycolysis
+antifungal innate immune response
+antimicrobial humoral immune response mediated by antimicrobial peptide
+cellular response to interferon-gamma
+negative regulation of formation of translation preinitiation complex
+positive regulation of cytokine production
+negative regulation of endopeptidase activity
+killing of cells of other organism
+glyceraldehyde-3-phosphate biosynthetic process
+defense response to fungus
+性能保障
+
+只要您发现Invitrogen抗体在实验中的表现与网站或说明书的所述内容不符，您即可享受免费退换货服务。*
+
+了解更多
+随时为您服务
+
+获取常见问题的专家解答，或者直接联系我们的技术专家，咨询应用、设备、常规产品使用问题。
+
+联系技术支持
+订购
+订单状态查询
+订单支持
+货号直购
+现货供应中心
+电子采购
+支持
+帮助&支持
+联系我们 - 400 820 8982
+仪器咨询与报价
+技术支持中心
+查找文件&证书
+渠道合作伙伴授权查询
+报告网站问题
+资源
+学习中心
+促销
+活动&研讨会
+社交媒体
+关于赛默飞
+关于我们
+招聘 
+投资者关系 
+新闻 
+社会责任 
+商标
+政策和通知
+品牌
+Thermo Scientific
+Applied Biosystems
+Invitrogen
+Gibco
+Ion Torrent
+Unity Lab Services
+Patheon
+PPD
+服务条款 个人信息保护政策 定价和运输保险政策 
+Cookie 喜好设置
+
+Cookie设置
+
+我们以及我们的关联方和供应商使用 cookie 及类似技术来运营我们的网站、识别网站的访问者、保障安全登录和收集统计数据以优化网站功能，并提供根据您的兴趣为您量身定制网站内容。点击‘Accept All’（全部接受）以接受所有 cookie 并直接跳转至网站，或点击‘Manage Settings’（管理设置）以查看 cookie 类型的详细说明，并选择是否在网站上接受某些 cookie。
+管理设置
+接受全部
+© 2006-2026 Thermo Fisher Scientific Inc. All rights reserved. All trademarks are the property of Thermo Fisher Scientific and its subsidiaries unless otherwise specified.
+China | 中国
+Select Language:
+China | 中国 - 中文简体 | Simplified Chinese
+China | 中国 - English
+Go
+本网站销售的所有产品均不得用于人类或动物之临床诊断或治疗，仅可用于工业或者科研等非医疗目的。
+经营证照公示 | ICP备案号：沪ICP备11003924号 | 沪公网安备 31011502006935号

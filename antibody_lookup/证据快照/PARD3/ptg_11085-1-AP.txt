@@ -1,0 +1,2312 @@
+<!doctype html>
+<html lang="zh">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>PARD3 antibody (11085-1-AP) | Proteintech | 武汉三鹰生物技术有限公司</title>
+    <meta name="viewport" content="user-scalable=no, width=device-width, initial-scale=1, maximum-scale=1">
+    <meta name="date" content="2026-11-13T05:17:33" />
+    <meta content="Cited in 38 publications. PARD3 antibody for WB, IHC, IF/ICC, IF-P, IP, ELISA and reacts with human, mouse, rat." name="description" />
+<meta content="PARD3 Polyclonal antibody 11085-1-AP" name="keywords" />
+<meta property="og:description" content="Cited in 38 publications. PARD3 antibody for WB, IHC, IF/ICC, IF-P, IP, ELISA and reacts with human, mouse, rat." />
+<meta name="twitter:description" content="Cited in 38 publications. PARD3 antibody for WB, IHC, IF/ICC, IF-P, IP, ELISA and reacts with human, mouse, rat.">
+<link rel="stylesheet" href="/css/compare-overlay.css">
+<link rel="alternate" hreflang="x-default" href="https://www.ptglab.com/products/PARD3-Antibody-11085-1-AP.htm" />
+<link rel="alternate" hreflang="en" href="https://www.ptglab.com/products/PARD3-Antibody-11085-1-AP.htm" />
+<link rel="alternate" hreflang="zh" href="https://www.ptgcn.com/products/PARD3-Antibody-11085-1-AP.htm" />
+<link rel="alternate" hreflang="ja" href="https://www.ptglab.co.jp/products/PARD3-Antibody-11085-1-AP.htm" />
+<link rel="alternate" hreflang="de-DE" href="https://www.ptglab.com/de/products/PARD3-Antibody-11085-1-AP.htm" />
+<link rel="alternate" hreflang="fr-FR" href="https://www.ptglab.com/fr/products/PARD3-Antibody-11085-1-AP.htm" />
+
+    <meta property="og:title" content="11085-1-AP " />
+    <meta property="og:url" content="PARD3-Antibody-11085-1-AP.htm" />
+    <link rel="canonical" href="https://www.ptglab.com/products/PARD3-Antibody-11085-1-AP.htm" />
+
+    <link rel="stylesheet" href="/css/styles.css?v=20250308" />
+    <link rel="stylesheet" href="/css/product-styles.css" />
+    <link rel="stylesheet" href="/css/font-awesome.css" />
+    <link rel="stylesheet" href="/css/slick-slider-edited.css" />
+    <link rel="stylesheet" href="/css/magicDropdown.css" />
+    <style>
+
+    .pd-0 {
+        padding: 0px !important
+    }
+
+    .rectangle {
+        border: 1px solid #cccccc;
+        padding: 5px;
+        margin: 5px 5px 5px 0px;
+        display: inline-block;
+        cursor: pointer;
+        border-radius: 15px;
+        font-size: 13px;
+        text-align: center;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        max-width: 220px;
+        min-width:150px;
+        text-decoration: none;
+    }
+
+        .rectangle :hover {
+            overflow: visible;
+            white-space: normal;
+            text-overflow: clip;
+        }
+
+    .rectangleActive {
+        padding: 4px 4px 4px 4px;
+        font-weight: bold;
+        border: 2px solid #002d5d;
+    }
+
+    .circle-Color {
+        display: inline-block;
+        width: 10px; /* 设置圆球的宽度 */
+        height: 10px; /* 设置圆球的高度 */
+        border-radius: 50%; /* 设置边框半径为50%，得到完美的圆形 */
+    }
+
+    .quantity-input {
+        width: 10px;
+        text-align: center;
+        border-radius: 10px;
+    }
+
+    .quantity-btn {
+        font-size: 25px;
+        color: #00ae9e;
+        cursor: pointer;
+    }
+
+    .bg-ptg-cl-normal {
+        background-color: #cccccc;
+    }
+
+
+
+    .row-reverse {
+        flex-direction: column
+    }
+
+    .catNoBox {
+        font-size: 14px;
+    }
+
+    .mr-30 {
+        /* margin-right: 2.5rem; */
+    }
+
+    @media only screen and (min-width: 50.0625em) {
+        .image-slider .image-slider-item .image-slider-image,
+        .image-slider .image-slider-item .image-slider-body {
+            width: 100%;
+        }
+    }
+
+    @media only screen and (min-width: 50.0625em) {
+        .image-slider .image-slider-item {
+            flex-direction: row;
+        }
+    }
+
+    .orbit-container .orbit-slides-container {
+        background-color: #f7f7f7;
+    }
+
+    .View3D {
+        cursor: pointer;
+    }
+</style>
+
+    <script type="nomodule" src="/scripts/vendor/html5shiv.js">
+    </script>
+    <script type="nomodule" src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js">
+    </script>
+
+    <script src="/scripts/vendor/jquery-2.2.4.min.js"></script>
+    <meta class="foundation-mq-topbar">
+    <style>
+        .vhh-carousel-wrap {
+            position: relative;
+            width: 100%;
+            margin-top: 8px;
+            overflow: hidden;
+        }
+
+        .vhh-carousel-viewport {
+            overflow: hidden;
+            overflow-x: clip;
+            width: 100%;
+            min-width: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .vhh-carousel-track {
+            display: flex;
+            gap: 16px;
+            transition: transform 0.55s cubic-bezier(0.22, 0.61, 0.36, 1);
+            will-change: transform;
+            width: 100%;
+            min-width: 0;
+            transform: translate3d(0, 0, 0);
+            backface-visibility: hidden;
+        }
+
+        .vhh-carousel-slide {
+            flex: 0 0 calc(50% - 8px);
+            min-width: 0;
+            max-width: calc(50% - 8px);
+            overflow: hidden;
+            box-sizing: border-box;
+        }
+
+            .vhh-carousel-slide img {
+                width: 100%;
+                max-height: 280px;
+                object-fit: contain;
+                display: block;
+                margin-bottom: 10px;
+            }
+
+            .vhh-carousel-slide p {
+                overflow-wrap: break-word;
+                word-break: break-word;
+            }
+
+        .vhh-carousel-control {
+            border: 1px solid #004071;
+            color: #004071;
+            background: #fff;
+            border-radius: 50%;
+            width: 34px;
+            height: 34px;
+            font-size: 20px;
+            line-height: 1;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+            .vhh-carousel-control:hover:not(:disabled) {
+                background: #004071;
+                color: #fff;
+            }
+
+            .vhh-carousel-control:disabled {
+                opacity: 0.35;
+                cursor: not-allowed;
+            }
+
+        .vhh-carousel-controls {
+            position: absolute;
+            left: 8px;
+            right: 8px;
+            top: 50%;
+            transform: translateY(-50%);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            pointer-events: none;
+            z-index: 2;
+        }
+
+            .vhh-carousel-controls .vhh-carousel-control {
+                pointer-events: auto;
+            }
+
+        @@media (max-width: 767.98px) {
+            .vhh-carousel-viewport {
+                padding: 0;
+            }
+
+            .vhh-carousel-slide {
+                flex-basis: 100%;
+                max-width: 100%;
+            }
+        }
+
+        @@media (prefers-reduced-motion: reduce) {
+            .vhh-carousel-track {
+                transition: none;
+            }
+        }
+        /* multistage 三级项：padding 5+3px 替代 margin-bottom，间距与其他列 0.5rem 一致，hover 不晃动 */
+        .multistage .navigation__dropdown__links > li {
+            padding: 5px 0 3px 0;
+            margin-bottom: 0 !important;
+        }
+
+            .multistage .navigation__dropdown__links > li:hover {
+                padding: 5px 0 3px 0;
+            }
+
+        /* 子菜单与主项之间留 invisible 桥接区，防止鼠标移入子菜单时 hover 断开 */
+        .multistage .nav-tag::before {
+            content: "";
+            position: absolute;
+            right: 100%;
+            top: 0;
+            width: 10px;
+            height: 100%;
+        }
+
+        /* 与「抗体 → 一抗」一致：L1 标题 min-height 50px 减去 .large 行高 22px */
+        .navigation__dropdown__title--section-gap {
+            margin-top: 28px;
+        }
+
+        .navigation__dropdown__category-title {
+            background-color: #d9e8f8;
+            min-height: 30px !important;
+            padding: 0 10px;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            text-align: left;
+            width: 100%;
+        }
+
+            .navigation__dropdown__category-title .large,
+            .navigation__dropdown__category-title .large a {
+                color: #004277 !important;
+                margin-bottom: 0 !important;
+                text-align: left;
+                width: 100%;
+                font-size: 16px;
+                font-weight: 600;
+                line-height: 22px;
+            }
+
+            .navigation__dropdown__category-title ~ .navigation__dropdown__title:not(.navigation__dropdown__category-title) .large,
+            .navigation__dropdown__category-title ~ .navigation__dropdown__title:not(.navigation__dropdown__category-title) .large a {
+                font-size: 14px;
+                font-weight: 600;
+                line-height: 20px;
+            }
+
+            .navigation__dropdown__category-title ~ .navigation__dropdown__title:not(.navigation__dropdown__category-title),
+            .navigation__dropdown__category-title ~ .navigation__dropdown__links {
+                padding-left: 10px;
+            }
+    </style>
+</head>
+<body id="top" data-pagetype="home">
+    <nav class="navigation">
+    <div class="container-xl">
+        <div class="navigation__backdrop"></div>
+        <div class="navigation__offcanvas">
+            <div class="navigation__offcanvas__close toggleMobileNav" style="display: block;">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+                    <path d="M4.646 4.646a.5.5 0 0 1 .708 0L8 7.293l2.646-2.647a.5.5 0 0 1 .708.708L8.707 8l2.647 2.646a.5.5 0 0 1-.708.708L8 8.707l-2.646 2.647a.5.5 0 0 1-.708-.708L7.293 8 4.646 5.354a.5.5 0 0 1 0-.708z"></path>
+                </svg>
+            </div>
+
+            <!-- First_level -->
+            <div class="navigation__panel navigation__panel__active" data-panel-id="0">
+
+                <ul class="list-unstyled has-arrow">
+                    <li>
+                        <a href="/">
+                            <h3>首页</h3>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="" data-panel-dest="0,0">
+                            <h3>产品中心</h3>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="" data-panel-dest="0,1">
+                            <h3>应用中心</h3>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="" data-panel-dest="0,9">
+                            <h3>研究领域</h3>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="" data-panel-dest="0,2">
+                            <h3>cGMP 级蛋白</h3>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="" data-panel-dest="1,0">
+                            <h3>CRO服务</h3>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="" data-panel-dest="0,6">
+                            <h3>技术支持</h3>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="" data-panel-dest="0,4">
+                            <h3>促销活动</h3>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="" data-panel-dest="0,5">
+                            <h3>关于我们</h3>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/contact/">
+                            <h3>联系我们</h3>
+                        </a>
+                    </li>
+                </ul>
+
+                <div class="">
+                    <select class="language-select" onchange="window.location=this.options[this.selectedIndex].value;">
+                        <option name="" value="/" selected="">Chinese</option>
+                        <option name="" value="https://www.ptglab.co.jp/">Japanese</option>
+                        <option name="" value="https://www.ptglab.com/">English</option>
+                    </select>
+                </div>
+            </div>
+            <!-- First_level -->
+            <!-- Second_level -->
+            <div class="navigation__panel navigation__panel__pre" data-panel-id="0,0">
+                <div class="navigation__panel__back">
+                    <a href="#" data-panel-dest="0">
+                        <h5>上一级</h5>
+                    </a>
+                </div>
+
+                <ul class="list-unstyled has-arrow">
+                    <li>
+                        <a href="#" data-panel-dest="0,0,0">
+                            <h3>抗体</h3>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" data-panel-dest="0,0,1">
+                            <h3>ELISA及抗体对</h3>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" data-panel-dest="0,0,8">
+                            <h3>PTG-Lab免疫学实验试剂</h3>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" data-panel-dest="0,0,4">
+                            <h3>PTG-Cell细胞实验试剂</h3>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" data-panel-dest="0,0,2">
+                            <h3>重组蛋白</h3>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" data-panel-dest="0,0,7">
+                            <h3>表观遗传领域相关产品</h3>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="navigation__panel navigation__panel__pre" data-panel-id="0,1">
+                <div class="navigation__panel__back">
+                    <a href="#" data-panel-dest="0">
+                        <h5>上一级</h5>
+                    </a>
+                </div>
+
+                <div class="navigation__panel__title">
+                    <h3>应用中心</h3>
+                </div>
+                <ul class="list-unstyled navigation__panel__links">
+                    <li><a href="/applications/western-blot/">免疫印迹</a></li>
+                    <li><a href="/applications/immunohistochemistry/">免疫组化</a></li>
+                    <li><a href="/applications/immunofluorescence/">免疫荧光</a></li>
+                    <li><a href="/applications/immunoprecipitation/">免疫沉淀</a></li>
+                    <li><a href="/products/flow-cytometry-antibodies/">流式细胞术</a></li>
+                    <li><a href="/products/elisa-kits/">酶联免疫测定</a></li>
+                    <li><a href="/products/magnetic-cell-separation-systems/">细胞分选</a></li>
+                    <li><a href="/products/humankine-human-cell-expressed-proteins/">细胞培养</a></li>
+                    <li><a href="/applications/affinity-purification/">蛋白纯化</a></li>
+                    <li><a href="/applications/chromatin-immunoprecipitation/">染色质免疫沉淀</a></li>
+                    <li><a href="/applications/live-cell-imaging/">活细胞成像</a></li>
+                    <li><a href="/products/flexable-antibody-labeling-kits/">FlexAble抗体标记试剂盒</a></li>
+                </ul>
+            </div>
+            <div class="navigation__panel navigation__panel__pre" data-panel-id="0,9">
+                <div class="navigation__panel__back">
+                    <a href="#" data-panel-dest="0">
+                        <h5>上一级</h5>
+                    </a>
+                </div>
+
+                <div class="navigation__panel__title">
+                    <h3>研究领域</h3>
+                </div>
+                <ul class="list-unstyled navigation__panel__links">
+                    <li><a href="/products/featured-products/organelle-markers/">细胞器标志物</a></li>
+                    <li><a href="/products/autophagy-and-cell-death/">自噬与细胞死亡</a></li>
+                    <li><a href="/products/cell-division-and-proliferation/">细胞分裂与增殖</a></li>
+                    <li><a href="/products/cancer/">肿瘤</a></li>
+                    <li><a href="/products/stem-cells/">干细胞</a></li>
+                    <li><a href="/products/developmental-bio/">发育生物学</a></li>
+                    <li><a href="/products/signal-transduction/">信号转导</a></li>
+                    <li><a href="/products/immunology/">免疫学</a></li>
+                    <li><a href="/products/neuroscience/">神经生物学</a></li>
+                    <li><a href="/products/cardiovascular/">心血管</a></li>
+                    <li><a href="/products/metabolism/">代谢</a></li>
+                    <li><a href="/products/epigenetics/">表观遗传学</a></li>
+                    <li><a href="/products/featured-products/coronavirus-covid-19-products/">COVID-19相关</a></li>
+                    <li><a href="/products/organoid-research-solutions/">类器官</a></li>
+                </ul>
+            </div>
+            <div class="navigation__panel navigation__panel__pre" data-panel-id="0,2">
+                <div class="navigation__panel__back">
+                    <a href="#" data-panel-dest="0">
+                        <h5>上一级</h5>
+                    </a>
+                </div>
+
+                <div class="navigation__panel__title">
+                    <h3>cGMP 级蛋白</h3>
+                </div>
+                <ul class="list-unstyled navigation__panel__links">
+                    <li><a href="/products/gmp-grade-cytokines-growth-factors/">cGMP级重组细胞因子&活性蛋白</a></li>
+                    <li><a href="/products/humankine-human-cell-expressed-proteins/#Comparison">研究级和cGMP级差别</a></li>
+                    <li><a href="/news/company-news/new-gmp-laboratory/">cGMP实验室介绍</a></li>
+                </ul>
+            </div>
+
+            <div class="navigation__panel navigation__panel__pre" data-panel-id="0,4">
+                <div class="navigation__panel__back">
+                    <a href="#" data-panel-dest="0">
+                        <h5>上一级</h5>
+                    </a>
+                </div>
+
+                <div class="navigation__panel__title">
+                    <h3>促销活动</h3>
+                </div>
+                <ul class="list-unstyled navigation__panel__links" id="promo-mobile-panel">
+                    <li><a href="/promotions/publication-promotion/">发文章送奖励</a></li>
+                </ul>
+            </div>
+
+            <div class="navigation__panel navigation__panel__pre" data-panel-id="0,5">
+                <div class="navigation__panel__back">
+                    <a href="#" data-panel-dest="0">
+                        <h5>上一级</h5>
+                    </a>
+                </div>
+
+                <div class="navigation__panel__title">
+                    <h3>关于我们</h3>
+                </div>
+                <ul class="list-unstyled navigation__panel__links">
+                    <li><a href="/about-us/company-profile/">公司简介</a></li>
+                    <li><a href="/about-us/careers/">职位招聘</a></li>
+                    <li><a href="/general-terms-and-conditions-of-sale/">销售通用条款</a></li>
+                    <li><a href="/about-us/the-proteintech-story/">企业使命</a></li>
+                    <li><a href="/news/company-news/proteintech-group-to-acquire-manufacturer-of-human-cell-expressed-proteins-humanzyme/">收购Humanzyme</a></li>
+                    <li><a href="/news/company-news/chromotek-is-now-part-of-proteintech/">收购ChromoTek</a></li>
+                </ul>
+            </div>
+
+            <div class="navigation__panel navigation__panel__pre" data-panel-id="0,6">
+                <div class="navigation__panel__back">
+                    <a href="#" data-panel-dest="0">
+                        <h5>上一级</h5>
+                    </a>
+                </div>
+                <div class="navigation__panel__title">
+                    <h3>技术支持</h3>
+                </div>
+                <ul class="list-unstyled navigation__panel__links">
+                    <li><a href="/support/product-specific-protocols/">特定产品使用指南</a></li>
+                    <li><a href="/support/protocols/">实验操作指南</a></li>
+                    <li>按应用分类</li>
+                    <li><a href="/support/protocols/#wb-ip">WB/IP样本制备</a></li>
+                    <li><a href="/support/protocols/#wb">免疫印迹</a></li>
+                    <li><a href="/support/protocols/#ihc">免疫组化</a></li>
+                    <li><a href="/support/protocols/#if">免疫荧光</a></li>
+                    <li><a href="/support/protocols/#ip">免疫沉淀</a></li>
+                    <li><a href="/support/protocols/#chip">染色质免疫沉淀</a></li>
+                    <li><a href="/support/protocols/#fc">流式细胞术</a></li>
+                    <li><a href="/support/protocols/#elisa">酶联免疫测定</a></li>
+                    <li><a href="/support/protocols/#affinity-purification">亲和纯化</a></li>
+                    <li><a href="/support/guarantee/">售后服务</a></li>
+                    <li><a href="/videos/">视频讲座</a></li>
+                    <li><a href="/support/resources/">资料下载</a></li>
+                    <li><a href="/support/technical-faqs/">常见技术问题</a></li>
+                    <li><a href="/support/service-faqs/">常见服务问题</a></li>
+                    <li><a href="/support/glossary/">常见实验名词缩写表</a></li>
+                    <li><a href="/products/featured-products/">特色产品</a></li>
+                    <li><a href="/news/blog/">博客</a></li>
+                    <li><a href="/news/events/">展会活动</a></li>
+                    <li><a href="/news/publication-spotlight/">文献聚焦</a></li>
+                    <li><a href="/news/publication-takeover/">文献收录</a></li>
+                    <li><a href="/news/company-news/">公司新闻</a></li>
+                </ul>
+            </div>
+            <div class="navigation__panel navigation__panel__pre" data-panel-id="1,0">
+                <div class="navigation__panel__back">
+                    <a href="#" data-panel-dest="0">
+                        <h5>上一级</h5>
+                    </a>
+                </div>
+                <div class="navigation__panel__title">
+                    <h3>CRO服务</h3>
+                </div>
+                <ul class="list-unstyled navigation__panel__links">
+                    <li><a href="/products/custom-antibody-services/#us">ABCE<sup>TM</sup> 平台</a></li>
+                    <li><a href="/products/custom-antibody-services/#services">全人源抗体</a></li>
+                    <li><a href="/products/custom-antibody-services/#services">抗体药物</a></li>
+                    <li><a href="/products/custom-antibody-services/#services">诊断及研究抗体</a></li>
+                    <li><a href="/products/custom-antibody-services/#services">抗体生产</a></li>
+                </ul>
+            </div>
+            <!-- Second_level -->
+            <!-- Third_level -->
+            <div class="navigation__panel navigation__panel__pre" data-panel-id="0,0,0">
+                <div class="navigation__panel__back">
+                    <a href="#" data-panel-dest="0,0">
+                        <h5>上一级</h5>
+                    </a>
+                </div>
+
+                <div class="navigation__panel__title">
+                    <h3>抗体</h3>
+                </div>
+                <ul class="list-unstyled navigation__panel__links">
+                    <li><a href="/products/primary-antibodies/">一抗</a></li>
+                    <li><a href="/products/rabbit-recombinant-antibodies/">Uni-rAb™重组兔单抗</a></li>
+                    <li><a href="/results?q=polyclonal+antibodies">多克隆抗体</a></li>
+                    <li><a href="/results?q=monoclonal+antibodies">单克隆抗体</a></li>
+                    <li><a href="/products/phosphorylated-antibodies/">修饰性抗体</a></li>
+                    <li><a href="/products/conjugated-antibodies/">直标抗体</a></li>
+                    <li><a href="/products/tagcontrol-antibodies/">内参&标签抗体</a></li>
+                    <li><a href="/products/isotype-control/">同型对照抗体</a></li>
+                    <li><a href="/products/neutralizing-antibodies/">中和抗体</a></li>
+                    <li><a href="/products/Antibody-Sampler-Kits/">抗体组合</a></li>
+                    <li><a href="/products/ihc-pathology-antibodies/">病理抗体</a></li>
+                    <li><a href="/Products/bulk-Functional-grade-antibodies/">大包装功能级抗体<sup style="color: red;">New</sup></a></li>
+                    <li><a href="/products/secondary-antibodies/">二抗</a></li>
+                    <li><a href="/products/secondary-antibodies/multi-rab-recombinant-secondary-antibodies/">Multi-rAb<sup>®</sup>重组二抗</a></li>
+                    <li><a href="/products/secondary-antibodies/ihc-recombinant-secondary-antibodies/">IHC多聚HRP重组二抗</a></li>
+                    <li><a href="/products/secondary-antibodies/classical-secondary-antibodies/">传统二抗</a></li>
+                    <li><a href="/products/chromotek-nanobody-based-reagents/nano-secondaries/">纳米二抗</a></li>
+                    <li><a href="/products/flow-cytometry-antibodies/?FAb">流式抗体</a></li>
+                    <li><a href="/products/flow-cytometry-antibodies/recombinant-antibodies-for-flow-cytometry/fc-silenced-antibodies/">FcZero-rAb<sup>®</sup> Fc沉默型重组流抗<sup style="color: red;">New</sup></a></li>
+                    <li><a href="/products/flow-cytometry-antibodies/recombinant-antibodies-for-flow-cytometry/">传统骨架重组流抗</a></li>
+                    <li><a href="/products/flow-cytometry-antibodies/nanobodies-for-flow-cytometry/">纳米流式/单链抗体scFv</a></li>
+                    <li><a href="/products/flow-cytometry-antibodies/rare-species-for-flow-cytometry/">猴/稀有种属流式抗体</a></li>
+                    <li><a href="/results?q=flowab+classic+clones&amp;filter=Clonality%3DMonoclonal">杂交瘤流式抗体</a></li>
+                    <li><a href="/products/isotype-control/">流式同型对照</a></li>
+                    <li><a href="/products/flow-cytometry-panel/">流式抗体配色方案</a></li>
+                </ul>
+            </div>
+
+            <div class="navigation__panel navigation__panel__pre" data-panel-id="0,0,1">
+                <div class="navigation__panel__back">
+                    <a href="#" data-panel-dest="0,0">
+                        <h5>上一级</h5>
+                    </a>
+                </div>
+
+                <div class="navigation__panel__title">
+                    <h3>ELISA及抗体对</h3>
+                </div>
+
+                <ul class="list-unstyled navigation__panel__links">
+                    <li><a href="/products/elisa-kits/">ELISA试剂盒</a></li>
+                    <li><a href="/products/one-step-elisa-kits/">Speedy™一步法ELISA试剂盒<sup style="color: red;">New</sup></a></li>
+                    <li><a href="/products/traditional-elisa-kits/">传统ELISA试剂盒</a></li>
+                    <li><a href="/Products/monkey-application-elisa-kit/">猴应用ELISA试剂盒</a></li>
+                    <li><a href="/products/antibody-pair-set/">ELISA抗体对套装</a></li>
+                    <li><a href="/products/matched-antibody-pairs/">抗体对</a></li>
+                    <li><a href="/Products/Cytometric-Bead-Array-Assay-Kit/">多因子CBA检测试剂盒</a></li>
+                    <li>免疫分析试剂盒</li>
+                    <li><a href="/products/magnetic-cell-separation-systems/">免疫磁珠细胞分选系列</a></li>
+                    <li><a href="/products/ihceasy-ready-to-use-ihc-kits/">IHCeasy免疫组化试剂盒</a></li>
+                    <li><a href="/products/tyramide-signaling-amplification-reagents/">TSA检测试剂盒</a></li>
+                    <li><a href="/applications/antibody-conjugation-and-labeling/">抗体/蛋白标记试剂盒</a></li>
+                    <li><a href="/products/flexable-antibody-labeling-kits/">FlexAble抗体标记试剂盒<sup style="color: red;">New</sup></a></li>
+                    <li><a href="/products/flexable-antibody-labeling-kits/oligo-ready/">FlexAble Oligo抗体标记试剂盒<sup style="color: red;">New</sup></a></li>
+                    <li><a href="/Products/conjugation-cleanab-kits/">CleanAb清除试剂盒<sup style="color: red;">New</sup></a></li>
+                    <li><a href="/products/chembright-antibody-conjugation-kit/">ChemBright抗体标记试剂盒<sup style="color: red;">New</sup></a></li>
+                    <li><a href="/products/zymebright-conjugation-kit/">ZymeBright<sup>™</sup>定点抗体偶联试剂盒<sup style="color: red;">New</sup></a></li>
+                    <li><a href="/products/Long-arm-Biotin-Labeling-Kit-PK20005.htm">长臂生物素标记试剂盒</a></li>
+                    <li><a href="/products/Short-arm-Biotin-Labeling-Kit-PK20004.htm">短臂生物素标记试剂盒</a></li>
+                    <li><a href="/products/HRP-Conjugation-Kit-PK20001.htm">HRP标记抗体/蛋白试剂盒</a></li>
+                </ul>
+            </div>
+
+            <div class="navigation__panel navigation__panel__pre" data-panel-id="0,0,8">
+                <div class="navigation__panel__back">
+                    <a href="#" data-panel-dest="0,0">
+                        <h5>上一级</h5>
+                    </a>
+                </div>
+
+                <div class="navigation__panel__title">
+                    <h3>PTG-Lab免疫学实验试剂</h3>
+                </div>
+                <ul class="list-unstyled navigation__panel__links">
+                    <li><a href="/products/ptg-lab-assist-reagent/?WB">免疫印迹（WB）</a></li>
+                    <li><a href="/products/ptg-lab-assist-reagent/?IP-Co-IP">免疫沉淀（IP/Co-IP）</a></li>
+                    <li><a href="/products/ptg-lab-assist-reagent/?IHC-IHC">免疫组化（IHC）</a></li>
+                    <li><a href="/products/ptg-lab-assist-reagent/?IHC-IF">免疫荧光 (IF)</a></li>
+                    <li><a href="/products/ptg-lab-assist-reagent/?FC">流式细胞术（FC）</a></li>
+                    <li><a href="/products/ptg-lab-assist-reagent/?antibody-protein-labeling">抗体/蛋白标记</a></li>
+                    <li><a href="/products/ptg-lab-assist-reagent/?monoclonal-antibody-development">单抗开发</a></li>
+                    <li><a href="/products/ptg-lab-assist-reagent/?ELISA">酶联免疫吸附测定（ELISA）</a></li>
+                    <li><a href="/products/ptg-lab-assist-reagent/?protein-purification">蛋白纯化</a></li>
+                    <li><a href="/products/ptg-lab-assist-reagent/?protein-streptavidin">链霉亲和素偶联物</a></li>
+                    <li><a href="/products/ptg-lab-assist-reagent/?Horseradish-Peroxidase-HRP">辣根过氧化物酶（HRP） </a></li>
+                    <li><a href="/products/ptg-lab-assist-reagent/?Bovine-Serum-Albumin-BSA">牛血清白蛋白（BSA）</a></li>
+                </ul>
+            </div>
+
+            <div class="navigation__panel navigation__panel__pre" data-panel-id="0,0,2">
+                <div class="navigation__panel__back">
+                    <a href="#" data-panel-dest="0,0">
+                        <h5>上一级</h5>
+                    </a>
+                </div>
+
+                <div class="navigation__panel__title">
+                    <h3>重组蛋白</h3>
+                </div>
+
+                <ul class="list-unstyled navigation__panel__links">
+                    <li><a href="/products/humankine-human-cell-expressed-proteins/">Humankine<sup>®</sup>活性蛋白</a></li>
+                    <li><a href="/products/research-grade-cytokines-growth-factors/">研究级活性蛋白</a></li>
+                    <li><a href="/products/gmp-grade-cytokines-growth-factors/">cGMP级活性蛋白</a></li>
+                    <li><a href="/products/mammalian-cell-expressed-fusion-proteins/">真核表达重组蛋白</a></li>
+                    <li><a href="/products/e-coli-expressed-fusion-proteins/">E.coli表达重组蛋白</a></li>
+                    <li><a href="/products/gmp-grade-cytokines-growth-factors/">cGMP级蛋白</a></li>
+                    <li><a href="/products/car-detection-reagents/">CAR相关试剂</a></li>
+                    <li><a href="/products/chromotek-nanobody-based-reagents/nano-traps/">Nano-Traps</a></li>
+                    <li><a href="/products/chromotek-nanobody-based-reagents/anti-igg-vhh-beads-for-immunoprecipitation/">Anti-IgG VHH Beads for IP<sup style="color: red;">New</sup></a></li>
+                    <li><a href="/products/chromotek-nanobody-based-reagents/nano-secondaries/">Nano-Secondaries</a></li>
+                    <li><a href="/products/chromotek-nanobody-based-reagents/chromobodies/">Chromobodies</a></li>
+                    <li><a href="/products/chromotek-nanobody-based-reagents/nano-boosters-and-nano-labels/">Nano-Boosters &amp; Nano-Labels</a></li>
+                    <li><a href="/products/chromotek-nanobody-based-reagents/nano-caps/">Nano-Caps</a></li>
+                    <li><a href="/products/chromotek-nanobody-based-reagents/nano-captureligands/">Nano-CaptureLigands</a></li>
+                    <li><a href="/products/chromotek-nanobody-based-reagents/nanobodies/">Nanobodies/VHHs</a></li>
+                    <li><a href="/products/chromotek-nanobody-based-reagents/spot-tag-systems/">Spot-Tag System</a></li>
+                </ul>
+            </div>
+
+            <div class="navigation__panel navigation__panel__pre" data-panel-id="0,0,4">
+                <div class="navigation__panel__back">
+                    <a href="#" data-panel-dest="0,0">
+                        <h5>上一级</h5>
+                    </a>
+                </div>
+
+                <div class="navigation__panel__title">
+                    <h3>PTG-Cell细胞实验试剂</h3>
+                </div>
+
+                <ul class="list-unstyled navigation__panel__links">
+                    <li><a href="/products/ptg-cell-assist-reagent/?CellCulture">细胞培养</a></li>
+                    <li><a href="/products/ptg-cell-assist-reagent/?CellDetection">细胞检测</a></li>
+                    <li><a href="/products/ptg-cell-assist-reagent/?CellCryop">细胞冻存</a></li>
+                    <li><a href="/products/inhibitors-agonists/">抑制剂&激动剂</a></li>
+                    <li><a href="/products/ptg-cell-assist-reagent/?CellDeath">死活细胞染料</a></li>
+                </ul>
+            </div>
+
+            <div class="navigation__panel navigation__panel__pre" data-panel-id="0,0,7">
+                <div class="navigation__panel__back">
+                    <a href="#" data-panel-dest="0,0">
+                        <h5>上一级</h5>
+                    </a>
+                </div>
+
+                <div class="navigation__panel__title">
+                    <h3>表观遗传领域相关产品</h3>
+                </div>
+
+                <ul class="list-unstyled navigation__panel__links">
+                    <li><a href="/results?q=active+motif+chip+antibody">ChIP验证抗体</a></li>
+                    <li><a href="/results?q=active+motif+histone">组蛋白和组蛋白修饰抗体</a></li>
+                    <li><a href="/results?q=active+motif+chromatin+modifying">染色质修饰蛋白抗体</a></li>
+                    <li><a href="/results?q=active+motif+Methylation">DNA甲基化抗体</a></li>
+                    <li><a href="/results?q=active+motif+Transcription+factors">转录因子抗体</a></li>
+                    <li><a href="/results?q=active+motif+Nucleosomes+and+Histones">核小体&组蛋白</a></li>
+                    <li><a href="/results?q=active+motif+Methylated+and+Acetylated">甲基化和乙酰化修饰相关酶</a></li>
+                    <li><a href="/results?q=active+motif+OtherProteins">其他重组蛋白和酶</a></li>
+                    <li><a href="/products/chip-kits/">ChIP试剂盒</a></li>
+                    <li><a href="/products/atac-seq-kit/">ATAC-Seq试剂盒</a></li>
+                    <li><a href="/products/cut-tag-it-assay-kit/">CUT＆Tag-IT™检测试剂盒</a></li>
+                    <li><a href="/products/yourseq-mrna-library-prep/">DNA＆mRNA建库试剂盒</a></li>
+                    <li><a href="/products/other-kits/">其他试剂盒</a></li>
+                </ul>
+            </div>
+            <!-- Third_level -->
+        </div>
+
+        <div class="navigation__container">
+            <div class="navigation__logo">
+                <a href="/">
+                    <img src="/img/logos/Logo_Ptg_Main.png" />
+                </a>
+            </div>
+
+            <div class="navigation__nav">
+                <ul class="inline-list m-0 p-0">
+                    <li class="list-inline-item navigation__nav__item">
+                        <a class="navigation__nav__link" href="/">首页</a>
+                    </li>
+                    <li class="list-inline-item navigation__nav__item">
+                        <a class=" navigation__nav__link"> 产品中心</a>
+                        <div class="navigation__dropdown">
+                            <div class="container p-5">
+                                <div class="row">
+
+                                    <div class="col-5">
+                                        <div class="row">
+                                            <div class="col-6">
+                                                <div class="navigation__dropdown__title navigation__dropdown__category-title">
+                                                    <p class="large"><a href="/products/antibodies-and-immunoassays/#Antibodies">抗体</a></p>
+                                                </div>
+                                                <div class="navigation__dropdown__title" style="min-height: initial;">
+                                                    <p class="large mb-2"><a href="/products/primary-antibodies/">一抗</a></p>
+                                                </div>
+                                                <ul class="list-unstyled navigation__dropdown__links">
+                                                    <li><a href="/products/rabbit-recombinant-antibodies/">Uni-rAb™重组兔单抗</a></li>
+                                                    <li><a href="/results?q=polyclonal+antibodies">多克隆抗体</a></li>
+                                                    <li><a href="/results?q=monoclonal+antibodies">单克隆抗体</a></li>
+                                                    <li><a href="/products/phosphorylated-antibodies/">修饰性抗体</a></li>
+                                                    <li><a href="/products/conjugated-antibodies/">直标抗体</a></li>
+                                                    <li><a href="/products/tagcontrol-antibodies/">内参&amp;标签抗体</a></li>
+                                                    <li><a href="/products/isotype-control/">同型对照抗体</a></li>
+                                                    <li><a href="/products/neutralizing-antibodies/">中和抗体</a></li>
+                                                    <li><a href="/products/Antibody-Sampler-Kits/">抗体组合</a></li>
+                                                    <li><a href="/products/ihc-pathology-antibodies/">病理抗体</a></li>
+                                                    <li><a href="/Products/bulk-Functional-grade-antibodies/">大包装功能级抗体<sup style="color: red;">New</sup></a></li>
+                                                </ul>
+                                                <div class="navigation__dropdown__title mt-3" style="min-height: initial;">
+                                                    <p class="large mb-2"><a href="/products/flow-cytometry-antibodies/?FAb">流式抗体</a></p>
+                                                </div>
+                                                <ul class="list-unstyled navigation__dropdown__links">
+                                                    <li><a href="/products/flow-cytometry-antibodies/recombinant-antibodies-for-flow-cytometry/fc-silenced-antibodies/">FcZero-rAb<sup>®</sup> Fc沉默型重组流抗<sup style="color: red;">New</sup></a></li>
+                                                    <li><a href="/products/flow-cytometry-antibodies/recombinant-antibodies-for-flow-cytometry/">传统骨架重组流抗</a></li>
+                                                    <li><a href="/products/flow-cytometry-antibodies/nanobodies-for-flow-cytometry/">纳米流式/单链抗体scFv</a></li>
+                                                    <li><a href="/products/flow-cytometry-antibodies/rare-species-for-flow-cytometry/">猴/稀有种属流式抗体</a></li>
+                                                    <li><a href="/results?q=flowab+classic+clones&amp;filter=Clonality%3DMonoclonal">杂交瘤流式抗体</a></li>
+                                                    <li><a href="/products/isotype-control/">流式同型对照</a></li>
+                                                    <li><a href="/products/flow-cytometry-panel/">流式抗体配色方案</a></li>
+                                                </ul>
+                                                <div class="navigation__dropdown__title mt-3" style="min-height: initial;">
+                                                    <p class="large mb-2"><a href="/products/secondary-antibodies/">二抗</a></p>
+                                                </div>
+                                                <ul class="list-unstyled navigation__dropdown__links">
+                                                    <li><a href="/products/secondary-antibodies/multi-rab-recombinant-secondary-antibodies/">Multi-rAb<sup>®</sup>重组二抗</a></li>
+                                                    <li><a href="/products/secondary-antibodies/ihc-recombinant-secondary-antibodies/">IHC多聚HRP重组二抗</a></li>
+                                                    <li><a href="/products/secondary-antibodies/classical-secondary-antibodies/">传统二抗</a></li>
+                                                    <li><a href="/products/chromotek-nanobody-based-reagents/nano-secondaries/">纳米二抗</a></li>
+                                                </ul>
+                                            </div>
+                                            <div class="col-6">
+                                                <div class="navigation__dropdown__title navigation__dropdown__category-title">
+                                                    <p class="large"><a href="/products/elisa-kits/">ELISA及抗体对</a></p>
+                                                </div>
+                                                <div class="navigation__dropdown__title" style="min-height: initial;">
+                                                    <p class="large mb-2"><a href="/products/elisa-kits/">ELISA试剂盒</a></p>
+                                                </div>
+                                                <ul class="list-unstyled navigation__dropdown__links">
+                                                    <li><a href="/products/one-step-elisa-kits/">Speedy™一步法ELISA试剂盒<sup style="color: red;">New</sup></a></li>
+                                                    <li><a href="/products/traditional-elisa-kits/">传统ELISA试剂盒</a></li>
+                                                    <li><a href="/Products/monkey-application-elisa-kit/">猴应用ELISA试剂盒</a></li>
+                                                    <li><a href="/products/antibody-pair-set/">ELISA抗体对套装</a></li>
+                                                </ul>
+                                                <div class="navigation__dropdown__title" style="min-height: initial;">
+                                                    <p class="large mb-2"><a href="/products/matched-antibody-pairs/">抗体对</a></p>
+                                                </div>
+                                                <div class="navigation__dropdown__title navigation__dropdown__title--section-gap navigation__dropdown__category-title" style="min-height: initial;">
+                                                    <p class="large mb-2"><a href="/Products/Cytometric-Bead-Array-Assay-Kit/">多因子CBA检测试剂盒</a></p>
+                                                </div>
+                                                <div class="navigation__dropdown__title navigation__dropdown__title--section-gap navigation__dropdown__category-title" style="min-height: initial;">
+                                                    <p class="large mb-2">免疫分析试剂盒</p>
+                                                </div>
+                                                <ul class="list-unstyled navigation__dropdown__links">
+                                                    <li><a href="/products/magnetic-cell-separation-systems/">免疫磁珠细胞分选系列</a></li>
+                                                    <li><a href="/products/ihceasy-ready-to-use-ihc-kits/">IHCeasy免疫组化试剂盒</a></li>
+                                                    <li><a href="/products/tyramide-signaling-amplification-reagents/">TSA检测试剂盒</a></li>
+                                                </ul>
+                                                <div class="navigation__dropdown__title navigation__dropdown__title--section-gap navigation__dropdown__category-title" style="min-height: initial;">
+                                                    <p class="large mb-2"><a href="/applications/antibody-conjugation-and-labeling/">抗体/蛋白标记试剂盒</a></p>
+                                                </div>
+                                                <ul class="list-unstyled navigation__dropdown__links">
+                                                    <li><a href="/products/flexable-antibody-labeling-kits/">FlexAble抗体标记试剂盒<sup style="color: red;">New</sup></a></li>
+                                                    <li><a href="/products/flexable-antibody-labeling-kits/oligo-ready/">FlexAble Oligo抗体标记试剂盒<sup style="color: red;">New</sup></a></li>
+                                                    <li><a href="/Products/conjugation-cleanab-kits/">CleanAb清除试剂盒<sup style="color: red;">New</sup></a></li>
+                                                    <li><a href="/products/chembright-antibody-conjugation-kit/">ChemBright抗体标记试剂盒<sup style="color: red;">New</sup></a></li>
+                                                    <li><a href="/products/zymebright-conjugation-kit/">ZymeBright<sup>™</sup>定点抗体偶联试剂盒<sup style="color: red;">New</sup></a></li>
+                                                    <li><a href="/products/Long-arm-Biotin-Labeling-Kit-PK20005.htm">长臂生物素标记试剂盒</a></li>
+                                                    <li><a href="/products/Short-arm-Biotin-Labeling-Kit-PK20004.htm">短臂生物素标记试剂盒</a></li>
+                                                    <li><a href="/products/HRP-Conjugation-Kit-PK20001.htm">HRP标记抗体/蛋白试剂盒</a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-2 multistage">
+                                        <div class="navigation__dropdown__title navigation__dropdown__category-title">
+                                            <p class="large">实验试剂</p>
+                                        </div>
+                                        <div class="navigation__dropdown__title" style="min-height: initial;">
+                                            <p class="large mb-2"><a href="/products/ptg-lab-assist-reagent/">PTG-Lab免疫学实验试剂</a></p>
+                                        </div>
+                                        <ul class="list-unstyled navigation__dropdown__links">
+                                            <li>
+                                                <a href="/products/ptg-lab-assist-reagent/?WB">免疫印迹（WB）</a>
+                                                <span class="nav-tag">
+                                                    <a href="/products/ptg-lab-assist-reagent/?WB&link=WB_row_1">蛋白提取试剂盒</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?WB&link=WB_row_2">裂解液</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?WB&link=WB_row_3">酶抑制剂</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?WB&link=WB_row_4">蛋白浓度测定</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?WB&link=WB_row_5">上样缓冲液</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?WB&link=WB_row_6">蛋白marker</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?WB&link=WB_row_7">电泳液</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?WB&link=WB_row_8">染色脱色</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?WB&link=WB_row_9">转膜液</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?WB&link=WB_row_10">封闭液</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?WB&link=WB_row_11">抗体孵育</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?WB&link=WB_row_12">抗体稀释液<sup style="color:red;">New</sup></a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?WB&link=WB_row_13">洗涤液</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?WB&link=WB_row_14">ECL检测试剂盒</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?WB&link=WB_row_15">DAB显色试剂盒</a>
+                                                </span>
+                                            </li>
+                                            <li>
+                                                <a href="/products/ptg-lab-assist-reagent/?IP-Co-IP">免疫沉淀（IP/Co-IP）</a>
+                                                <span class="nav-tag">
+                                                    <a href="/products/ptg-lab-assist-reagent/?IP-Co-IP&link=IP-Co-IP_row_1">IP/Co-IP试剂盒</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?IP-Co-IP&link=IP-Co-IP_row_5">免疫沉淀填料</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?IP-Co-IP&link=IP-Co-IP_row_6">免疫沉淀纳米抗体填料</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?IP-Co-IP&link=IP-Co-IP_row_7">重组二抗</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?IP-Co-IP&link=IP-Co-IP_row_8">构象特异性二抗</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?IP-Co-IP&link=IP-Co-IP_row_9">重链特异性二抗</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?IP-Co-IP&link=IP-Co-IP_row_10">轻链特异性二抗</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?IP-Co-IP&link=IP-Co-IP_row_2">蛋白提取试剂盒</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?IP-Co-IP&link=IP-Co-IP_row_3">裂解液</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?IP-Co-IP&link=IP-Co-IP_row_4">酶抑制剂</a>
+                                                </span>
+                                            </li>
+                                            <li>
+                                                <a href="/products/ptg-lab-assist-reagent/?IHC-IHC">免疫组化（IHC）</a>
+                                                <span class="nav-tag">
+                                                    <a href="/products/ptg-lab-assist-reagent/?IHC-IHC&link=IHC-IHC_row_1">IHC检测试剂盒</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?IHC-IHC&link=IHC-IHC_row_2">IHC自主全应用试剂盒</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?IHC-IHC&link=IHC-IHC_row_3">IHCeasy即用型试剂盒</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?IHC-IHC&link=IHC-IHC_row_4">抗原修复液</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?IHC-IHC&link=IHC-IHC_row_5">免疫组化笔</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?IHC-IHC&link=IHC-IHC_row_6">抗体稀释液</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?IHC-IHC&link=IHC-IHC_row_7">IHC二抗</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?IHC-IHC&link=IHC-IHC_row_8">染色液</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?IHC-IHC&link=IHC-IHC_row_9">TSA检测试剂盒</a>
+                                                </span>
+                                            </li>
+                                            <li>
+                                                <a href="/products/ptg-lab-assist-reagent/?IHC-IF">免疫荧光 (IF)</a>
+                                                <span class="nav-tag">
+                                                    <a href="/products/ptg-lab-assist-reagent/?IHC-IF&link=IHC-IF_row_0">TSA检测试剂盒</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?IHC-IF&link=IHC-IF_row_1">洗涤</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?IHC-IF&link=IHC-IF_row_2">固定</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?IHC-IF&link=IHC-IF_row_3">通透</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?IHC-IF&link=IHC-IF_row_4">抗原修复（脱蜡后的石蜡切片）</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?IHC-IF&link=IHC-IF_row_5">封闭</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?IHC-IF&link=IHC-IF_row_6">抗体孵育</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?IHC-IF&link=IHC-IF_row_7">定位细胞核<sup style="color:red">New</sup></a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?IHC-IF&link=IHC-IF_row_8">定位肌动蛋白</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?IHC-IF&link=IHC-IF_row_9">封片剂</a>
+                                                </span>
+                                            </li>
+                                            <li>
+                                                <a href="/products/ptg-lab-assist-reagent/?FC">流式细胞术（FC）</a>
+                                                <span class="nav-tag">
+                                                    <a href="/products/ptg-lab-assist-reagent/?FC&link=FC_row_1">单细胞悬液制备</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?FC&link=FC_row_2">红细胞裂解液</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?FC&link=FC_row_3">小分子化合物</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?FC&link=FC_row_4">磁珠分选</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?FC&link=FC_row_5">洗涤液</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?FC&link=FC_row_6">固定和通透</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?FC&link=FC_row_11">背景阻断剂</a>
+                                                    <a href="/products/isotype-control/">同型对照</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?FC&link=FC_row_12">细胞周期检测</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?FC&link=FC_row_13">细胞凋亡检测</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?FC&link=FC_row_10">死活细胞染料</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?FC&link=FC_row_9">链霉亲和素偶联物</a>
+                                                </span>
+                                            </li>
+                                            <li>
+                                                <a href="/products/ptg-lab-assist-reagent/?antibody-protein-labeling">抗体/蛋白标记</a>
+                                                <span class="nav-tag">
+                                                    <a href="/products/ptg-lab-assist-reagent/?antibody-protein-labeling&link=antibody-protein-labeling_row_3">FlexAble抗体标记试剂盒</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?antibody-protein-labeling&link=antibody-protein-labeling_row_4">长臂生物素标记试剂盒</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?antibody-protein-labeling&link=antibody-protein-labeling_row_5">短臂生物素标记试剂盒</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?antibody-protein-labeling&link=antibody-protein-labeling_row_6">HRP标记抗体/蛋白试剂盒</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?antibody-protein-labeling&link=antibody-protein-labeling_row_7">辣根过氧化物酶 (HRP)</a>
+                                                </span>
+                                            </li>
+                                            <li>
+                                                <a href="/products/ptg-lab-assist-reagent/?monoclonal-antibody-development">单抗开发</a>
+                                                <span class="nav-tag">
+                                                    <a href="/products/ptg-lab-assist-reagent/?monoclonal-antibody-development&link=monoclonal-antibody-development_row_1">免疫佐剂</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?monoclonal-antibody-development&link=monoclonal-antibody-development_row_2">细胞融合</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?monoclonal-antibody-development&link=monoclonal-antibody-development_row_3">杂交瘤细胞培养基</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?monoclonal-antibody-development&link=monoclonal-antibody-development_row_4">克隆鉴定试剂盒</a>
+                                                </span>
+                                            </li>
+                                            <li>
+                                                <a href="/products/ptg-lab-assist-reagent/?ELISA">酶联免疫吸附测定（ELISA）</a>
+                                                <span class="nav-tag">
+                                                    <a href="/products/ptg-lab-assist-reagent/?ELISA&link=ELISA_row_1">ELISA试剂盒</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?ELISA&link=ELISA_row_2">抗体对</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?ELISA&link=ELISA_row_3">生物素标记试剂盒</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?ELISA&link=ELISA_row_4">HRP标记试剂盒</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?ELISA&link=ELISA_row_6">其他辅助试剂</a>
+                                                </span>
+                                            </li>
+                                            <li>
+                                                <a href="/products/ptg-lab-assist-reagent/?protein-purification">蛋白纯化</a>
+                                                <span class="nav-tag">
+                                                    <a href="/products/ptg-lab-assist-reagent/?protein-purification&link=protein-purification_row_1">GST标签</a>
+                                                    <a href="/products/ptg-lab-assist-reagent/?protein-purification&link=protein-purification_row_2">His标签</a>
+                                                </span>
+                                            </li>
+                                            <li><a href="/products/ptg-lab-assist-reagent/?protein-streptavidin">链霉亲和素偶联物</a></li>
+                                            <li><a href="/products/ptg-lab-assist-reagent/?Horseradish-Peroxidase-HRP">辣根过氧化物酶（HRP）</a></li>
+                                            <li><a href="/products/ptg-lab-assist-reagent/?Bovine-Serum-Albumin-BSA">牛血清白蛋白（BSA）</a></li>
+                                        </ul>
+                                        <div class="navigation__dropdown__title mt-3" style="min-height: initial;">
+                                            <p class="large mb-2"><a href="/products/ptg-cell-assist-reagent/">PTG-Cell细胞实验试剂</a></p>
+                                        </div>
+                                        <ul class="list-unstyled navigation__dropdown__links">
+                                            <li>
+                                                <a href="/products/ptg-cell-assist-reagent/?CellCulture">细胞培养</a>
+                                                <span class="nav-tag">
+                                                    <a href="/products/ptg-cell-assist-reagent/?CellCulture&link=CellCulture_row_1">胎牛血清</a>
+                                                    <a href="/products/ptg-cell-assist-reagent/?CellCulture&link=CellCulture_row_2">杂交瘤细胞培养基</a>
+                                                    <a href="/products/ptg-cell-assist-reagent/?CellCulture&link=CellCulture_row_3">基础细胞培养基</a>
+                                                    <a href="/products/ptg-cell-assist-reagent/?CellCulture&link=CellCulture_row_4">抗生素</a>
+                                                    <a href="/products/ptg-cell-assist-reagent/?CellCulture&link=CellCulture_row_5">小分子化合物</a>
+                                                    <a href="/products/ptg-cell-assist-reagent/?CellCulture&link=CellCulture_row_6">细胞消化液</a>
+                                                </span>
+                                            </li>
+                                            <li>
+                                                <a href="/products/ptg-cell-assist-reagent/?CellDetection">细胞检测</a>
+                                                <span class="nav-tag">
+                                                    <a href="/products/ptg-cell-assist-reagent/?CellDetection&link=CellDetection_row_1">细胞转染</a>
+                                                    <a href="/products/ptg-cell-assist-reagent/?CellDetection&link=CellDetection_row_2">细胞计数</a>
+                                                    <a href="/products/ptg-cell-assist-reagent/?CellDetection&link=CellDetection_row_3">细胞消化</a>
+                                                    <a href="/products/ptg-cell-assist-reagent/?CellDetection&link=CellDetection_row_4">细胞洗涤</a>
+                                                    <a href="/products/ptg-cell-assist-reagent/?CellDetection&link=CellDetection_row_5">肌动蛋白检测</a>
+                                                    <a href="/products/ptg-cell-assist-reagent/?CellDetection&link=CellDetection_row_6">细胞增殖及毒性检测</a>
+                                                    <a href="/products/ptg-cell-assist-reagent/?CellDetection&link=CellDetection_row_7">细胞凋亡检测</a>
+                                                    <a href="/products/ptg-cell-assist-reagent/?CellDetection&link=CellDetection_row_8">活/死细胞检测</a>
+                                                    <a href="/products/ptg-cell-assist-reagent/?CellDetection&link=CellDetection_row_9">死活细胞染料</a>
+                                                </span>
+                                            </li>
+                                            <li>
+                                                <a href="/products/ptg-cell-assist-reagent/?CellCryop">细胞冻存</a>
+                                            </li>
+                                            <li><a href="/products/inhibitors-agonists/">抑制剂&amp;激动剂</a></li>
+                                            <li><a href="/products/ptg-cell-assist-reagent/?CellDeath">死活细胞染料</a></li>
+                                        </ul>
+                                    </div>
+
+                                    <div class="col-2">
+                                        <div class="navigation__dropdown__title navigation__dropdown__category-title">
+                                            <p class="large"><a href="/products/recombinant-protein/">重组蛋白</a></p>
+                                        </div>
+                                        <div class="navigation__dropdown__title" style="min-height: initial;">
+                                            <p class="large mb-2"><a href="/products/humankine-human-cell-expressed-proteins/">Humankine<sup>®</sup>活性蛋白</a></p>
+                                        </div>
+                                        <ul class="list-unstyled navigation__dropdown__links">
+                                            <li><a href="/products/research-grade-cytokines-growth-factors/">研究级活性蛋白</a></li>
+                                            <li><a href="/products/gmp-grade-cytokines-growth-factors/">cGMP级活性蛋白</a></li>
+                                        </ul>
+                                        <div class="navigation__dropdown__title" style="min-height: initial;">
+                                            <p class="large mb-2"><a href="/products/mammalian-cell-expressed-fusion-proteins/">真核表达重组蛋白</a></p>
+                                        </div>
+                                        <div class="navigation__dropdown__title" style="min-height: initial;">
+                                            <p class="large mb-2"><a href="/products/e-coli-expressed-fusion-proteins/">E.coli表达重组蛋白</a></p>
+                                        </div>
+                                        <div class="navigation__dropdown__title navigation__dropdown__title--section-gap navigation__dropdown__category-title" style="min-height: initial;">
+                                            <p class="large mb-2">细胞与基因治疗</p>
+                                        </div>
+                                        <ul class="list-unstyled navigation__dropdown__links">
+                                            <li><a href="/products/gmp-grade-cytokines-growth-factors/">cGMP级蛋白</a></li>
+                                            <li><a href="/products/car-detection-reagents/">CAR相关试剂</a></li>
+                                        </ul>
+                                        <div class="navigation__dropdown__title navigation__dropdown__title--section-gap navigation__dropdown__category-title" style="min-height: initial;">
+                                            <p class="large mb-2"><a href="/products/chromotek-nanobody-based-reagents/">纳米抗体试剂</a></p>
+                                        </div>
+                                        <ul class="list-unstyled navigation__dropdown__links">
+                                            <li><a href="/products/chromotek-nanobody-based-reagents/nano-traps/">Nano-Traps</a></li>
+                                            <li><a href="/products/chromotek-nanobody-based-reagents/anti-igg-vhh-beads-for-immunoprecipitation/">Anti-IgG VHH Beads for IP<sup style="color: red;">New</sup></a></li>
+                                            <li><a href="/products/chromotek-nanobody-based-reagents/nano-secondaries/">Nano-Secondaries</a></li>
+                                            <li><a href="/products/chromotek-nanobody-based-reagents/chromobodies/">Chromobodies</a></li>
+                                            <li><a href="/products/chromotek-nanobody-based-reagents/nano-boosters-and-nano-labels/">Nano-Boosters &amp; Nano-Labels</a></li>
+                                            <li><a href="/products/chromotek-nanobody-based-reagents/nano-caps/">Nano-Caps</a></li>
+                                            <li><a href="/products/chromotek-nanobody-based-reagents/nano-captureligands/">Nano-CaptureLigands</a></li>
+                                            <li><a href="/products/chromotek-nanobody-based-reagents/nanobodies/">Nanobodies/VHHs</a></li>
+                                            <li><a href="/products/chromotek-nanobody-based-reagents/spot-tag-systems/">Spot-Tag System</a></li>
+                                        </ul>
+                                    </div>
+
+                                    <div class="col-2">
+                                        <div class="navigation__dropdown__title navigation__dropdown__category-title">
+                                            <p class="large">表观遗传领域相关产品</p>
+                                        </div>
+                                        <div class="navigation__dropdown__title" style="min-height: initial;">
+                                            <p class="large mb-2"><a href="/products/antibodies-to-study-epigenetics-and-gene-regulation/">表观遗传抗体</a></p>
+                                        </div>
+                                        <ul class="list-unstyled navigation__dropdown__links">
+                                            <li><a href="/results?q=active+motif+chip+antibody">ChIP验证抗体</a></li>
+                                            <li><a href="/results?q=active+motif+histone">组蛋白和组蛋白修饰抗体</a></li>
+                                            <li><a href="/results?q=active+motif+chromatin+modifying">染色质修饰蛋白抗体</a></li>
+                                            <li><a href="/results?q=active+motif+Methylation">DNA甲基化抗体</a></li>
+                                            <li><a href="/results?q=active+motif+Transcription+factors">转录因子抗体</a></li>
+                                        </ul>
+                                        <div class="navigation__dropdown__title mt-3" style="min-height: initial;">
+                                            <p class="large mb-2"><a href="/products/recombinant-proteins-to-study-epigenetics-and-gene-regulation/">表观遗传蛋白</a></p>
+                                        </div>
+                                        <ul class="list-unstyled navigation__dropdown__links">
+                                            <li><a href="/results?q=active+motif+Nucleosomes+and+Histones">核小体&组蛋白</a></li>
+                                            <li><a href="/results?q=active+motif+Methylated+and+Acetylated">甲基化和乙酰化修饰相关酶</a></li>
+                                            <li><a href="/results?q=active+motif+OtherProteins">其他重组蛋白和酶</a></li>
+                                        </ul>
+                                        <div class="navigation__dropdown__title mt-3" style="min-height: initial;">
+                                            <p class="large mb-2">表观遗传试剂盒</p>
+                                        </div>
+                                        <ul class="list-unstyled navigation__dropdown__links">
+                                            <li><a href="/products/chip-kits/">ChIP试剂盒</a></li>
+                                            <li><a href="/products/atac-seq-kit/">ATAC-Seq试剂盒</a></li>
+                                            <li><a href="/products/cut-tag-it-assay-kit/">CUT＆Tag-IT™检测试剂盒</a></li>
+                                            <li><a href="/products/yourseq-mrna-library-prep/">DNA＆mRNA建库试剂盒</a></li>
+                                            <li><a href="/products/other-kits/">其他试剂盒</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </li>
+                    <li class="list-inline-item navigation__nav__item">
+                        <a class=" navigation__nav__link">应用中心</a>
+                        <div class="navigation__dropdown">
+                            <div class="container p-5">
+                                <div class="row justify-content-center">
+                                    <div class="col-2">
+                                        <ul class="list-unstyled navigation__dropdown__links">
+                                            <li><a href="/applications/western-blot/">免疫印迹</a></li>
+                                            <li><a href="/products/magnetic-cell-separation-systems/">细胞分选</a></li>
+                                        </ul>
+                                    </div>
+
+                                    <div class="col-2">
+                                        <ul class="list-unstyled navigation__dropdown__links">
+                                            <li><a href="/applications/immunohistochemistry/">免疫组化</a></li>
+                                            <li><a href="/products/humankine-human-cell-expressed-proteins/">细胞培养</a></li>
+                                        </ul>
+                                    </div>
+
+                                    <div class="col-2">
+                                        <ul class="list-unstyled navigation__dropdown__links">
+                                            <li><a href="/applications/immunofluorescence/">免疫荧光</a></li>
+                                            <li><a href="/applications/affinity-purification/">蛋白纯化</a></li>
+                                        </ul>
+                                    </div>
+
+                                    <div class="col-2">
+                                        <ul class="list-unstyled navigation__dropdown__links">
+                                            <li><a href="/applications/immunoprecipitation/">免疫沉淀</a></li>
+                                            <li><a href="/applications/chromatin-immunoprecipitation/">染色质免疫沉淀</a></li>
+                                        </ul>
+                                    </div>
+
+                                    <div class="col-2">
+                                        <ul class="list-unstyled navigation__dropdown__links">
+                                            <li><a href="/products/flow-cytometry-antibodies/">流式细胞术</a></li>
+                                            <li><a href="/applications/live-cell-imaging/">活细胞成像</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-2">
+                                        <ul class="list-unstyled navigation__dropdown__links">
+                                            <li><a href="/products/elisa-kits/">酶联免疫测定</a></li>
+                                            <li><a href="/products/flexable-antibody-labeling-kits/">FlexAble抗体标记试剂盒</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </li>
+                    <li class="list-inline-item navigation__nav__item">
+                        <a class=" navigation__nav__link">研究领域</a>
+                        <div class="navigation__dropdown">
+                            <div class="container p-5">
+                                <div class="row justify-content-center">
+                                    <div class="col-2">
+                                        <ul class="list-unstyled navigation__dropdown__links">
+                                            <li><a href="/products/featured-products/organelle-markers/">细胞器标志物</a></li>
+                                            <li><a href="/products/signal-transduction/">信号转导</a></li>
+                                            <li><a href="/products/featured-products/coronavirus-covid-19-products/">COVID-19相关</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-2">
+                                        <ul class="list-unstyled navigation__dropdown__links">
+                                            <li><a href="/products/autophagy-and-cell-death/">自噬与细胞死亡</a></li>
+                                            <li><a href="/products/immunology/">免疫学</a></li>
+                                            <li><a href="/products/organoid-research-solutions/">类器官</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-2">
+                                        <ul class="list-unstyled navigation__dropdown__links">
+                                            <li><a href="/products/cell-division-and-proliferation/">细胞分裂与增殖</a></li>
+                                            <li><a href="/products/neuroscience/">神经生物学</a></li>
+                                        </ul>
+                                    </div>
+
+                                    <div class="col-2">
+                                        <ul class="list-unstyled navigation__dropdown__links">
+                                            <li><a href="/products/cancer/">肿瘤</a></li>
+                                            <li><a href="/products/cardiovascular/">心血管</a></li>
+                                        </ul>
+                                    </div>
+
+                                    <div class="col-2">
+                                        <ul class="list-unstyled navigation__dropdown__links">
+                                            <li><a href="/products/stem-cells/">干细胞</a></li>
+                                            <li><a href="/products/metabolism/">代谢</a></li>
+                                        </ul>
+                                    </div>
+
+                                    <div class="col-2">
+                                        <ul class="list-unstyled navigation__dropdown__links">
+                                            <li><a href="/products/developmental-bio/">发育生物学</a></li>
+                                            <li><a href="/products/epigenetics/">表观遗传学</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="list-inline-item navigation__nav__item">
+                        <a class="navigation__nav__link">cGMP级蛋白</a>
+                        <div class="navigation__dropdown">
+                            <div class="container p-5">
+                                <div class="row justify-content-center">
+                                    <div class="col-3">
+                                        <ul class="list-unstyled navigation__dropdown__links">
+                                            <li><a href="/products/gmp-grade-cytokines-growth-factors/">cGMP级重组细胞因子&活性蛋白</a></li>
+                                        </ul>
+                                    </div>
+
+                                    <div class="col-2">
+                                        <ul class="list-unstyled navigation__dropdown__links">
+                                            <li><a href="/products/humankine-human-cell-expressed-proteins/#Comparison">研究级和cGMP级差别</a></li>
+                                        </ul>
+                                    </div>
+
+                                    <div class="col-2">
+                                        <ul class="list-unstyled navigation__dropdown__links">
+                                            <li><a href="/news/company-news/new-gmp-laboratory/">cGMP实验室介绍</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="list-inline-item navigation__nav__item">
+                        <a class="navigation__nav__link">CRO服务</a>
+                        <div class="navigation__dropdown">
+                            <div class="container p-5">
+                                <div class="row justify-content-center">
+                                    <div class="col-2">
+                                        <ul class="list-unstyled navigation__dropdown__links">
+                                            <li><a href="/products/custom-antibody-services/#us">ABCE<sup>TM</sup> 平台</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-2">
+                                        <ul class="list-unstyled navigation__dropdown__links">
+                                            <li><a href="/products/custom-antibody-services/#services">全人源抗体</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-2">
+                                        <ul class="list-unstyled navigation__dropdown__links">
+                                            <li><a href="/products/custom-antibody-services/#services">抗体药物</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-2">
+                                        <ul class="list-unstyled navigation__dropdown__links">
+                                            <li><a href="/products/custom-antibody-services/#services">诊断及研究抗体</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-2">
+                                        <ul class="list-unstyled navigation__dropdown__links">
+                                            <li><a href="/products/custom-antibody-services/#services">抗体生产</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="list-inline-item navigation__nav__item">
+                        <a class="navigation__nav__link">技术支持</a>
+                        <div class="navigation__dropdown">
+                            <div class="container p-5">
+                                <div class="row justify-content-center">
+
+                                    <div class="col-4">
+                                        <div class="row">
+                                            <div class="col-6">
+                                                <div class="navigation__dropdown__title">
+                                                    <p class="large">实验指南</p>
+                                                </div>
+                                                <ul class="list-unstyled navigation__dropdown__links">
+                                                    <li><a href="/support/product-specific-protocols/">特定产品使用指南</a></li>
+                                                    <li><a href="/support/protocols/">实验操作指南</a></li>
+                                                    <li><br></li>
+                                                    <li>按应用分类</li>
+                                                    <li><a href="/support/protocols/#wb-ip">WB/IP样本制备</a></li>
+                                                    <li><a href="/support/protocols/#wb">免疫印迹</a></li>
+                                                    <li><a href="/support/protocols/#ihc">免疫组化</a></li>
+                                                    <li><a href="/support/protocols/#if">免疫荧光</a></li>
+                                                    <li><a href="/support/protocols/#ip">免疫沉淀</a></li>
+                                                    <li><a href="/support/protocols/#chip">染色质免疫沉淀</a></li>
+                                                    <li><a href="/support/protocols/#fc">流式细胞术</a></li>
+                                                    <li><a href="/support/protocols/#elisa">酶联免疫测定</a></li>
+                                                    <li><a href="/support/protocols/#affinity-purification">亲和纯化</a></li>
+                                                </ul>
+                                            </div>
+                                            <div class="col-6">
+                                                <div class="navigation__dropdown__title">
+                                                    <p class="large">其他</p>
+                                                </div>
+
+                                                <ul class="list-unstyled navigation__dropdown__links">
+                                                    <li><a href="/support/guarantee/">售后服务</a></li>
+                                                    <li><a href="/videos/">视频讲座</a></li>
+                                                    <li><a href="/support/resources/">资料下载</a></li>
+                                                    <li><a href="/support/technical-faqs/">常见技术问题</a></li>
+                                                    <li><a href="/support/service-faqs/">常见服务问题</a></li>
+                                                    <li><a href="/support/glossary/">常见实验名词缩写表</a></li>
+                                                    <li><a href="/products/featured-products/">特色产品</a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-2">
+                                        <div class="navigation__dropdown__title">
+                                            <p class="large">新闻</p>
+                                        </div>
+                                        <ul class="list-unstyled navigation__dropdown__links">
+                                            <li><a href="/news/blog/">博客</a></li>
+                                            <li><a href="/news/events/">展会活动</a></li>
+                                            <li><a href="/news/publication-spotlight/">文献聚焦</a></li>
+                                            <li><a href="/news/publication-takeover/">文献收录</a></li>
+                                            <li><a href="/news/company-news/">公司新闻</a></li>
+                                        </ul>
+                                    </div>
+
+                                    <div class="row">
+                                        <div class="row justify-content-center">
+                                            <div class="col-2">
+                                                <hr />
+                                            </div>
+                                            <div class="col-2">
+                                                <hr />
+                                            </div>
+                                            <div class="col-2">
+                                                <hr />
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="list-inline-item navigation__nav__item">
+                        <a class="navigation__nav__link">促销活动</a>
+                        <div class="navigation__dropdown">
+                            <div class="container p-5">
+                                <div class="row justify-content-center" id="promo-panel">
+                                    <div class="col-2">
+                                        <ul class="list-unstyled navigation__dropdown__links">
+                                            <li><a href="/promotions/publication-promotion/">发文章送奖励</a></li>
+                                        </ul>
+                                    </div>
+
+                                    <div class="col-2">
+                                        <ul class="list-unstyled navigation__dropdown__links">
+                                        </ul>
+                                    </div>
+
+                                    <div class="col-2">
+                                        <ul class="list-unstyled navigation__dropdown__links">
+                                        </ul>
+                                    </div>
+
+                                    <div class="col-2">
+                                        <ul class="list-unstyled navigation__dropdown__links">
+                                        </ul>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </li>
+                    <li class="list-inline-item navigation__nav__item">
+                        <a class="navigation__nav__link">关于我们</a>
+                        <div class="navigation__dropdown">
+                            <div class="container p-5">
+                                <div class="row justify-content-center">
+                                    <div class="col-2">
+                                        <ul class="list-unstyled navigation__dropdown__links">
+                                            <li><a href="/about-us/company-profile/">公司简介</a></li>
+                                            <li><a href="/about-us/careers/">职位招聘</a></li>
+                                            <li><a href="/general-terms-and-conditions-of-sale/">销售通用条款</a></li>
+                                        </ul>
+                                    </div>
+
+                                    <div class="col-3">
+                                        <ul class="list-unstyled navigation__dropdown__links">
+                                            <li><a href="/about-us/the-proteintech-story/">企业使命</a></li>
+                                            <li><a href="/news/company-news/proteintech-group-to-acquire-manufacturer-of-human-cell-expressed-proteins-humanzyme/">收购Humanzyme</a></li>
+                                            <li><a href="/news/company-news/chromotek-is-now-part-of-proteintech/">收购ChromoTek</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </li>
+                    <li class="list-inline-item navigation__nav__item">
+                        <a class="navigation__nav__link" href="/contact/">联系我们</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="navigation__actions">
+                <div class="d-inline-flex d-lg-none">
+                    <div style="padding-left: 70px;"></div>
+                    <div class="mt-4 m-2 row">
+                        <div class="col-6">
+                            <a href="/account/favorite.html">
+                                <img src="/img/icons/Icon_User.svg">
+                            </a>
+                        </div>
+                        <div class="col-6">
+                            <button type="button" class="toggleMobileNav">
+                                <img src="/img/icons/Icon_Menu.svg" style="padding-top: 4px;">
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="d-none d-lg-flex">
+                    <a href="/account/favorite.html">
+                        <img src="/img/icons/Icon_User.svg">
+                    </a>
+                    <button type="button" class="toggleMobileNav">
+                        <img src="/img/icons/Icon_Menu.svg">
+                    </button>
+                    <div class="d-none d-lg-flex">
+                        <select class="language-select" onchange="window.location=this.options[this.selectedIndex].value;">
+                            <option name="" value="/" selected="">Chinese</option>
+                            <option name="" value="https://www.ptglab.co.jp/">Japanese</option>
+                            <option name="" value="https://www.ptglab.com/">English</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</nav>
+    <section class="search">
+    <div class="container-xl">
+        <div class="row">
+
+            <div class="col">
+
+                <form action="/results">
+                    <div class="search__container">
+                        <div class="search__params search__input active" data-search-field="query">
+
+                            <div class="search__params__container no-dd">
+                                <input type="text" name="q" class="search__input__field search__input__query" autocomplete="off" placeholder="支持 单个，多个靶标查询或者直接提问" />
+                                <div class="search__clear">&times;</div>
+                            </div>
+
+                            <div class="search__dropdown">
+                                <div class="search__results">
+                                    <!-- filled by JS -->
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="search__actions">
+                            <button class="button" type="submit">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor">
+                                    <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001c.03.04.062.078.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1.007 1.007 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z" />
+                                </svg>
+                                <span>搜索/提问</span>
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+    <section class="py-0">
+        <div class="ai-chat-banner">
+            <div class="ai-chat-banner__icon">
+                <div class="able-wrap" style="position: relative; width: 60px; height: 60px;">
+                    <img src="https://www.ptglab.com/media/am3ekkso/able.png" alt="" style="width:60px;" class="zoom-img able-img">
+                    <div class="eye left" style="position: absolute; width: 8px; height: 16px; top: 20px; left: 18px; pointer-events: none;">
+                        <div class="pupil" style="position: absolute; width: 8px; height: 13px; top: 30%; left: 30%; transform: translate(-50%, -50%); background: radial-gradient(circle at 30% 30%, rgb(26, 26, 26), rgb(51, 51, 51) 90%); border-radius: 50%; transition: transform 0.2s ease-out 0s;">
+                        </div>
+                    </div>
+                    <div class="eye right" style="position: absolute; width: 8px; height: 16px; top: 20px; left: 35px; pointer-events: none;">
+                        <div class="pupil" style="position: absolute; width: 8px; height: 13px; top: 30%; left: 30%; transform: translate(-50%, -50%); background: radial-gradient(circle at 30% 30%, rgb(26, 26, 26), rgb(51, 51, 51) 90%); border-radius: 50%; transition: transform 0.2s ease-out 0s;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="ai-chat-banner__text">
+                <span>Use Able AI chat for product recommendations</span>
+            </div>
+            <button class="ai-chat-banner__button">Chat now</button>
+        </div>
+    </section>
+
+    <!-- MAIN -->
+<main data-page="product">
+
+
+    <div class="mb-40"></div>
+
+    <section class="py-0" data-reorder="product">
+        <div class="container-xl">
+            <div class="row" data-reorder="product">
+                <div class="col-12 col-lg-6" data-reorder="gallery">
+                    <section class="product-gallery"><h3>验证数据展示</h3><div class="image-slider"><ul data-orbit data-options="timer: false; slide_number: false;" style="min-height:430px;"><li data-apptype="WB" ><div class="image-slider-item"><div class="image-slider-image" style="line-height: 430px;"><a data-reveal-id="resultImageModal-1" class="link"><img data-src="https://www.ptgcn.com/products/pictures/PARD3-Antibody-11085-1-AP-WB-366532.jpg" fetchpriority="low" loading="lazy" alt="WB analysis using 11085-1-AP" title="WB analysis using 11085-1-AP" style='display: inline-block;vertical-align: middle;width: auto; max-height: 312px;' /></a></div><div class="image-slider-body"><div class="image-slider-text"><h3 style="margin-bottom: 1.0625rem;max-height: 90px; overflow: hidden; text-overflow: ellipsis; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3;">WB analysis using 11085-1-AP</h3><p style="max-height: 164px; overflow: hidden; hyphens: auto; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 8; ">Various lysates were subjected to SDS PAGE followed by western blot with 11085-1-AP (PARD3 antibody) at dilution of 1:5000 incubated at room temperature for 1.5 hours.</p></div><button class="btn text-decoration-none ptg-green" data-reveal-id="galleryModal">View All Images (12)</button></div></div><section class="reveal-modal small text-center bg-white" id="resultImageModal-1" data-reveal aria-hidden="true" role="dialog"><a class="close-reveal-modal text-decoration-none">×</a><p>Various lysates were subjected to SDS PAGE followed by western blot with 11085-1-AP (PARD3 antibody) at dilution of 1:5000 incubated at room temperature for 1.5 hours.</p><img data-src="https://www.ptgcn.com/products/pictures/PARD3-Antibody-11085-1-AP-WB-366532.jpg" fetchpriority="low" loading="lazy" alt="" style="max-height: 500px;max-width:100%;" /></section></li><li data-apptype="IHC" style="display: none; "><div class="image-slider-item"><div class="image-slider-image" style="line-height: 430px;"><a data-reveal-id="resultImageModal-2" class="link"><img data-src="https://www.ptgcn.com/products/pictures/PARD3-Antibody-11085-1-AP-IHC-712525.jpg" fetchpriority="low" loading="lazy" alt="IHC staining of human appendicitis using 11085-1-AP" title="IHC staining of human appendicitis using 11085-1-AP" style='display: inline-block;vertical-align: middle;' /></a></div><div class="image-slider-body"><div class="image-slider-text"><h3 style="margin-bottom: 1.0625rem;max-height: 90px; overflow: hidden; text-overflow: ellipsis; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3;">IHC staining of human appendicitis using 11085-1-AP</h3><p style="max-height: 144px; overflow: hidden; hyphens: auto; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 5; ">Immunohistochemical analysis of paraffin-embedded human appendicitis tissue slide using 11085-1-AP (PARD3 antibody) at dilution of 1:1000 (under 40x lens). Heat mediated antigen retrieval with Tris-EDTA buffer (pH 9.0).</p><a href="/products/IHCeasy-PARD3-Ready-To-Use-IHC-Kit-KHC2726.htm" style="text-decoration: underline;" class="green">Ready-to-use IHC kits available with PARD3 antibody included</a></div><button class="btn text-decoration-none ptg-green" data-reveal-id="galleryModal">View All Images (12)</button></div></div><section class="reveal-modal small text-center bg-white" id="resultImageModal-2" data-reveal aria-hidden="true" role="dialog"><a class="close-reveal-modal text-decoration-none">×</a><p>Immunohistochemical analysis of paraffin-embedded human appendicitis tissue slide using 11085-1-AP (PARD3 antibody) at dilution of 1:1000 (under 40x lens). Heat mediated antigen retrieval with Tris-EDTA buffer (pH 9.0).</p><img data-src="https://www.ptgcn.com/products/pictures/PARD3-Antibody-11085-1-AP-IHC-712525.jpg" fetchpriority="low" loading="lazy" alt="" style="max-height: 500px;max-width:100%;" /></section></li><li data-apptype="IP" style="display: none; "><div class="image-slider-item"><div class="image-slider-image" style="line-height: 430px;"><a data-reveal-id="resultImageModal-3" class="link"><img data-src="https://www.ptgcn.com/products/pictures/PARD3-Antibody-11085-1-AP-IP-3143.jpg" fetchpriority="low" loading="lazy" alt="IP experiment of MCF-7 using 11085-1-AP" title="IP experiment of MCF-7 using 11085-1-AP" style='display: inline-block;vertical-align: middle;' /></a></div><div class="image-slider-body"><div class="image-slider-text"><h3 style="margin-bottom: 1.0625rem;max-height: 90px; overflow: hidden; text-overflow: ellipsis; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3;">IP experiment of MCF-7 using 11085-1-AP</h3><p style="max-height: 164px; overflow: hidden; hyphens: auto; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 8; ">IP result of anti-PARD3 (IP:11085-1-AP, 4ug; Detection:11085-1-AP 1:200) with  MCF-7 cells lysate 2900ug.</p></div><button class="btn text-decoration-none ptg-green" data-reveal-id="galleryModal">View All Images (12)</button></div></div><section class="reveal-modal small text-center bg-white" id="resultImageModal-3" data-reveal aria-hidden="true" role="dialog"><a class="close-reveal-modal text-decoration-none">×</a><p>IP result of anti-PARD3 (IP:11085-1-AP, 4ug; Detection:11085-1-AP 1:200) with  MCF-7 cells lysate 2900ug.</p><img data-src="https://www.ptgcn.com/products/pictures/PARD3-Antibody-11085-1-AP-IP-3143.jpg" fetchpriority="low" loading="lazy" alt="" style="max-height: 500px;max-width:100%;" /></section></li><li data-apptype="IF-P" style="display: none; "><div class="image-slider-item"><div class="image-slider-image" style="line-height: 430px;"><a data-reveal-id="resultImageModal-4" class="link"><img data-src="https://www.ptgcn.com/products/pictures/PARD3-Antibody-11085-1-AP-IF-93072.jpg" fetchpriority="low" loading="lazy" alt="IF Staining of mouse kidney using 11085-1-AP" title="IF Staining of mouse kidney using 11085-1-AP" style='display: inline-block;vertical-align: middle;' /></a></div><div class="image-slider-body"><div class="image-slider-text"><h3 style="margin-bottom: 1.0625rem;max-height: 90px; overflow: hidden; text-overflow: ellipsis; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3;">IF Staining of mouse kidney using 11085-1-AP</h3><p style="max-height: 164px; overflow: hidden; hyphens: auto; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 8; ">Immunofluorescent analysis of (4% PFA) fixed mouse kidney tissue using 11085-1-AP (PARD3 antibody) at dilution of 1:50 and Alexa Fluor 488-conjugated AffiniPure Goat Anti-Rabbit IgG(H+L).</p></div><button class="btn text-decoration-none ptg-green" data-reveal-id="galleryModal">View All Images (12)</button></div></div><section class="reveal-modal small text-center bg-white" id="resultImageModal-4" data-reveal aria-hidden="true" role="dialog"><a class="close-reveal-modal text-decoration-none">×</a><p>Immunofluorescent analysis of (4% PFA) fixed mouse kidney tissue using 11085-1-AP (PARD3 antibody) at dilution of 1:50 and Alexa Fluor 488-conjugated AffiniPure Goat Anti-Rabbit IgG(H+L).</p><img data-src="https://www.ptgcn.com/products/pictures/PARD3-Antibody-11085-1-AP-IF-93072.jpg" fetchpriority="low" loading="lazy" alt="" style="max-height: 500px;max-width:100%;" /></section></li><li data-apptype="IHC" style="display: none; "><div class="image-slider-item"><div class="image-slider-image" style="line-height: 430px;"><a data-reveal-id="resultImageModal-5" class="link"><img data-src="https://www.ptgcn.com/products/pictures/PARD3-Antibody-11085-1-AP-IHC-712541.jpg" fetchpriority="low" loading="lazy" alt="IHC staining of mouse colon using 11085-1-AP" title="IHC staining of mouse colon using 11085-1-AP" style='display: inline-block;vertical-align: middle;' /></a></div><div class="image-slider-body"><div class="image-slider-text"><h3 style="margin-bottom: 1.0625rem;max-height: 90px; overflow: hidden; text-overflow: ellipsis; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3;">IHC staining of mouse colon using 11085-1-AP</h3><p style="max-height: 144px; overflow: hidden; hyphens: auto; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 5; ">Immunohistochemical analysis of paraffin-embedded mouse colon tissue slide using 11085-1-AP (PARD3 antibody) at dilution of 1:1000 (under 40x lens). Heat mediated antigen retrieval with Tris-EDTA buffer (pH 9.0).</p><a href="/products/IHCeasy-PARD3-Ready-To-Use-IHC-Kit-KHC2726.htm" style="text-decoration: underline;" class="green">Ready-to-use IHC kits available with PARD3 antibody included</a></div><button class="btn text-decoration-none ptg-green" data-reveal-id="galleryModal">View All Images (12)</button></div></div><section class="reveal-modal small text-center bg-white" id="resultImageModal-5" data-reveal aria-hidden="true" role="dialog"><a class="close-reveal-modal text-decoration-none">×</a><p>Immunohistochemical analysis of paraffin-embedded mouse colon tissue slide using 11085-1-AP (PARD3 antibody) at dilution of 1:1000 (under 40x lens). Heat mediated antigen retrieval with Tris-EDTA buffer (pH 9.0).</p><img data-src="https://www.ptgcn.com/products/pictures/PARD3-Antibody-11085-1-AP-IHC-712541.jpg" fetchpriority="low" loading="lazy" alt="" style="max-height: 500px;max-width:100%;" /></section></li><li data-apptype="IHC" style="display: none; "><div class="image-slider-item"><div class="image-slider-image" style="line-height: 430px;"><a data-reveal-id="resultImageModal-6" class="link"><img data-src="https://www.ptgcn.com/products/pictures/PARD3-Antibody-11085-1-AP-IHC-712560.jpg" fetchpriority="low" loading="lazy" alt="IHC staining of rat stomach using 11085-1-AP" title="IHC staining of rat stomach using 11085-1-AP" style='display: inline-block;vertical-align: middle;' /></a></div><div class="image-slider-body"><div class="image-slider-text"><h3 style="margin-bottom: 1.0625rem;max-height: 90px; overflow: hidden; text-overflow: ellipsis; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3;">IHC staining of rat stomach using 11085-1-AP</h3><p style="max-height: 144px; overflow: hidden; hyphens: auto; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 5; ">Immunohistochemical analysis of paraffin-embedded rat stomach tissue slide using 11085-1-AP (PARD3 antibody) at dilution of 1:1000 (under 10x lens). Heat mediated antigen retrieval with Tris-EDTA buffer (pH 9.0).</p><a href="/products/IHCeasy-PARD3-Ready-To-Use-IHC-Kit-KHC2726.htm" style="text-decoration: underline;" class="green">Ready-to-use IHC kits available with PARD3 antibody included</a></div><button class="btn text-decoration-none ptg-green" data-reveal-id="galleryModal">View All Images (12)</button></div></div><section class="reveal-modal small text-center bg-white" id="resultImageModal-6" data-reveal aria-hidden="true" role="dialog"><a class="close-reveal-modal text-decoration-none">×</a><p>Immunohistochemical analysis of paraffin-embedded rat stomach tissue slide using 11085-1-AP (PARD3 antibody) at dilution of 1:1000 (under 10x lens). Heat mediated antigen retrieval with Tris-EDTA buffer (pH 9.0).</p><img data-src="https://www.ptgcn.com/products/pictures/PARD3-Antibody-11085-1-AP-IHC-712560.jpg" fetchpriority="low" loading="lazy" alt="" style="max-height: 500px;max-width:100%;" /></section></li><li data-apptype="IHC" style="display: none; "><div class="image-slider-item"><div class="image-slider-image" style="line-height: 430px;"><a data-reveal-id="resultImageModal-7" class="link"><img data-src="https://www.ptgcn.com/products/pictures/PARD3-Antibody-11085-1-AP-IHC-706907.jpg" fetchpriority="low" loading="lazy" alt="IHC staining of mouse stomach using 11085-1-AP" title="IHC staining of mouse stomach using 11085-1-AP" style='display: inline-block;vertical-align: middle;' /></a></div><div class="image-slider-body"><div class="image-slider-text"><h3 style="margin-bottom: 1.0625rem;max-height: 90px; overflow: hidden; text-overflow: ellipsis; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3;">IHC staining of mouse stomach using 11085-1-AP</h3><p style="max-height: 144px; overflow: hidden; hyphens: auto; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 5; ">Immunohistochemical analysis of paraffin-embedded mouse stomach tissue slide using 11085-1-AP (PARD3 antibody) at dilution of 1:1000 (under 40x lens). Heat mediated antigen retrieval with Tris-EDTA buffer (pH 9.0).</p><a href="/products/IHCeasy-PARD3-Ready-To-Use-IHC-Kit-KHC2726.htm" style="text-decoration: underline;" class="green">Ready-to-use IHC kits available with PARD3 antibody included</a></div><button class="btn text-decoration-none ptg-green" data-reveal-id="galleryModal">View All Images (12)</button></div></div><section class="reveal-modal small text-center bg-white" id="resultImageModal-7" data-reveal aria-hidden="true" role="dialog"><a class="close-reveal-modal text-decoration-none">×</a><p>Immunohistochemical analysis of paraffin-embedded mouse stomach tissue slide using 11085-1-AP (PARD3 antibody) at dilution of 1:1000 (under 40x lens). Heat mediated antigen retrieval with Tris-EDTA buffer (pH 9.0).</p><img data-src="https://www.ptgcn.com/products/pictures/PARD3-Antibody-11085-1-AP-IHC-706907.jpg" fetchpriority="low" loading="lazy" alt="" style="max-height: 500px;max-width:100%;" /></section></li><li data-apptype="IF/ICC" style="display: none; "><div class="image-slider-item"><div class="image-slider-image" style="line-height: 430px;"><a data-reveal-id="resultImageModal-8" class="link"><img data-src="https://www.ptgcn.com/products/pictures/PARD3-Antibody-11085-1-AP-IF-954749.jpg" fetchpriority="low" loading="lazy" alt="IF Staining of MCF-7 using 11085-1-AP" title="IF Staining of MCF-7 using 11085-1-AP" style='display: inline-block;vertical-align: middle;' /></a></div><div class="image-slider-body"><div class="image-slider-text"><h3 style="margin-bottom: 1.0625rem;max-height: 90px; overflow: hidden; text-overflow: ellipsis; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3;">IF Staining of MCF-7 using 11085-1-AP</h3><p style="max-height: 164px; overflow: hidden; hyphens: auto; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 8; ">Immunofluorescent analysis of (-20°C Methanol) fixed MCF-7 cells using PARD3 antibody (11085-1-AP) at dilution of 1:200 and CoraLite®488-Conjugated Goat Anti-Rabbit IgG(H+L) (<a class='green' href='/productredirect?CatalogNo=SA00013-2' target='_blank'>SA00013-2</a>).</p></div><button class="btn text-decoration-none ptg-green" data-reveal-id="galleryModal">View All Images (12)</button></div></div><section class="reveal-modal small text-center bg-white" id="resultImageModal-8" data-reveal aria-hidden="true" role="dialog"><a class="close-reveal-modal text-decoration-none">×</a><p>Immunofluorescent analysis of (-20°C Methanol) fixed MCF-7 cells using PARD3 antibody (11085-1-AP) at dilution of 1:200 and CoraLite®488-Conjugated Goat Anti-Rabbit IgG(H+L) (SA00013-2).</p><img data-src="https://www.ptgcn.com/products/pictures/PARD3-Antibody-11085-1-AP-IF-954749.jpg" fetchpriority="low" loading="lazy" alt="" style="max-height: 500px;max-width:100%;" /></section></li></ul></div></section>
+                </div>
+                <div class="col-12 col-lg-6" data-reorder="pricing">
+                    <section>
+                        <form>
+                            <span style="display:none;" id="spnCatNo" data-maintype="Ab" data-groupno="11085" data-producttype="PolyAb" data-source="" data-issellable="True" data-replacecat="" data-saleregion="US,CN,JP" data-multipleuom="0">11085-1-AP</span>
+                            <div class="row">
+                                <div class="small-12 columns">
+                                    <div class="mb-20">
+                                        <div class="product-notice">
+                                            <ul class="inline-list mb-1 px-0">
+                                                <li class="label text">Featured Product</li><li class="label success">KD/KO Validated</li>
+                                            </ul>
+
+                                        </div>
+                                        <div class="product-title">
+                                            <h1>PARD3 Polyclonal antibody</h1>
+                                            <h5 class="ptg-grey-4">PARD3 Polyclonal Antibody for WB, IHC, IF/ICC, IF-P, IP, ELISA</h5>
+                                        </div>
+                                        <div class="row grey1">
+                                            <div class="col-12 col-lg-3">
+                                                <strong>Cat No.</strong>
+                                                <span class="fw-bold ptg-green">11085-1-AP</span>
+                                                <p class="show-for-small-only mt-1">
+                                                    <a href="/products/pictures/pdf/11085-1-AP.pdf" class="text-decoration-none">
+                                                        <svg class="mr-1ch svg-print" viewBox="0 0 50 50" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                                                            <g stroke="none" stroke-width="1" fill-rule="evenodd">
+                                                                <path d="M36.5,31 C37.8785714,31 39,32.128894 39,33.5007145 C39,34.1818423 38.7235388,34.8027301 38.276408,35.2552822 C38.296115,35.2781604 38.3148589,35.3040302 38.3319586,35.3315358 L41.8963503,40.9591224 C41.9173859,40.9928188 41.9351189,41.0273931 41.9496407,41.0625311 C42.1256245,41.021325 42.3103797,41 42.5,41 C43.8785714,41 45,42.1271429 45,43.4985714 C45,44.87 43.8785714,46 42.5,46 C41.2940186,46 40.2848245,45.1352289 40.051035,44.0005627 L32.948965,44.0005627 C32.7151755,45.1352289 31.7059814,46 30.5,46 C29.1214286,46 28,44.87 28,43.4985714 C28,42.1271429 29.1214286,41 30.5,41 C30.6853512,41 30.8660539,41.0203756 31.0400075,41.0589811 C31.056007,41.0075501 31.0807679,40.9564037 31.1124077,40.9078527 L34.6913068,35.3249774 L34.7345314,35.2662866 C34.2809748,34.8128218 34,34.1873799 34,33.5007145 C34,32.128894 35.1214286,31 36.5,31 Z M39.2391304,3 C39.6591304,3 40,3.3139 40,3.71666667 L40,30.2319 C40,30.6332333 39.6591304,30.95 39.2391304,30.95 C38.8191304,30.95 38.4782609,30.6332333 38.4782609,30.2319 L38.4782609,4.4319 L16.9365349,4.43089702 C16.9773197,4.52224169 17,4.62396601 17,4.73186667 L17,14.2666667 C17,14.6758667 16.6714667,15 16.2666667,15 L6.73333333,15 C6.65956484,15 6.58832911,14.9892357 6.52115284,14.969154 L6.52173913,44.5666667 L24.7826087,44.5666667 C25.2026087,44.5666667 25.5434783,44.8805667 25.5434783,45.2819 C25.5434783,45.6832333 25.2026087,46 24.7826087,46 L5.76086957,46 C5.34086957,46 5,45.6832333 5,45.2819 L5,13.7199 C5,13.535 5.07456522,13.363 5.20847826,13.2182333 L15.2717391,3.2279 C15.4163043,3.086 15.6156522,3 15.8241304,3 L39.2391304,3 Z M42.5,42.4271429 C41.91,42.4271429 41.4285714,42.9128571 41.4285714,43.4985714 C41.4285714,44.0842857 41.91,44.57 42.5,44.57 C43.0914286,44.57 43.5714286,44.0842857 43.5714286,43.4985714 C43.5714286,42.9128571 43.0914286,42.4271429 42.5,42.4271429 Z M30.5,42.4271429 C29.91,42.4271429 29.4285714,42.9128571 29.4285714,43.4985714 C29.4285714,44.0842857 29.91,44.57 30.5,44.57 C31.0914286,44.57 31.5714286,44.0842857 31.5714286,43.4985714 C31.5714286,42.9128571 31.0914286,42.4271429 30.5,42.4271429 Z M37.0496008,35.9380617 L36.9836837,35.9528195 C36.8271543,35.9837645 36.6654286,36 36.5,36 C36.3146488,36 36.1339461,35.9796185 35.9599925,35.9410021 C35.9437912,35.9922546 35.9191032,36.0433304 35.8875923,36.0918949 L32.3101156,41.6747702 L32.2654686,41.7335038 C32.6065257,42.0743944 32.849997,42.5125009 32.9497947,43.0007452 L40.0502053,43.0007452 C40.1489327,42.5177372 40.3882686,42.0837972 40.723592,41.744505 C40.703545,41.7229768 40.684989,41.6984835 40.6680414,41.6726714 L37.1036497,36.0437152 C37.0822465,36.0094299 37.0642622,35.9740867 37.0496008,35.9380617 Z M36.5,32.4289797 C35.91,32.4289797 35.4285714,32.9148328 35.4285714,33.5007145 C35.4285714,34.0851672 35.91,34.5724493 36.5,34.5724493 C37.0914286,34.5724493 37.5714286,34.0851672 37.5714286,33.5007145 C37.5714286,32.9148328 37.0914286,32.4289797 36.5,32.4289797 Z M15.533,5.045 L6.999,13.531 L15.5333333,13.5318667 L15.533,5.045 Z">
+                                                                </path>
+                                                            </g>
+                                                        </svg>
+                                                        产品说明书
+                                                    </a>
+                                                </p>
+                                            </div>
+                                            
+                                            <div class="col-12 col-lg-3">
+                                                <svg style="vertical-align:middle" t="1729751927707" class="icon" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="7267" width="24" height="24"><path d="M512.32 884.928a23.296 23.296 0 0 1-23.296-23.296v-46.592H163.008C76.16 815.04 0 733.44 0 640.448V151.36C0 65.088 70.08 0 163.008 0h279.488C498.24 0 535.68 32.768 535.68 81.472v780.16a23.36 23.36 0 0 1-23.36 23.296zM163.008 46.592C95.552 46.592 46.592 90.688 46.592 151.424v489.088c0 67.008 55.488 128.064 116.416 128.064h326.08V81.472c0-31.552-32.576-34.88-46.592-34.88H163.008z" fill="#4D4D4D" p-id="7268"></path><path d="M861.632 815.04H512.32a23.232 23.232 0 1 1 0-46.528h349.312c60.992 0 116.48-61.056 116.48-128.064V151.36c0-60.736-49.024-104.832-116.48-104.832H582.208c-14.016 0-46.592 3.392-46.592 34.88v360.96a23.232 23.232 0 1 1-46.528 0.064v-360.96C489.088 32.768 526.528 0 582.208 0h279.424c92.992 0 163.072 65.088 163.072 151.36v489.088c0 92.992-76.224 174.592-163.072 174.592z" fill="#4D4D4D" p-id="7269" data-spm-anchor-id="a313x.search_index.0.i15.16683a81w7wH3U"></path></svg><strong style="margin-left:5px;" ><a href="#publications" class="ptg-black text-decoration-none">引用文献</a></strong >(38)
+                                            </div>
+                                        </div>
+
+                                        <div class="mt-4 row  mt-10">
+                                            <div class="col-12 col-lg-2">
+                                                <p class="grey1 m-0"><strong>宿主/亚型</strong></p>
+                                                <p>Rabbit / IgG</p>
+                                            </div>
+                                            <div class="col-12 col-lg-3">
+                                                <p class="grey1 m-0"><strong>种属反应性</strong></p>
+                                                <p style="text-transform:capitalize;">human, mouse, rat <a href="#product-information" style="text-decoration:underline;" class="blue">and More (1)</a></p>
+                                            </div>
+                                            <!-- Dev note: if a ecito here has no data then dont create the div section -->
+                                            <div class="col-12 col-lg-3">
+                                                <p class="grey1 m-0"><strong>应用</strong></p>
+                                                <p>WB, IHC, IF/ICC, IF-P, IP, ELISA <a href="#product-information" style="text-decoration:underline;" class="blue">and More (2)</a></p>
+                                            </div>
+                                            <div class="col-12 col-lg-4" style="margin-right:0px;">
+                                                <p class="grey1 m-0 link"><strong>别名</strong></p>
+                                                <p style="overflow: hidden;hyphens: auto;display: -webkit-box;-webkit-box-orient: vertical;-webkit-line-clamp: 3;">PARD-3, ASIP, Atypical PKC isotype-specific-interacting protein, Baz, Bazooka</p>
+                                            </div>
+
+                                        </div>
+
+                                        <div class="formulation">
+                                            <div class="grey1">缓冲液配方:&nbsp; <strong>PBS, Azide, Glycerol</strong></div>
+                                            <div class="toFormulation">
+                                                <div class="rectangle rectangleActive">PBS, Azide, Glycerol</div>
+                                            </div>
+                                        </div>
+
+                                        <div class="conjugation mt-4">
+                                            <div class="grey1">偶联物:&nbsp; <strong>Unconjugated</strong></div>
+                                            <div>
+                                                <div class="rectangle rectangleActive">Unconjugated</div><a class="rectangle ptgLink ptg-black " href="/products/PARD3-Antibody-CL488-11085.htm" ><span class="circle-Color bg-ptg-cl-488"></span> CoraLite® Plus 488</a>
+                                            </div>
+                                        </div>
+                                        <div class="product-pricing">
+                                            
+                                            <div class="mt-4 row price">
+                                                <div class="col-12 col-xl-8">
+                                                    <table class="PTGProduct" border="0" style="border: 1px solid #ced4da; ">
+                                                        <thead><tr><th class="text-center">规格</th><th class="text-center">价格</th><th class="text-center">库存</th></tr></thead>
+                                                    </table>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <p class="grey1 concentrationInfo hide"></p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="row">
+                                <div class="col-12 col-lg-6">
+                                    <div>
+                                        <!--class="mb-20"-->
+
+                                        <button type="button" id="btnProAddLike" class="btn btn-primary w-50 rounded-0 has-icon icon-arrow small mb-3">收藏</button>
+                                    </div>
+                                    <p class="text-center promotioninfo hide-for-small">
+
+                                    </p>
+                                    <p class="text-center hide-for-small" id="other-tip">
+
+                                    </p>
+                                    <hr />
+
+
+                                    <p>
+                                        <a class="open-chat flex-align-center text-decoration-none" name="livechat" href="https://work.weixin.qq.com/kfid/kfc301b73954d46c3a1" target="_blank">
+                                            <svg class="svg-chat mr-10" viewBox="0 0 50 50" version="1.1"
+                                                 xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                                                <g stroke="none" stroke-width="1" fill-rule="evenodd">
+                                                    <path d="M13.7480927,38.7288073 C13.9014858,38.7288073 14.0520899,38.7706422 14.1775934,38.8668624 C17.305418,41.3211743 21.0482095,42.6055046 25.0001735,42.6055046 C34.7071674,42.6055046 42.6055173,34.7112661 42.6055173,25.005578 C42.6055173,15.2998899 34.7071674,7.39449541 25.0001735,7.39449541 C15.2931795,7.39449541 7.39482958,15.2998899 7.39482958,25.005578 C7.39482958,28.0176881 8.17852885,31.0019083 9.65946946,33.6235596 C9.75429428,33.7908991 9.77521152,34.0000734 9.71664325,34.1813578 L7.75181715,40.3310826 L13.564021,38.7427523 C13.6253782,38.7288073 13.6867354,38.7288073 13.7480927,38.7288073 L13.7480927,38.7288073 Z M25.0001735,44 C20.8515875,44 16.9163573,42.6877798 13.5974886,40.1776881 L6.88165996,42.018422 C6.636231,42.0881468 6.37267378,42.018422 6.19557448,41.8231927 C6.01708069,41.6419083 5.95572345,41.3769541 6.03242,41.1398899 L8.2956654,34.0419083 C6.79241306,31.2668624 6.0003469,28.1571376 6.0003469,25.005578 C6.0003469,14.5329174 14.5234251,6 25.0001735,6 C35.4769218,6 44,14.5329174 44,25.005578 C44,35.4782385 35.4769218,44 25.0001735,44 L25.0001735,44 Z">
+                                                    </path>
+                                                </g>
+                                            </svg>
+                                            点击咨询售前客服
+                                        </a>
+                                    </p>
+                                    <p>
+                                        <a class="open-chat flex-align-center text-decoration-none" name="livechat" href="https://work.weixin.qq.com/kfid/kfc2631976ba27f3703" target="_blank">
+                                            <svg class="svg-chat mr-10" viewBox="0 0 50 50" version="1.1"
+                                                 xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                                                <g stroke="none" stroke-width="1" fill-rule="evenodd">
+                                                    <path d="M13.7480927,38.7288073 C13.9014858,38.7288073 14.0520899,38.7706422 14.1775934,38.8668624 C17.305418,41.3211743 21.0482095,42.6055046 25.0001735,42.6055046 C34.7071674,42.6055046 42.6055173,34.7112661 42.6055173,25.005578 C42.6055173,15.2998899 34.7071674,7.39449541 25.0001735,7.39449541 C15.2931795,7.39449541 7.39482958,15.2998899 7.39482958,25.005578 C7.39482958,28.0176881 8.17852885,31.0019083 9.65946946,33.6235596 C9.75429428,33.7908991 9.77521152,34.0000734 9.71664325,34.1813578 L7.75181715,40.3310826 L13.564021,38.7427523 C13.6253782,38.7288073 13.6867354,38.7288073 13.7480927,38.7288073 L13.7480927,38.7288073 Z M25.0001735,44 C20.8515875,44 16.9163573,42.6877798 13.5974886,40.1776881 L6.88165996,42.018422 C6.636231,42.0881468 6.37267378,42.018422 6.19557448,41.8231927 C6.01708069,41.6419083 5.95572345,41.3769541 6.03242,41.1398899 L8.2956654,34.0419083 C6.79241306,31.2668624 6.0003469,28.1571376 6.0003469,25.005578 C6.0003469,14.5329174 14.5234251,6 25.0001735,6 C35.4769218,6 44,14.5329174 44,25.005578 C44,35.4782385 35.4769218,44 25.0001735,44 L25.0001735,44 Z">
+                                                    </path>
+                                                </g>
+                                            </svg>
+                                            点击咨询售后客服
+                                        </a>
+                                    </p>
+                                </div>
+                            </div>
+                        </form>
+
+                    </section>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <hr class="show-for-small-only">
+
+    <section class="bg-ptg-grey-6">
+        <div class="container-xl">
+            <div class="row">
+                <div class="col-12 col-lg-2" data-reorder="links">
+                    <div class="product-inpagelinks">
+                        <div id="inpage-links" class="container-xl px-0">
+                            <div class="hide-for-small">
+                                <p><a href="#top"><strong>概述</strong></a></p>
+                                <hr>
+                                <ul>
+                                    <li><a href="#tested-applications">经过测试的应用</a></li>
+                                    <li><a href="#product-information">产品信息</a></li>
+                                    <li><a href="#publications">发表文章 (38)</a></li>
+                                    <li><a href="#protocols">实验方案</a></li>
+                                </ul>
+                                <hr>
+
+                                <p>
+                                    <a href="/products/pictures/pdf/11085-1-AP.pdf" class="green flex-align-center" target="_blank" rel="nofollow">
+                                        <svg class="mr-1ch svg-print" viewBox="0 0 50 50" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                                            <g stroke="none" stroke-width="1" fill-rule="evenodd">
+                                                <path d="M36.5,31 C37.8785714,31 39,32.128894 39,33.5007145 C39,34.1818423 38.7235388,34.8027301 38.276408,35.2552822 C38.296115,35.2781604 38.3148589,35.3040302 38.3319586,35.3315358 L41.8963503,40.9591224 C41.9173859,40.9928188 41.9351189,41.0273931 41.9496407,41.0625311 C42.1256245,41.021325 42.3103797,41 42.5,41 C43.8785714,41 45,42.1271429 45,43.4985714 C45,44.87 43.8785714,46 42.5,46 C41.2940186,46 40.2848245,45.1352289 40.051035,44.0005627 L32.948965,44.0005627 C32.7151755,45.1352289 31.7059814,46 30.5,46 C29.1214286,46 28,44.87 28,43.4985714 C28,42.1271429 29.1214286,41 30.5,41 C30.6853512,41 30.8660539,41.0203756 31.0400075,41.0589811 C31.056007,41.0075501 31.0807679,40.9564037 31.1124077,40.9078527 L34.6913068,35.3249774 L34.7345314,35.2662866 C34.2809748,34.8128218 34,34.1873799 34,33.5007145 C34,32.128894 35.1214286,31 36.5,31 Z M39.2391304,3 C39.6591304,3 40,3.3139 40,3.71666667 L40,30.2319 C40,30.6332333 39.6591304,30.95 39.2391304,30.95 C38.8191304,30.95 38.4782609,30.6332333 38.4782609,30.2319 L38.4782609,4.4319 L16.9365349,4.43089702 C16.9773197,4.52224169 17,4.62396601 17,4.73186667 L17,14.2666667 C17,14.6758667 16.6714667,15 16.2666667,15 L6.73333333,15 C6.65956484,15 6.58832911,14.9892357 6.52115284,14.969154 L6.52173913,44.5666667 L24.7826087,44.5666667 C25.2026087,44.5666667 25.5434783,44.8805667 25.5434783,45.2819 C25.5434783,45.6832333 25.2026087,46 24.7826087,46 L5.76086957,46 C5.34086957,46 5,45.6832333 5,45.2819 L5,13.7199 C5,13.535 5.07456522,13.363 5.20847826,13.2182333 L15.2717391,3.2279 C15.4163043,3.086 15.6156522,3 15.8241304,3 L39.2391304,3 Z M42.5,42.4271429 C41.91,42.4271429 41.4285714,42.9128571 41.4285714,43.4985714 C41.4285714,44.0842857 41.91,44.57 42.5,44.57 C43.0914286,44.57 43.5714286,44.0842857 43.5714286,43.4985714 C43.5714286,42.9128571 43.0914286,42.4271429 42.5,42.4271429 Z M30.5,42.4271429 C29.91,42.4271429 29.4285714,42.9128571 29.4285714,43.4985714 C29.4285714,44.0842857 29.91,44.57 30.5,44.57 C31.0914286,44.57 31.5714286,44.0842857 31.5714286,43.4985714 C31.5714286,42.9128571 31.0914286,42.4271429 30.5,42.4271429 Z M37.0496008,35.9380617 L36.9836837,35.9528195 C36.8271543,35.9837645 36.6654286,36 36.5,36 C36.3146488,36 36.1339461,35.9796185 35.9599925,35.9410021 C35.9437912,35.9922546 35.9191032,36.0433304 35.8875923,36.0918949 L32.3101156,41.6747702 L32.2654686,41.7335038 C32.6065257,42.0743944 32.849997,42.5125009 32.9497947,43.0007452 L40.0502053,43.0007452 C40.1489327,42.5177372 40.3882686,42.0837972 40.723592,41.744505 C40.703545,41.7229768 40.684989,41.6984835 40.6680414,41.6726714 L37.1036497,36.0437152 C37.0822465,36.0094299 37.0642622,35.9740867 37.0496008,35.9380617 Z M36.5,32.4289797 C35.91,32.4289797 35.4285714,32.9148328 35.4285714,33.5007145 C35.4285714,34.0851672 35.91,34.5724493 36.5,34.5724493 C37.0914286,34.5724493 37.5714286,34.0851672 37.5714286,33.5007145 C37.5714286,32.9148328 37.0914286,32.4289797 36.5,32.4289797 Z M15.533,5.045 L6.999,13.531 L15.5333333,13.5318667 L15.533,5.045 Z">
+                                                </path>
+                                            </g>
+                                        </svg>
+                                        产品说明书
+                                    </a>
+                                </p>
+
+                                <p><a href="/products/msdsjump.htm?catno=11085-1-AP" target="_blank" style="text-decoration:underline;" class="blue flex-align-center" rel="nofollow">MSDS</a></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-10">
+                    <div class="row" id="tested-applications">
+                        <div class="col-12">
+                            <h3>经过测试的应用</h3><table role="grid" class="border-0 mb-3 sm-block"><tbody><tr><td class="subtitle" style="min-width: 160px;">Positive WB detected in</td><td>A549 cells, MCF-7 cells,  HEK-293 cells,  HeLa cells</td></tr><tr><td class="subtitle" style="min-width: 160px;">Positive IP detected in</td><td>MCF-7 cells</td></tr><tr><td class="subtitle" style="min-width: 160px;">Positive IHC detected in</td><td>human appendicitis tissue, human colon cancer tissue,  mouse colon tissue,  rat stomach tissue,  mouse stomach tissue<br><strong><i>Note: suggested antigen retrieval with <span class="ptg-critical">TE buffer pH 9.0;</span> (*) Alternatively, antigen retrieval may be performed with <span class="ptg-critical">citrate buffer pH 6.0</span></i></strong></td></tr><tr><td class="subtitle" style="min-width: 160px;">Positive IF-P detected in</td><td>mouse kidney tissue, mouse brain tissue</td></tr><tr><td class="subtitle" style="min-width: 160px;">Positive IF/ICC detected in</td><td>MCF-7 cells</td></tr></tbody></table>
+                            
+                            <div style="margin: 1.25rem 0 1.1875rem;" class="black"><strong>Planning an IHC experiment? We recommend our <a href="/products/IHCeasy-PARD3-Ready-To-Use-IHC-Kit-KHC2726.htm" style="text-decoration: underline;" class="green">IHCeasy PARD3 Ready-To-Use IHC Kit</a>. PARD3 primary antibody included.</strong></div>
+                            <!--Coralie and unconjugated parent products-->
+                            <div style="margin: 1.25rem 0 1.1875rem;"><strong>Planning an IF experiment? We recommend our <a href="/products/PARD3-Antibody-CL488-11085.htm" class="link" style="text-decoration: underline;">CoraLite® Plus 488</a> conjugated versions of this antibody.</strong></div>
+                            <h3>推荐稀释比</h3><table role="grid" class="border-0 mb-0 sm-has-last-right-col"><thead><tr><th>应用</th><th>推荐稀释比</th></tr></thead><tbody><tr><td class="subtitle">Western Blot (WB)</td><td>WB : 1:2000-1:10000<br /></td></tr><tr><td class="subtitle">Immunoprecipitation (IP)</td><td>IP : 0.5-4.0 ug for 1.0-3.0 mg of total protein lysate<br /></td></tr><tr><td class="subtitle">Immunohistochemistry (IHC)</td><td>IHC : 1:500-1:2000<br /></td></tr><tr><td class="subtitle">Immunofluorescence (IF)-P</td><td>IF-P : 1:50-1:500<br /></td></tr><tr><td class="subtitle">Immunofluorescence (IF)/ICC</td><td>IF/ICC : 1:50-1:500<br /></td></tr><tr><td colspan="2" class="red">It is recommended that this reagent should be titrated in each testing system to obtain optimal results.</td></tr><tr><td colspan="2" class="red">Sample-dependent, Check data in validation data gallery.</td></tr></tbody></table>
+                            
+                        </div>
+                    </div>
+
+                    <div class="row pt-5" id="published-applications" data-section="published-applications"><div class="col-12"><h3>发表文章中的应用</h3><table role="grid" class="border-0 mb-0 sm-block"><tbody><tr><td class="subtitle">KD/KO</td><td><a class="text-decoration-none" href="#publications">See 4 publications below</a></td></tr><tr><td class="subtitle">WB</td><td><a class="text-decoration-none" href="#publications">See 18 publications below</a></td></tr><tr><td class="subtitle">IHC</td><td><a class="text-decoration-none" href="#publications">See 6 publications below</a></td></tr><tr><td class="subtitle">IF</td><td><a class="text-decoration-none" href="#publications">See 15 publications below</a></td></tr><tr><td class="subtitle">IP</td><td><a class="text-decoration-none" href="#publications">See 2 publications below</a></td></tr><tr><td class="subtitle">CoIP</td><td><a class="text-decoration-none" href="#publications">See 1 publications below</a></td></tr></tbody></table></div></div>
+
+                    <div class="row pt-5" id="product-information" data-section="product-information">
+                        <div class="col-12">
+                            <h3>产品信息</h3>
+                            <p>
+                                11085-1-AP targets PARD3 in WB, IHC, IF/ICC, IF-P, IP, CoIP, ELISA applications and shows reactivity with human, mouse, rat samples.
+                            </p>
+
+                            <table role="grid" class="border-0 mb-3 vert-top">
+                                <tbody>
+                                    <tr>
+                                        <td class="subtitle">经测试应用</td>
+                                        <td style="text-transform:capitalize;">WB, IHC, IF/ICC, IF-P, IP, ELISA <span style="margin-left:10px"><a class="link" target="_blank" style="text-decoration: underline;" href="https://www.ptgcn.com/support/glossary/">Application Description</a></span></td>
+                                    </tr>
+                                    <tr><td class="subtitle">文献引用应用</td><td style="text-transform:capitalize;">WB, IHC, IF, IP, CoIP</td></tr>
+                                    <tr>
+                                        <td class="subtitle">经测试反应性</td>
+                                        <td style="text-transform:capitalize;">human, mouse, rat</td>
+                                    </tr>
+                                    <tr><td class="subtitle">文献引用反应性</td><td style="text-transform:capitalize;">human, mouse, rat, chicken</td></tr>
+                                    <tr>
+                                        <td class="subtitle">免疫原</td>
+                                        <td>
+                                            <p class="mb-1">CatNo: <a href="/results?q=Ag1565" target="_blank">Ag1565</a></p> <p class="mb-1">Product name: Recombinant human PARD3 protein</p> <p class="mb-1">Source: <i>e coli.</i>-derived, PGEX-4T</p> <p class="mb-1">Tag: GST</p> <p class="mb-1">Domain: 217-497 aa of <a target="_blank" href="http://www.ncbi.nlm.nih.gov/sites/entrez?term=BC011711&amp;cmd=Search&amp;db=nuccore" rel="nofollow">BC011711</a></p> <p  class="mb-1" style="overflow: visible; word-wrap: break-word; word-break: break-all;">Sequence: RERDYAEIQDFHRTFGCDDELMYGGVSSYEGSMALNARPQSPREGHMMDALYAQVKKPRNSKPSPVDSNRSTPSNHDRIQRLRQEFQQAKQDEDVEDRRRTYSFEQPWPNARPATQSGRHSVSVEVQMQRQRQEERESSQQAQRQYSSLPRQSRKNASSVSQDSWEQNYSPGEGFQSAKENPRYSSYQGSRNGYLGGHGFNARVMLETQELLRQEQRRKEQQMKKQPPSEGPSNYDSYKKVQDPSYAPPKGPFRQDVPPSPSQVARLNRLQTPEKGRPFYS</p> <span id="Homolo"><a data-reveal-id="resultImageModal-Homolo" class="link" style="text-decoration: underline;" href="#">种属同源性预测</a></span>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="subtitle">宿主/亚型</td>
+                                        <td>Rabbit / IgG</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="subtitle">抗体类别</td>
+                                        <td>Polyclonal</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="subtitle">产品类型</td>
+                                        <td>Antibody</td>
+                                    </tr>
+                                    
+                                    <tr>
+                                        <td class="subtitle">全称</td>
+                                        <td>par-3 partitioning defective 3 homolog (C. elegans)</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="subtitle">别名</td>
+                                        <td>PARD-3, ASIP, Atypical PKC isotype-specific-interacting protein, Baz, Bazooka</td>
+                                    </tr>
+                                    <tr><td class="subtitle">计算分子量</td><td> 151 kDa</td></tr><tr><td class="subtitle">观测分子量</td><td> 180 kDa, 140-150 kDa, 100 kDa</td></tr><tr><td class="subtitle">GenBank蛋白编号</td><td><a target="_blank" class="blue" style="text-decoration:underline;" href="http://www.ncbi.nlm.nih.gov/sites/entrez?term=BC011711&amp;cmd=Search&amp;db=nuccore" rel="nofollow">BC011711</a></td></tr>
+                                    <tr>
+                                        <td class="subtitle">基因名称</td>
+                                        <td>PARD3</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="subtitle">Gene ID (NCBI)</td>
+                                        <td>
+                                            <a target="_blank" class="blue" style="text-decoration:underline;" href="http://www.ncbi.nlm.nih.gov/sites/entrez?db=gene&amp;cmd=Retrieve&amp;dopt=Graphics&amp;list_uids=56288" rel="nofollow">56288</a>
+                                        </td>
+                                    </tr>
+                                    
+                                    <tr><td class="subtitle">RRID</td><td>AB_2159649</td></tr>
+                                    <tr>
+                                        <td class="subtitle">偶联类型</td>
+                                        <td>Unconjugated</td>
+                                    </tr>
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    <tr><td class="subtitle">形式</td><td>Liquid</td></tr>
+                                    <tr><td class="subtitle">纯化方式</td><td>Antigen affinity purification</td></tr>
+                                    
+                                    
+                                    <tr><td class="subtitle">UNIPROT ID</td><td><a target="_blank" class="blue" style="text-decoration:underline;" href="https://www.uniprot.org/uniprot/Q8TEW0" rel="nofollow">Q8TEW0</a></td></tr>
+                                    
+                                    <tr><td class="subtitle">储存缓冲液</td><td>PBS with 0.02% sodium azide and 50% glycerol, pH 7.3.</td></tr>
+
+                                    <tr><td class="subtitle">储存条件</td><td>Store at -20°C. Stable for one year after shipment. <span style="color:red;">Aliquoting is unnecessary for  -20<sup>o</sup>C storage.</span></td></tr>
+                                    
+                                    
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="row pt-5" id="background-information" data-section="background-information"><div class="col-12"><h3>背景介绍</h3><div class="mb-30"><p>PARD3 (also known as ASIP, Par3, or Bazooka) is one of PARD proteins which are essential for asymmetric cell division and polarized growth. PARD3 is involved in the establishment of cell polarity and in the asymmetric cytokinesis. It plays a role in tight junctions at epithelial cell-cell contacts. PARD3 has three splice isoforms at 100 kDa, 150 kDa, and 180 kDa. This polyclonal antibody raised against C-terminal 281 amino acids of human PARD3 recognizes these three isoforms.</p></div></div></div>
+                    <div class="row pt-5" id="protocols" data-section="protocols"><div class="col-12"><h3>实验方案</h3><table role="grid" class="border-0 sm-block"><thead><tr><th>Product Specific Protocols</th><th></th></tr></thead><tbody><tr><td class="subtitle blue">IF protocol for PARD3 antibody 11085-1-AP</td><td><a class="text-decoration-none" href="https://www.ptgcn.com/products/protocoljump.htm?CatNo=11085-1-AP&AppType=IF" target="_blank" rel="nofollow">Download protocol</a></td></tr><tr><td class="subtitle blue">IHC protocol for PARD3 antibody 11085-1-AP</td><td><a class="text-decoration-none" href="https://www.ptgcn.com/products/protocoljump.htm?CatNo=11085-1-AP&AppType=IHC" target="_blank" rel="nofollow">Download protocol</a></td></tr><tr><td class="subtitle blue">IP protocol for PARD3 antibody 11085-1-AP</td><td><a class="text-decoration-none" href="https://www.ptgcn.com/products/protocoljump.htm?CatNo=11085-1-AP&AppType=IP" target="_blank" rel="nofollow">Download protocol</a></td></tr><tr><td class="subtitle blue">WB protocol for PARD3 antibody 11085-1-AP</td><td><a class="text-decoration-none" href="https://www.ptgcn.com/products/protocoljump.htm?CatNo=11085-1-AP&AppType=WB" target="_blank" rel="nofollow">Download protocol</a></td></tr></tbody></table><table role="grid" class="border-0 m-0"><thead><tr><th>Standard Protocols</th><th></th></tr></thead><tbody><tr><td><a class="text-decoration-none" href="/support/protocols/" rel="nofollow">Click here to view our Standard Protocols</a></td><td></td></tr></tbody></table></div></div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="publications pt-5" id="publications">
+        <div class="container-xl">
+            <div class="row">
+                <div class="col-12 col-lg-10 offset-lg-2">
+                    <h3>发表文章</h3><div class="type-categories flex-justify-between"><ul class="inline-list px-0 mb-0"><li><a href="" data-category="" class="text-decoration-none ptg-black">All (38)</a></li><li><a href="" data-category="KD/KO" class="text-decoration-none ptg-black">KD/KO (4)</a></li><li><a href="" data-category="WB" class="text-decoration-none ptg-black">WB (18)</a></li><li><a href="" data-category="IHC" class="text-decoration-none ptg-black">IHC (6)</a></li><li><a href="" data-category="IF" class="text-decoration-none ptg-black">IF (15)</a></li><li><a href="" data-category="IP" class="text-decoration-none ptg-black">IP (2)</a></li><li><a href="" data-category="CoIP" class="text-decoration-none ptg-black">CoIP (1)</a></li></ul><select class="small" name="publications-sortby" id="publications-sortby" data-prefix="Sort By:" style="width: 250px;"><option value="ImpactFactor">Journal Impact Factor</option><option value="PubDate">Most recent</option></select></div><div class="type-categories flex-justify-between mb-20"><ul class="inline-list mb-0 px-0"><li><a href="" data-category="Human" class="text-decoration-none ptg-black">Human</a></li><li><a href="" data-category="Mouse" class="text-decoration-none ptg-black">Mouse</a></li><li><a href="" data-category="Rat" class="text-decoration-none ptg-black">Rat</a></li><li><a href="" data-category="Monkey" class="text-decoration-none ptg-black">Monkey</a></li><li><a href="" data-category="Pig" class="text-decoration-none ptg-black">Pig</a></li></ul></div><table role="grid" class="border-0 mb-0 no-stripes vert-top"><thead><tr><th width="12%">Species</th><th width="16%">Application</th><th>Title</th></tr></thead><tbody id="publications-ajax" class="ajax-panel"><tr><td class="hide-for-small"></td><td class="hide-for-small"></td><td><div><p><strong>Adv Mater</strong></p><h4>m6 A Reader YTHDF1-Targeting Engineered Small Extracellular Vesicles for Gastric Cancer Therapy via Epigenetic and Immune Regulation</h4><blockquote><footer>Authors - Qing You</footer></blockquote><div class="flex"><a href="https://www.ncbi.nlm.nih.gov/pubmed/36484103?dopt=Abstract" class="text-decoration-none" target="_blank" rel="nofollow">View Article</a></div></div></td></tr><tr><td class="hide-for-small">mouse</td><td class="hide-for-small">IF</td><td><div><p><strong>Nat Commun</strong></p><h4>EMX2-GPR156-Gαi reverses hair cell orientation in mechanosensory epithelia.</h4><blockquote><footer>Authors - Katie S Kindt</footer></blockquote><div class="flex"><a href="https://www.ncbi.nlm.nih.gov/pubmed/34001891?dopt=Abstract" class="text-decoration-none" target="_blank" rel="nofollow">View Article</a></div></div></td></tr><tr><td class="hide-for-small">human</td><td class="hide-for-small">IHC</td><td><div><p><strong>J Exp Clin Cancer Res</strong></p><h4>PARD3 drives tumorigenesis through activating Sonic Hedgehog signalling in tumour-initiating cells in liver cancer</h4><blockquote><footer>Authors - Junyu Wu</footer></blockquote><div class="flex"><a href="https://www.ncbi.nlm.nih.gov/pubmed/38317186?dopt=Abstract" class="text-decoration-none" target="_blank" rel="nofollow">View Article</a></div></div></td></tr><tr><td class="hide-for-small">human</td><td class="hide-for-small">WB</td><td><div><p><strong>Cell Rep Med</strong></p><h4>Patient-derived kidney organoids recapitulate ADPKD and facilitate the identification of Rho pathway inhibitors as candidate therapeutics.</h4><blockquote><footer>Authors - Liqiang Guo</footer></blockquote><div class="flex"><a href="https://www.ncbi.nlm.nih.gov/pubmed/41946363?dopt=Abstract" class="text-decoration-none" target="_blank" rel="nofollow">View Article</a></div></div></td></tr><tr><td class="hide-for-small">human</td><td class="hide-for-small">IF</td><td><div><p><strong>Cell Rep Med</strong></p><h4>Decoding the pathogenesis of spermatogenic failure in cryptorchidism through single-cell transcriptomic profiling</h4><blockquote><footer>Authors - Xiaoyan Wang</footer></blockquote><div class="flex"><a href="https://www.ncbi.nlm.nih.gov/pubmed/39226895?dopt=Abstract" class="text-decoration-none" target="_blank" rel="nofollow">View Article</a></div></div></td></tr><tr><td class="hide-for-small">rat</td><td class="hide-for-small"></td><td><div><p><strong>Cell Commun Signal</strong></p><h4>Syndecan-4/PAR-3 signaling regulates focal adhesion dynamics in mesenchymal cells.</h4><blockquote><footer>Authors - Alejandra Valdivia</footer></blockquote><div class="flex"><a href="https://www.ncbi.nlm.nih.gov/pubmed/32811537?dopt=Abstract" class="text-decoration-none" target="_blank" rel="nofollow">View Article</a></div></div></td></tr></tbody></table>
+                    <div class="row"><div class="col-12 col-lg-5"><button type="button" class="btn btn-primary w-100 rounded-0 load-more">See more citations</button></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</main>
+<!-- MAIN -->
+
+<div hidden data-section="gallery">
+    <section class="gallery reveal-modal full" id="galleryModal" data-reveal aria-hidden="true" role="dialog">
+        <a class="close-reveal-modal text-decoration-none">×</a>
+        <div class="container-xl">
+            <div class="row">
+                <div class="col-12 col-lg-12">
+                    <div class="row"><div class="col-12"><h3>WB Figures</h3></div><div class="col-12 col-lg-6"><div class="gallery-box" style="display: flex;align-items: center;justify-content: center;height: 500px;"><img src="https://www.ptgcn.com/products/pictures/PARD3-Antibody-11085-1-AP-WB-366532.jpg" loading="lazy" style='display: inline-block;vertical-align: middle;max-height:500px;width:auto;' /></div><h3 style="height: 92px;">WB analysis using 11085-1-AP</h3><p style="height: 90px; overflow: auto;">Various lysates were subjected to SDS PAGE followed by western blot with 11085-1-AP (PARD3 antibody) at dilution of 1:5000 incubated at room temperature for 1.5 hours.</p><hr /></div><div class="col-12 col-lg-6"><div class="gallery-box" style="display: flex;align-items: center;justify-content: center;height: 500px;"><img src="https://www.ptgcn.com/products/pictures/PARD3-Antibody-11085-1-AP-p45102wb.jpg" loading="lazy" style='display: inline-block;vertical-align: middle;max-height:500px;width:auto;' /></div><h3 style="height: 92px;">WB analysis of MCF-7 using 11085-1-AP</h3><p style="height: 90px; overflow: auto;">MCF7 cells were subjected to SDS PAGE followed by western blot with 11085-1-AP (PARD3 antibody) at dilution of 1:300  incubated at room temperature for 1.5 hours.</p><hr /></div></div><div class="row"><div class="col-12"><h3>IHC Figures</h3><p>Planning an IHC experiment? We recommend our <a href="/products/IHCeasy-PARD3-Ready-To-Use-IHC-Kit-KHC2726.htm" style="text-decoration: underline;">IHCeasy PARD3 Ready-To-Use IHC Kit</a>. PARD3 primary antibody included.</p></div><div class="col-12 col-lg-6"><div class="gallery-box" style="display: flex;align-items: center;justify-content: center;height: 500px;"><img src="https://www.ptgcn.com/products/pictures/PARD3-Antibody-11085-1-AP-IHC-712525.jpg" loading="lazy" style='display: inline-block;vertical-align: middle;max-height:500px;' /></div><h3 style="height: 92px;">IHC staining of human appendicitis using 11085-1-AP</h3><p style="height: 90px; overflow: auto;">Immunohistochemical analysis of paraffin-embedded human appendicitis tissue slide using 11085-1-AP (PARD3 antibody) at dilution of 1:1000 (under 40x lens). Heat mediated antigen retrieval with Tris-EDTA buffer (pH 9.0).</p><hr /></div><div class="col-12 col-lg-6"><div class="gallery-box" style="display: flex;align-items: center;justify-content: center;height: 500px;"><img src="https://www.ptgcn.com/products/pictures/PARD3-Antibody-11085-1-AP-IHC2197.jpg" loading="lazy" style='display: inline-block;vertical-align: middle;max-height:500px;' /></div><h3 style="height: 92px;">IHC staining of human colon cancer using 11085-1-AP</h3><p style="height: 90px; overflow: auto;">Immunohistochemical analysis of  paraffin-embedded human colon cancer using 11085-1-AP (PARD3 antibody) at dilution of 1:50 (under 10x lens).</p><hr /></div><div class="col-12 col-lg-6"><div class="gallery-box" style="display: flex;align-items: center;justify-content: center;height: 500px;"><img src="https://www.ptgcn.com/products/pictures/PARD3-Antibody-11085-1-AP-IHC2198.jpg" loading="lazy" style='display: inline-block;vertical-align: middle;max-height:500px;' /></div><h3 style="height: 92px;">IHC staining of human colon cancer using 11085-1-AP</h3><p style="height: 90px; overflow: auto;">Immunohistochemical analysis of  paraffin-embedded human colon cancer using 11085-1-AP (PARD3 antibody) at dilution of 1:50 (under 40x lens).</p><hr /></div><div class="col-12 col-lg-6"><div class="gallery-box" style="display: flex;align-items: center;justify-content: center;height: 500px;"><img src="https://www.ptgcn.com/products/pictures/PARD3-Antibody-11085-1-AP-IHC-712541.jpg" loading="lazy" style='display: inline-block;vertical-align: middle;max-height:500px;' /></div><h3 style="height: 92px;">IHC staining of mouse colon using 11085-1-AP</h3><p style="height: 90px; overflow: auto;">Immunohistochemical analysis of paraffin-embedded mouse colon tissue slide using 11085-1-AP (PARD3 antibody) at dilution of 1:1000 (under 40x lens). Heat mediated antigen retrieval with Tris-EDTA buffer (pH 9.0).</p><hr /></div><div class="col-12 col-lg-6"><div class="gallery-box" style="display: flex;align-items: center;justify-content: center;height: 500px;"><img src="https://www.ptgcn.com/products/pictures/PARD3-Antibody-11085-1-AP-IHC-706907.jpg" loading="lazy" style='display: inline-block;vertical-align: middle;max-height:500px;' /></div><h3 style="height: 92px;">IHC staining of mouse stomach using 11085-1-AP</h3><p style="height: 90px; overflow: auto;">Immunohistochemical analysis of paraffin-embedded mouse stomach tissue slide using 11085-1-AP (PARD3 antibody) at dilution of 1:1000 (under 40x lens). Heat mediated antigen retrieval with Tris-EDTA buffer (pH 9.0).</p><hr /></div><div class="col-12 col-lg-6"><div class="gallery-box" style="display: flex;align-items: center;justify-content: center;height: 500px;"><img src="https://www.ptgcn.com/products/pictures/PARD3-Antibody-11085-1-AP-IHC-712560.jpg" loading="lazy" style='display: inline-block;vertical-align: middle;max-height:500px;' /></div><h3 style="height: 92px;">IHC staining of rat stomach using 11085-1-AP</h3><p style="height: 90px; overflow: auto;">Immunohistochemical analysis of paraffin-embedded rat stomach tissue slide using 11085-1-AP (PARD3 antibody) at dilution of 1:1000 (under 10x lens). Heat mediated antigen retrieval with Tris-EDTA buffer (pH 9.0).</p><hr /></div></div><div class="row"><div class="col-12"><h3>IP Figures</h3></div><div class="col-12 col-lg-6"><div class="gallery-box" style="display: flex;align-items: center;justify-content: center;height: 500px;"><img src="https://www.ptgcn.com/products/pictures/PARD3-Antibody-11085-1-AP-IP-3143.jpg" loading="lazy" style='display: inline-block;vertical-align: middle;max-height:500px;' /></div><h3 style="height: 92px;">IP experiment of MCF-7 using 11085-1-AP</h3><p style="height: 90px; overflow: auto;">IP result of anti-PARD3 (IP:11085-1-AP, 4ug; Detection:11085-1-AP 1:200) with  MCF-7 cells lysate 2900ug.</p><hr /></div></div><div class="row"><div class="col-12"><h3>IF-P Figures</h3></div><div class="col-12 col-lg-6"><div class="gallery-box" style="display: flex;align-items: center;justify-content: center;height: 500px;"><img src="https://www.ptgcn.com/products/pictures/PARD3-Antibody-11085-1-AP-IF-93073.jpg" loading="lazy" style='display: inline-block;vertical-align: middle;max-height:500px;' /></div><h3 style="height: 92px;">IF Staining of mouse brain using 11085-1-AP</h3><p style="height: 90px; overflow: auto;">Immunofluorescent analysis of (4% PFA) fixed mouse brain tissue using 11085-1-AP (PARD3 antibody) at dilution of 1:50 and Alexa Fluor 488-conjugated AffiniPure Goat Anti-Rabbit IgG(H+L).</p><hr /></div><div class="col-12 col-lg-6"><div class="gallery-box" style="display: flex;align-items: center;justify-content: center;height: 500px;"><img src="https://www.ptgcn.com/products/pictures/PARD3-Antibody-11085-1-AP-IF-93072.jpg" loading="lazy" style='display: inline-block;vertical-align: middle;max-height:500px;' /></div><h3 style="height: 92px;">IF Staining of mouse kidney using 11085-1-AP</h3><p style="height: 90px; overflow: auto;">Immunofluorescent analysis of (4% PFA) fixed mouse kidney tissue using 11085-1-AP (PARD3 antibody) at dilution of 1:50 and Alexa Fluor 488-conjugated AffiniPure Goat Anti-Rabbit IgG(H+L).</p><hr /></div></div><div class="row"><div class="col-12"><h3>IF/ICC Figures</h3></div><div class="col-12 col-lg-6"><div class="gallery-box" style="display: flex;align-items: center;justify-content: center;height: 500px;"><img src="https://www.ptgcn.com/products/pictures/PARD3-Antibody-11085-1-AP-IF-954749.jpg" loading="lazy" style='display: inline-block;vertical-align: middle;max-height:500px;' /></div><h3 style="height: 92px;">IF Staining of MCF-7 using 11085-1-AP</h3><p style="height: 90px; overflow: auto;">Immunofluorescent analysis of (-20°C Methanol) fixed MCF-7 cells using PARD3 antibody (11085-1-AP) at dilution of 1:200 and CoraLite®488-Conjugated Goat Anti-Rabbit IgG(H+L) (SA00013-2).</p><hr /></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+
+<section class="reveal-modal bg-white" id="wholeSlideModal" data-reveal aria-hidden="true" role="dialog">
+    <a class="close-reveal-modal text-decoration-none">×</a>
+    <div class="whole-slide-modal-grid">
+        <div class="whole-slide-col-left">
+            <div id="wholeSlideThumbList"></div>
+        </div>
+        <div class="whole-slide-col-center">
+            <div id="openseadragon-viewer"></div>
+        </div>
+        <div class="whole-slide-col-right">
+            <h3 id="wholeSlideTitle"></h3>
+            <div id="wholeSlideDesc"></div>
+        </div>
+    </div>
+</section>
+
+<section class="reveal-modal small text-center bg-white" id="resultImageModal-Homolo" data-reveal aria-hidden="true" role="dialog">
+    <a class="close-reveal-modal text-decoration-none">×</a>
+    <div style="text-align:center; margin-top:10px;"><span>Tested Reactivity里列举的种属为已验证可应用种属。对于未列举的种属，请参考免疫原序列与相关种属的同源性分析，兔多克隆抗体大于70%可能适用于相应种属，鼠单克隆抗体和兔重组抗体大于90%可能适用于相应种属。一般同源性越高，可适用性越高，但蛋白质表达水平在不同的种属，不同组织或细胞会存在一定的差异，因此同源性分析结果仅供参考，不作为质保凭证。</span></div>
+    <div id="Homolo-Chart" style="height:600px;"></div>
+</section>
+
+
+<div id="modal-overlay">
+    <div id="modal">
+        <div id="line"></div>
+        <span id="close-modal"
+              style="padding: 6px; margin: 15px; display: inline-block; border-radius: 5px; font-weight: bold; font-size: 14px; color: white;">
+            <span style="font-size: 28px;vertical-align: bottom;font-weight: normal;">×</span>
+            Close 3D epitope
+        </span>
+        <div class="row">
+            <div class="col-12 col-lg-3">
+                <section class="text-center bg-white" id="tips-3dStructure">
+                    <div class="3dmolModal" style="overflow: auto;color:black;text-align: left;">
+                        <p class="showLeftInfo fw-bold">
+
+                        </p>
+
+                        <div class="showLeftListBox">
+                            <div class="me-1 showLeftList">
+
+                            </div>
+
+
+                        </div>
+
+                        <div class="showLeftFooter hide-for-medium-only hide-for-small-only">
+
+                            <div style="background-color: #EBFFF3;border-radius: 8px;padding:5px;display: flex;">
+                                <div>
+                                    <svg t="1736993385682" class="icon" viewBox="0 0 1024 1024"
+                                         version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="4647"
+                                         width="25" height="25">
+                                        <path d="M512 128c108.576 2.88 199.008 40.416 271.296 112.704C855.584 313.024 893.12 403.424 896 512c-2.88 108.576-40.416 199.008-112.704 271.296C710.976 855.584 620.576 893.12 512 896c-108.576-2.88-199.008-40.416-271.296-112.704C168.416 710.976 130.88 620.576 128 512c2.88-108.576 40.416-199.008 112.704-271.296C313.024 168.416 403.424 130.88 512 128z m18.88 270.016c-20.032 0.544-41.888 8.96-65.6 25.28a246.944 246.944 0 0 0-62.144 62.144v12.832a77.504 77.504 0 0 0 0 16.32l45.44-52.32c4.576-5.12 9.28-9.12 14.144-12 4.864-2.848 8.704-3.712 11.584-2.56 5.696 2.88 7.68 7.424 5.984 13.728l-74.56 236.576c-4 14.272-2.016 26.976 5.984 38.112 8 11.168 22.016 18.72 42.016 22.72 28.576-0.576 52.576-8.832 72-24.832s37.44-36.576 53.984-61.76c0-1.696 0.064-3.68 0.224-5.984l0.64-7.68a77.504 77.504 0 0 0 0-16.32l-45.44 52.288c-4.576 5.152-9.28 9.152-14.144 12-4.832 2.88-8.96 3.712-12.416 2.56-5.12-2.24-7.424-6.272-6.848-11.968l75.424-237.44c2.88-16 0.288-29.696-7.712-41.152-8-11.424-20.864-18.272-38.592-20.576z m38.976-132.032c-14.56 0-26.72 4.448-36.416 13.312-9.728 8.832-14.592 20.704-14.592 35.552 0 14.88 4.864 26.72 14.592 35.584 9.696 8.864 21.696 13.28 36 13.28 14.848 0 27.136-4.416 36.832-13.28 9.728-8.864 14.592-20.704 14.592-35.584 0-14.848-4.864-26.72-14.592-35.552-9.696-8.864-21.856-13.28-36.416-13.28z"
+                                              fill="black" p-id="4648"></path>
+                                    </svg>
+                                </div>
+                                <div class="ps-2" style="font-weight: normal;">
+                                    The epitopes are mapped by Proteintech internal experiments and the 3D view is modeled using NCBI data and Alphafold 2.
+                                </div>
+                            </div>
+                            <div id="targetPosition" style="position: fixed;left: 300px; top:10%;">
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+            </div>
+
+            <section class="structure col-12 col-lg-9"
+                     style="background-color: black;height: 600px; pointer-events: auto;">
+                <div style="min-width: 800px; max-width: 1200px;height:540px;position: relative;margin-top: 40px;background-color: black;"
+                     class="mol-container">
+                </div>
+
+                <div class="addTip">
+
+                </div>
+
+                <div>
+
+                    <span class="reset-modal hide-for-small-only"
+                          style="background-color: white; padding: 6px; margin: 15px; display: inline-block; border-radius: 5px; font-weight: bold; font-size: 14px; color: black; position: absolute; left:31%; height: 35px; top: 10px; cursor: pointer ">
+                        <svg t="1739510290308" class="icon" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="10147" width="16" height="20"><path d="M943.8 484.1c-17.5-13.7-42.8-10.7-56.6 6.8-5.7 7.3-8.5 15.8-8.6 24.4h-0.4c-0.6 78.3-26.1 157-78 223.3-124.9 159.2-356 187.1-515.2 62.3-31.7-24.9-58.2-54-79.3-85.9h77.1c22.4 0 40.7-18.3 40.7-40.7v-3c0-22.4-18.3-40.7-40.7-40.7H105.5c-22.4 0-40.7 18.3-40.7 40.7v177.3c0 22.4 18.3 40.7 40.7 40.7h3c22.4 0 40.7-18.3 40.7-40.7v-73.1c24.2 33.3 53 63.1 86 89 47.6 37.3 101 64.2 158.9 79.9 55.9 15.2 113.5 19.3 171.2 12.3 57.7-7 112.7-24.7 163.3-52.8 52.5-29 98-67.9 135.3-115.4 37.3-47.6 64.2-101 79.9-158.9 10.2-37.6 15.4-76 15.6-114.6h-0.1c-0.3-11.6-5.5-23.1-15.5-30.9zM918.7 135.2h-3c-22.4 0-40.7 18.3-40.7 40.7V249c-24.2-33.3-53-63.1-86-89-47.6-37.3-101-64.2-158.9-79.9-55.9-15.2-113.5-19.3-171.2-12.3-57.7 7-112.7 24.7-163.3 52.8-52.5 29-98 67.9-135.3 115.4-37.3 47.5-64.2 101-79.9 158.8-10.2 37.6-15.4 76-15.6 114.6h0.1c0.2 11.7 5.5 23.2 15.4 30.9 17.5 13.7 42.8 10.7 56.6-6.8 5.7-7.3 8.5-15.8 8.6-24.4h0.4c0.6-78.3 26.1-157 78-223.3 124.9-159.2 356-187.1 515.2-62.3 31.7 24.9 58.2 54 79.3 85.9h-77.1c-22.4 0-40.7 18.3-40.7 40.7v3c0 22.4 18.3 40.7 40.7 40.7h177.3c22.4 0 40.7-18.3 40.7-40.7V175.8c0.1-22.3-18.2-40.6-40.6-40.6z" p-id="10148"></path></svg>
+                        Reset
+                    </span>
+
+                    <span class="reset-modal show-for-small-only"
+                          style="padding: 6px; margin: 15px; display: inline-block; border-radius: 5px; font-weight: bold; font-size: 14px; color: black; position: absolute; right: 10px; height: 35px; top: 10px; cursor: pointer ">
+                        <svg t="1739510290308" class="icon" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="10147" width="16" height="20" fill="white"><path d="M943.8 484.1c-17.5-13.7-42.8-10.7-56.6 6.8-5.7 7.3-8.5 15.8-8.6 24.4h-0.4c-0.6 78.3-26.1 157-78 223.3-124.9 159.2-356 187.1-515.2 62.3-31.7-24.9-58.2-54-79.3-85.9h77.1c22.4 0 40.7-18.3 40.7-40.7v-3c0-22.4-18.3-40.7-40.7-40.7H105.5c-22.4 0-40.7 18.3-40.7 40.7v177.3c0 22.4 18.3 40.7 40.7 40.7h3c22.4 0 40.7-18.3 40.7-40.7v-73.1c24.2 33.3 53 63.1 86 89 47.6 37.3 101 64.2 158.9 79.9 55.9 15.2 113.5 19.3 171.2 12.3 57.7-7 112.7-24.7 163.3-52.8 52.5-29 98-67.9 135.3-115.4 37.3-47.6 64.2-101 79.9-158.9 10.2-37.6 15.4-76 15.6-114.6h-0.1c-0.3-11.6-5.5-23.1-15.5-30.9zM918.7 135.2h-3c-22.4 0-40.7 18.3-40.7 40.7V249c-24.2-33.3-53-63.1-86-89-47.6-37.3-101-64.2-158.9-79.9-55.9-15.2-113.5-19.3-171.2-12.3-57.7 7-112.7 24.7-163.3 52.8-52.5 29-98 67.9-135.3 115.4-37.3 47.5-64.2 101-79.9 158.8-10.2 37.6-15.4 76-15.6 114.6h0.1c0.2 11.7 5.5 23.2 15.4 30.9 17.5 13.7 42.8 10.7 56.6-6.8 5.7-7.3 8.5-15.8 8.6-24.4h0.4c0.6-78.3 26.1-157 78-223.3 124.9-159.2 356-187.1 515.2-62.3 31.7 24.9 58.2 54 79.3 85.9h-77.1c-22.4 0-40.7 18.3-40.7 40.7v3c0 22.4 18.3 40.7 40.7 40.7h177.3c22.4 0 40.7-18.3 40.7-40.7V175.8c0.1-22.3-18.2-40.6-40.6-40.6z" p-id="10148"></path></svg>
+                    </span>
+
+                    <span class="showAllEpitope"
+                          style="background-color: white; padding: 6px; margin: 15px; display: inline-block; border-radius: 5px; font-weight: bold; font-size: 14px; color: black; position: absolute; left: calc(31% + 75px); height: 35px; top: 10px; cursor: pointer ">
+                        View all antibodies with epitope mapped
+                    </span>
+
+
+                </div>
+
+
+            </section>
+
+
+
+        </div>
+    </div>
+</div>
+
+<div class="loading-container">
+    <div class="spinner-border spinner-border-black" role="status">
+        <span class="visually-hidden">Loading...</span>
+    </div>
+</div>
+    <div class="scroll-to-top">
+    <a href="#top" title="Back to Top" class="btn btn-roundel">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+            <path fill-rule="evenodd"
+                  d="M8 15a.5.5 0 0 0 .5-.5V2.707l3.146 3.147a.5.5 0 0 0 .708-.708l-4-4a.5.5 0 0 0-.708 0l-4 4a.5.5 0 1 0 .708.708L7.5 2.707V14.5a.5.5 0 0 0 .5.5z" />
+        </svg>
+    </a>
+</div>
+
+ <div class="floating-btn" style="top: 300px; width: 160px; color: black;display:none">
+            <div class="row drawer-row" style="flex-grow: 1;">
+                <div class="imgCss" style="display: flex;align-items: end;width: 160px;margin:0px;padding:0px;">
+                    <div class="able-wrap" style="position: relative; width: 80px; height: 80px;">
+                        <img src="/img/able.png" alt="" style="width:80px;"
+                            class="zoom-img able-img">
+                        <div class="eye left"
+                            style="position: absolute; width: 12px; height: 16px; top: 26px; left: 24px; pointer-events: none;">
+                            <div class="pupil"
+                                style="position: absolute; width: 10px; height: 20px; top: 30%; left: 30%; transform: translate(-50%, -50%); background: radial-gradient(circle at 30% 30%, #1a1a1a, #333 90%); border-radius: 50%; transition: transform 0.1s ease-out;">
+                            </div>
+                        </div>
+                        <div class="eye right"
+                            style="position: absolute; width: 12px; height: 16px; top: 26px; left: 48px; pointer-events: none;">
+                            <div class="pupil"
+                                style="position: absolute; width: 10px; height: 20px; top: 30%; left: 30%; transform: translate(-50%, -50%); background: radial-gradient(circle at 30% 30%, #1a1a1a, #333 90%); border-radius: 50%; transition: transform 0.1s ease-out;">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="typewriter-container" style="animation: typing 2s steps(24) forwards;border:none;margin-bottom: 15px;">
+                        <span class="animated-text" style="font-weight: 600;color: #1a1a1a;margin-bottom: 15px;white-space: nowrap;">Able AI</span>
+                    </div>
+                </div>
+
+                <div class="rightTip" style="padding:0px;margin:0px;width: 160px;">
+                    <!-- <div class="typewriter-container" style="animation: typing 2s steps(24) forwards;border:none;">
+                        <span class="animated-text">Able AI</span>
+                    </div> -->
+                    <div class="search-input-group" style="border:1px solid #ccc;width: 100% !important;">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                            viewBox="0 0 16 16">
+                            <path
+                                d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001c.03.04.062.078.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1.007 1.007 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z">
+                            </path>
+                        </svg>
+
+                        <!-- 使用容器包裹两段文字，确保各占一行 -->
+                        <div class="two-line-container" style="min-height: 30px;">
+                            <div title="Hi I'm Able, chat & find with me.">I'm Able.</div>
+                            <!-- <div title="Example: Find B cell markers.">Example: Find B cell markers.</div> -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="drawer-container">
+            <div class="drawer-wrapper">
+                <div class="drawer-resizer">
+                    <span class="resize-icon">||</span>
+                </div>
+                <div class="drawer-content">
+                    <div class="headRight">
+                        <span class="new-chat-text">
+<svg t="1756449397808" class="icon" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="10700" width="20" height="20">
+                                <path d="M756.471085 254.053891c25.493015 26.389652 46.268498 55.861493 61.715104 87.620776 20.775483 42.687045 31.310965 87.957015 31.310965 134.510806 0 7.830289-0.351522 15.650388-0.957771 23.445015a76.244697 76.244697 0 0 1-0.723423-0.86607 30.485652 30.485652 0 0 0-1.849313-2.088756c-18.528796-18.523701-46.808517-21.086249-68.195344-7.993314l0.11208-2.328199c0.152836-3.01596 0.300577-6.03192 0.300577-9.042786 0-36.578706-8.298985-72.184358-24.67789-105.859184-12.349134-25.360557-29.008239-48.983881-49.518806-70.202587-52.947423-54.761075-127.536398-90.091622-210.026985-99.470647a391.636697 391.636697 0 0 0-44.026906-2.562547c-13.551443 0-27.739701 0.794746-42.157214 2.368955-82.882866 9.00203-157.904876 44.149174-211.25986 98.961194-20.602269 21.167761-37.34798 44.745234-49.783722 70.049752-16.65401 33.893891-25.100736 69.795025-25.100736 106.715064 0 47.567602 14.595821 94.625751 42.182686 136.100299 11.717413 17.627065 25.666229 34.06201 41.55606 49.136716a311.601672 311.601672 0 0 0 29.313911 24.63204 29.476935 29.476935 0 0 1 12.023084 23.786348c0 3.403144-0.718328 6.449672-1.436657 8.976557a11922.620498 11922.620498 0 0 1-7.575562 28.885971l-3.22993 12.328756-2.109134 8.034069-1.003622 3.83618-2.715383 10.93795c0 2.669532 2.088756 4.839801 4.666587 4.839801 0.779463 0 1.640438-0.32605 3.158607-1.212498l0.076417-0.045851 73.177792-43.130268c0.494169-0.285294 0.983244-0.524736 1.477412-0.769274 0.315861-0.152836 0.626627-0.305672 0.942488-0.473791 6.215323-3.209552 12.349134-4.895841 18.676537-4.895841 4.045055 0 8.008597 0.611343 11.737791 1.808558a380.663085 380.663085 0 0 0 56.498309 11.834587l2.618587 0.361711c2.037811 0.285294 4.075622 0.570587 6.113433 0.789652 13.974289 1.543642 28.152358 2.328199 42.152119 2.328199 14.244299 0 29.05409-0.871164 44.026906-2.572736a376.612935 376.612935 0 0 0 71.394706-15.268299c-2.017433 21.070965 8.115582 42.360995 27.683662 53.553672 3.280876 1.869692 6.678925 3.372577 10.138109 4.513751a447.778388 447.778388 0 0 1-100.703522 23.546905 470.097512 470.097512 0 0 1-52.539861 3.041433 461.76796 461.76796 0 0 1-50.369592-2.761234c-25.676418-2.827463-50.043542-7.32593-74.583881-14.366567L210.913433 862.330269c-0.42794 0.305672-0.876259 0.560398-1.324577 0.815124l-0.626627 0.356617-0.341333 0.173214-0.091702 0.045851c-4.498468 2.582925-9.628657 4.172418-15.186786 4.172418-15.925493 0-28.865592-12.160637-30.444896-27.65819-0.035662-0.376995-0.086607-0.743801-0.132457-1.110606a14.723184 14.723184 0 0 1-0.178309-1.986866c0-0.611343 0.081512-1.202308 0.163025-1.788179 0.050945-0.366806 0.101891-0.728517 0.132458-1.095324l0.050945-0.616437c0.101891-1.064756 0.203781-2.124418 0.422846-3.153513a25.319801 25.319801 0 0 1 1.161552-3.550885l0.137552-0.361712 11.982329-94.289512c-26.552677-23.541811-55.397891-57.012856-73.045334-83.545155-34.846567-52.387025-53.258189-112.04394-53.258189-172.551641 0-46.99192 10.713791-92.613413 31.830607-135.590846 15.548498-31.672677 36.425871-61.083383 62.041155-87.406806C209.115065 186.510647 299.81803 143.808318 399.624915 132.967164a465.639801 465.639801 0 0 1 50.308458-2.812179c17.031005 0 34.70392 1.029095 52.539861 3.051622 99.358567 11.289473 189.557174 54.21596 253.997851 120.847284z" p-id="10701"></path>
+                                <path d="M804.43606 896.448318a34.439005 34.439005 0 0 1-34.433911-34.439005v-103.306825h-103.306826a34.439005 34.439005 0 1 1 0-68.867821h103.306826v-103.311921a34.439005 34.439005 0 0 1 68.872916 0v103.311921h103.306826a34.43391 34.43391 0 1 1 0 68.867821h-103.306826v103.306825a34.439005 34.439005 0 0 1-34.439005 34.439005z" p-id="10702" style="vertical-align: text-top;"></path>
+                            </svg>
+                            New chat
+                        </span>
+                        <h1 class="able-text ptg-darkblue">Able<sup class="beta">™</sup></h1>
+                        
+                        <div style="display: flex;">
+                                <button
+                                    type="button"
+                                    class="fullscreen-btn"
+                                    aria-label="Fullscreen"
+                                    title="Toggle Fullscreen"
+                                >
+                                    <svg
+                                        xmlns="http://www.w3.org/2000/svg"
+                                        width="20"
+                                        height="20"
+                                        viewBox="0 0 24 24"
+                                        fill="none"
+                                        stroke="currentColor"
+                                        stroke-width="2"
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                    >
+                                        <path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/>
+                                    </svg>
+                                </button>
+                                <button
+                                    type="button"
+                                    class="close-btn btn-close"
+                                    aria-label="Close"
+                                ></button>
+                            </div>
+                    </div>
+                    <div class="drawer-body">
+                        <!-- 遮罩层用于解决iframe事件冲突 -->
+                        <div class="iframe-overlay"></div>
+                        <iframe class="fullscreen-iframe" id="chatIframe" src="https://www.ptgcn.com/AbleDialog.html?v=20251022"></iframe>
+                        <!-- 3. 加载遮罩+提示（初始隐藏） -->
+                        <div class="loading-mask" id="loadingMask">
+                            <div class="loading-tip">正在加载，请稍候...</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    <footer class="footer">
+        <div class="container-xl">
+
+    <div class="row d-flex d-lg-none">
+        <div class="col-12 text-center">
+
+            <hr>
+
+            <ul class="inline-list m-0 p-0 opacity-7">
+                <li class="list-inline-item">
+                    <a href="http://www.youtube.com/proteintech">
+                        <img loading="lazy" src="/img/logos/Icon_Youtube.svg" width="42">
+                    </a>
+                </li>
+                <li class="list-inline-item">
+                    <a href="https://www.linkedin.com/company/proteintech-group/">
+                        <img loading="lazy" src="/img/logos/Icon_Linkedin.svg" width="42">
+                    </a>
+                </li>
+                <li class="list-inline-item">
+                    <a href="http://www.twitter.com/proteintech">
+                        <img loading="lazy" src="/img/logos/Icon_Twitter.svg" width="42">
+                    </a>
+                </li>
+                <li class="list-inline-item">
+                    <a href="https://www.facebook.com/Proteintech-311515338877884/timeline/">
+                        <img loading="lazy" src="/img/logos/Icon_Facebook.svg" width="42">
+                    </a>
+                </li>
+                <li class="list-inline-item">
+                    <a href="https://www.instagram.com/proteintech/">
+                        <img loading="lazy" src="/img/logos/Icon_Instagram.svg" width="42">
+                    </a>
+                </li>
+                <li class="list-inline-item ms-2">
+                    <a>
+                        <img loading="lazy" src="/img/icons/Icon_Chat_Black.png" width="30">
+                    </a>
+                </li>
+            </ul>
+
+            <hr>
+
+            <p class="fw-semi m-4">
+                <a class="mx-2" href="/contact/">联系我们</a>
+                <a class="mx-2" href="/news/blog/privacy-policy/">隐私政策</a>
+                <a class="mx-2" href="/terms-of-use/">使用条款</a>
+                <a class="mx-2" href="/news/blog/product-terms/">条款与条件</a>
+                <a class="mx-2" href="/trademark-information/">商标信息</a>
+            </p>
+
+            <p class="fw-semi">
+                Copyright © 2002-2025 Proteintech Group, Inc. All rights reserved.
+            </p>
+        </div>
+    </div>
+
+    <div class="row d-none d-lg-flex">
+        <div class="col-12">
+            <div class="row pb-5">
+                <div class="col-3 b-r">
+                    <p class="fw-bold large">Proteintech North America (HQ)</p>
+
+                    <address class="">
+                        Proteintech Group, Inc<br>
+                        5500 Pearl Street, Suite 400<br>
+                        Rosemont, IL 60018, USA<br>
+
+                    </address>
+                    <p class="">
+                        <a href="tel:1-888-478-4522">1-888-478-4522</a><br>
+                        <a href="mailto:proteintech@ptglab.com">proteintech@ptglab.com</a>
+                    </p>
+                </div>
+                <div class="col-3 b-r">
+                    <p class="fw-bold large">Proteintech Europe</p>
+
+                    <address class="">
+                        Transmission (6th Fl)<br>
+                        6 Atherton Street<br>
+                        M3 3GS, Manchester, UK<br>
+
+                    </address>
+                    <p class="">
+                        <a href="tel:(+44) 161 839 3007">(+44) 161 839 3007</a><br>
+                        <a href="mailto:europe@ptglab.com">europe@ptglab.com</a>
+                    </p>
+                </div>
+                <div class="col-3 b-r">
+                    <p class="fw-bold large">Wuhan Sanying</p>
+
+                    <address class="">
+                        D3-3, No.666 Gaoxin Avenue<br>
+                        Wuhan East Lake Hi-tech Development Zone<br>
+                        Wuhan, Hubei, P.R.C<br>
+
+                    </address>
+                    <p class="">
+                        <a href="tel:027-87531629">027-87531629</a><br>
+                        <a href="mailto:proteintech-cn@ptglab.com">proteintech-cn@ptglab.com</a>
+                    </p>
+                </div>
+                <div class="col-3">
+                    <div class="text-center">
+                        <img class="m-auto" src="/img/wxcode.jpg" alt="Proteintech" width="150"><p>
+                            微信扫码 关注我们<br>
+                            活动福利 资料海报
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <hr>
+            <div class="row">
+                <div class="col-8">
+                    <p class="fw-semi">
+                        <a class="me-4" href="/contact/">联系我们</a>
+                        <a class="me-4" href="/news/blog/privacy-policy/" target="_blank">隐私政策</a>
+                        <a class="me-4" href="/terms-of-use/">使用条款</a>
+                        <a class="me-4" href="/news/blog/product-terms/" target="_blank">条款与条件</a>
+                        <a class="me-4" href="/trademark-information/" target="_blank">商标信息</a>
+                        <a href="https://beian.miit.gov.cn/" target="_blank">鄂ICP备12015488号-1</a>
+                    </p>
+                    <p class="fw-semi">
+                        <a href="#">
+                            Copyright © 2002-2025 Proteintech Group, Inc. All rights reserved.
+                        </a>
+                    </p>
+                    <p>
+                        <a target="_blank" href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=42018502003457" style="display:inline-block;text-decoration:none;height:20px;line-height:20px;">
+                            <img src="/img/beian.png" style="float:left;">
+                            <span style="float:left;margin: 0px 0px 0px 5px;">鄂公网安备 42018502003457号</span>
+                        </a>
+                    </p>
+                </div>
+
+                <div class="col-auto ms-auto">
+
+                    <ul class="inline-list text-end m-0 p-0 opacity-7">
+                        <li class="list-inline-item">
+                            <a href="http://www.youtube.com/proteintech">
+                                <img loading="lazy" src="/img/logos/Icon_Youtube.svg" width="42">
+                            </a>
+                        </li>
+                        <li class="list-inline-item">
+                            <a href="https://www.linkedin.com/company/proteintech-group/">
+                                <img loading="lazy" src="/img/logos/Icon_Linkedin.svg" width="42">
+                            </a>
+                        </li>
+                        <li class="list-inline-item">
+                            <a href="http://www.twitter.com/proteintech">
+                                <img loading="lazy" src="/img/logos/Icon_Twitter.svg" width="42">
+                            </a>
+                        </li>
+                        <li class="list-inline-item">
+                            <a href="https://www.facebook.com/Proteintech-311515338877884/timeline/">
+                                <img loading="lazy" src="/img/logos/Icon_Facebook.svg" width="42">
+                            </a>
+                        </li>
+                        <li class="list-inline-item">
+                            <a href="https://www.instagram.com/proteintech/">
+                                <img loading="lazy" src="/img/logos/Icon_Instagram.svg" width="42">
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+    </footer>
+
+    <div class="alert-box">
+        <div>
+        </div>
+    </div>
+
+    <div id="scripts">
+    <script src="/scripts/common.js?v=20220609"></script>
+    <script src="/scripts/vendor/foundation.min.js"></script>
+    <script src="/scripts/magicDropdown.js"></script>
+    <script src="/scripts/vendor/jquery.sticky.js"></script>
+    <script src="/scripts/vendor/slick.min.js"></script>
+        <script src="/scripts/search.js?v=20220906"></script>
+        <script src="/scripts/navigation.js"></script>
+        <script src="/scripts/ptglab.js?v=20250308"></script>
+        <script src="/scripts/jQuery.extend.js"></script>
+        <script src="/scripts/cartHelper.js"></script>
+        <script src="/scripts/Able.js?v=20260929"></script>
+    </div>
+    <script src="/scripts/AbProduct.js?v=20261112"></script>
+<script src="/scripts/publication.js"></script>
+<script src="/scripts/kittool/echart-dist/echarts.min.js"></script>
+<script src="/scripts/HomoloEcharts.js?v=20230411"></script>
+<script src="/scripts/3d-epitope.js?v=20250307"></script>
+<script src="/scripts/openseadragon.min.js"></script>
+<script src="/scripts/viewIHCSlide.js?v=20260724"></script>
+<script>
+    $(document).ready(function () {
+
+
+        let $ul = $(".product-gallery .image-slider ul");
+        let $imageSlider = $('.orbit-container .image-slider-item');
+
+        function CarouselImage() {
+            setTimeout(() => {
+                $ul.children("li").each(function () {
+                    if ($(this).hasClass("active")) {
+                        $(this).find('picture source, picture img').each(function () {
+                            // Get the current srcset or src attribute
+                            var attr = $(this).attr('srcset') || $(this).attr('src');
+                            // Check if the attribute exists and ends with .webp or .jpg
+                            if (attr && (attr.endsWith('.webp') || attr.endsWith('.jpg'))) {
+                                // Append the random query string to the URL
+                                var newAttr = attr + getRandomQueryString();
+                                // Set the updated attribute
+                                $(this).attr($(this).attr('srcset') ? 'srcset' : 'src', newAttr);
+                                // For <img> elements, we can additionally trigger a reload by setting the src again
+                                if ($(this).is('img')) {
+                                    // $(this).on('load', function() {
+                                    //     console.log('Image reloaded:', this.src);
+                                    // });
+                                    $(this).attr('src', newAttr); // This should trigger the browser to reload the image
+                                }
+                            }
+                        });
+                        $(this).css("display", "block")
+                    } else {
+                        $(this).css("display", "none")
+                    }
+                })
+            }, 300)
+        }
+
+
+        $('.orbit-prev').on('click', function () {
+            CarouselImage();
+        });
+
+        $('.orbit-next').on('click', function () {
+            CarouselImage();
+        });
+
+        $('.orbit-bullets li').on('click', function () {
+            CarouselImage();
+        });
+
+        $imageSlider.on('touchend', function () {
+            CarouselImage();
+        });
+    })
+
+</script>
+
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WCNR6RSJ"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+</body>
+</html>
+

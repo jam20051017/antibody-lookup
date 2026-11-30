@@ -1,0 +1,224 @@
+首页
+抗体定制
+目录抗体
+产品与服务
+研究领域
+艾比玛特
+人才计划
+蛋白质研究服务 目录抗体
+产品类型
+经典一抗
+二抗
+标签/内参抗体
+Beads抗体
+病理诊断与药物研发
+直标流式抗体
+模式小物种抗体
+辅助产品
+小分子抑制剂
+核酸研究试剂
+细胞因子
+重组蛋白
+酶标试剂盒
+T55088
+复制
+货号
+规格
+价格(￥)
+T55088S
+50μl
+2,100
+T55088M
+100μl
+3,900
+
+以上产品均有现货供应
+
+订购咨询： orders@ab-mart.com
+
+订货热线： 4006-123-828
+
+技术支持：15618194176
+
+经销商名录：点击查看
+
+
+
+
+Note:  Application as IHC, only suitable for histochemical staining or fluorescence staining of paraffin-embedded sections. Application as ICC/IF, suitable for histochemical or fluorescent staining of frozen sections, as well as chemical and fluorescent staining at the cellular level.
+
+注意：抗体应用为IHC的，抗体只适合于石蜡切片的组化染色或者荧光染色。
+
+抗体应用为IF/ICC的，抗体适合于冰冻切片的组化染色或者荧光染色，以及细胞水平的化学染色和荧光染色。
+
+ABMART实验方案下载
+
+    蛋白质免疫共沉淀
+
+    蛋白质印迹
+
+    免疫荧光
+
+    免疫组化
+
+    膜再生
+
+    植物BPP法变性蛋白提取
+
+    组织制备成单细胞悬液
+
+经典一抗-p21 Antibody
+Datasheet
+Background
+收起
+
+The tumor suppressor protein p21 Waf1/Cip1 acts as an inhibitor of cell cycle progression. It functions in stoichiometric relationships forming heterotrimeric complexes with cyclins and cyclin-dependent kinases. In association with CDK2 complexes, it serves to inhibit kinase activity and block progression through G1/S. However, p21 may also enhance assembly and activity in complexes of CDK4 or CDK6 and cyclin D.
+
+Alternative Name
+收起
+
+Cyclin-dependent kinase inhibitor 1 (CDK-interacting protein 1) (Melanoma differentiation-associated protein 6) (MDA-6) (p21) CDKN1A CAP20 CDKN1 CIP1 MDA6 PIC1 SDI1 WAF1
+
+Reactivity
+收起
+
+Human
+
+Predicted Reactivity
+收起
+
+Monkey,Dog,Pig,Sheep,Bovine
+
+Application
+收起
+
+WB,IHC,IF,ICC,IP
+
+Application Image
+收起
+WB
+IHC
+IF/ICC
+
+Western blot analysis of p21 in (1) MCF-7 cell lysate; (2) LnCaP cell lysate.
+
+Recommended Dilution
+收起
+
+WB 1:500-1:2000
+IHC 1:50-1:200
+IF 1:50-1:200
+ICC 1:50-1:200
+IP 1:50
+
+Molecular Weight
+收起
+
+21kDa
+
+Gene Symbol
+收起
+
+CDKN1A CAP20 CDKN1 CIP1 MDA6 PIC1 SDI1 WAF1
+
+UniProt Accession
+收起
+
+p38936
+
+Database Link
+收起
+
+https://www.uniprot.org/uniprotkb/p38936
+
+Immunogen
+收起
+
+A synthesized peptide derived from human p21
+
+Source
+收起
+
+Rabbit
+
+Clonality
+收起
+
+Monoclonal
+
+Isotype
+收起
+
+Rabbit IgG
+
+Specificity
+收起
+
+p21 Antibody detects endogenous levels of total p21
+
+Research Area
+收起
+
+DNA damage
+
+Purification Method
+收起
+
+Affinity-chromatography
+
+Buffer
+收起
+
+PBS, pH 7.4, 150mM NaCl, 0.02% sodium azide and 50% glycerol
+
+Storage Conditions
+收起
+
+Store at +4°C short term. Store at -20°C long term. Avoid freeze / thaw cycle.
+
+RRID
+收起
+
+AB_3712547
+
+References
+收起
+Articles(8)
+Customer Reviews(1)
+咨询在线客服
+
+艾比玛特医药科技（上海）有限公司
+上海市徐汇区桂平路333号聚科生物园区1号楼1-3层
+
+邮箱：market@ab-mart.com
+
+应聘职位：hr@ab-mart.com
+
+订购专线：4006-123-828
+
+销售电话：13916964679（微信同号）
+
+技术支持：15618194176（微信同号）
+
+华南经销商负责（广东，广西，福建，海南）：
+程经理：手机18616261485（微信同号）
+华北经销商负责（北京，天津，河北）：
+徐经理：手机15618191473（微信同号）
+南方经销商负责：
+
+陆经理：手机13122837132（微信同号）
+北方及西南经销商负责：
+
+张经理：手机13122150513（微信同号）
+
+      微信客服
+
+沪ICP备17056956号-2    沪公网安备31010402336882号
+
+公司历史
+研究领域
+产品和服务
+技术讲座
+发表文献
+招贤纳才
+咨询客服

@@ -1,0 +1,208 @@
+一抗
+应用
+靶标种属
+联系我们
+货号直购
+登录
+Loading ...
+Primary Antibodies › PARD3 Antibodies
+
+Invitrogen
+
+PARD3 Polyclonal Antibody 
+查看其他9个PARD3抗体
+
+促销 
+
+货号 PA5-72553
+ 
+Price (CNY)
+4,589.00
+Special offer
+Online exclusive
+Ends: 31-Dec-2026
+6,286.00
+Save 1,697.00
+400 µL
+ 
+下单后预计有货时间 27-Nov-2026
+查看价格
+
+批量或定制请求
+添加到购物车
+ 说明书
+ 证书
+ 实验方案
+ 问题与答案
+ 技术支持
+ 3D 表位 新
+抗体检测数据 (3)
+Application
+
+图: 1 / 3
+
+PARD3 Antibody (PA5-72553) in IHC (P)
+Immunohistochemistry analysis of PARD3 in formalin-fixed and paraffin-embedded human testis tissue. Samples were incubated with PARD3 polyclonal antibody (Product # PA5-72553) which was peroxidase-conjugated to the secondary antibody, followed by DAB staining. This data demonstrates the use of this antibody for immunohistochemistry; clinical relevance has not been evaluated.
+
+Please note: We are reviewing Western blot images included in the antibody testing data in our catalog, including those provided by third parties. Unless expressly labeled or annotated as “raw-unedited”, Western blot images included in the antibody testing data in our catalog may have been edited, optimized or otherwise adjusted for presentation.
+
+产品信息
+应用
+建议稀释比
+已发表文章
+免疫印迹 (WB)
+1:1,000
+-
+免疫组化（石蜡） (IHC (P))
+1:50-1:100
+-
+流式细胞分析 (Flow)
+1:10-1:50
+-
+产品规格
+种属反应
+Human, Mouse
+宿主/亚型
+Rabbit / IgG
+分类
+Polyclonal
+类型
+Antibody
+抗原
+KLH conjugated synthetic peptide between 1329-1356 amino acids from the C-terminal region of human PARD3
+3D表位/免疫原
+偶联物
+Unconjugated
+形式
+Liquid
+浓度
+0.5 mg/mL
+规格
+200 µg
+纯化类型
+Protein A, Antigen affinity chromatography
+保存液
+PBS, pH 7.4
+内含物
+0.09% sodium azide
+保存条件
+Store at 4°C short term. For long term storage, store at -20°C, avoiding freeze/thaw cycles.
+运输条件
+Ambient (domestic); Wet ice (international)
+RRID
+AB_2718407
+靶标信息
+
+This gene encodes a member of the kinesin 4 or subfamily of kinesin related proteins. This subfamily is also referred to as the chromokinesins. The encoded protein is an ATP dependent microtubule-based motor protein that is involved in the intracellular transport of membranous organelles. This protein also associates with condensed chromosome arms and may be involved maintaining chromosome integrity during mitosis. This protein may also be involved in the organization of the central spindle prior to cytokinesis. A pseudogene of this gene is found on chromosome X.
+
+仅用于科研。不用于诊断过程。未经明确授权不得转售。
+
+篇参考文献 (0)
+您是否在文献中引用过该产品？请点击下方按钮邮件告知我们。
+Cite this product
+生物信息学
+
+蛋白别名: ASIPLB; ASIPSB; atypical PKC isotype-specific interacting protein; atypical PKC isotype-specific-interacting protein; bazooka; CTCL tumor antigen se2-5; ephrin-interacting protein; FLJ21015; hASIPla; hASIPsa; mPAR-3; multi-PDZ containing protein; PAR3; par-3 (partitioning defective 3) homolog; par-3 family cell polarity regulator alpha; par-3 partitioning defective 3 homolog; PAR-3; PAR-3o1; PARD-3; PAR-3; PAR-3o2; PARD-3; PAR3-alpha; PAR3A; multi-PDZ domain containing protein; PAR3B; multi-PDZ domain containing protein; PAR3D; multi-PDZ domain containing protein; PAR3E; multi-PDZ domain containing protein; PAR3F; multi-PDZ domain containing protein; protein phosphatase 1, regulatory subunit 118; RP11-406D17.1; unnamed protein product
+
+查看更多
+
+基因别名: ASIP; Baz; D8Ertd580e; Par-3; PAR3; PAR3alpha; PARD-3; PARD3A; Phip; PPP1R118; SE2-5L16; SE2-5LT1; SE2-5T2
+
+UniProt ID: (Human) Q8TEW0, (Mouse) Q99NH2
+
+Entrez Gene ID: (Human) 56288, (Mouse) 93742
+
+功能
+protein binding
+phosphatidylinositol-4,5-bisphosphate binding
+phosphatidylinositol-3,4,5-trisphosphate binding
+phosphatidylinositol-3-phosphate binding
+phosphatidylinositol binding
+protein phosphatase binding
+identical protein binding
+参与通路
+microtubule cytoskeleton organization
+protein targeting to membrane
+cell adhesion
+establishment or maintenance of cell polarity
+phospholipase C-activating G-protein coupled receptor signaling pathway
+axonogenesis
+protein localization
+asymmetric cell division
+negative regulation of peptidyl-threonine phosphorylation
+myelination in peripheral nervous system
+establishment of cell polarity
+positive regulation of myelination
+establishment or maintenance of epithelial cell apical/basal polarity
+protein-containing complex assembly
+bicellular tight junction assembly
+establishment of epithelial cell polarity
+positive regulation of receptor internalization
+apical constriction
+regulation of actin filament-based process
+wound healing, spreading of cells
+centrosome localization
+regulation of cellular localization
+cell-cell adhesion
+性能保障
+
+只要您发现Invitrogen抗体在实验中的表现与网站或说明书的所述内容不符，您即可享受免费退换货服务。*
+
+了解更多
+随时为您服务
+
+获取常见问题的专家解答，或者直接联系我们的技术专家，咨询应用、设备、常规产品使用问题。
+
+联系技术支持
+订购
+订单状态查询
+订单支持
+货号直购
+现货供应中心
+电子采购
+支持
+帮助&支持
+联系我们 - 400 820 8982
+仪器咨询与报价
+技术支持中心
+查找文件&证书
+渠道合作伙伴授权查询
+报告网站问题
+资源
+学习中心
+促销
+活动&研讨会
+社交媒体
+关于赛默飞
+关于我们
+招聘 
+投资者关系 
+新闻 
+社会责任 
+商标
+政策和通知
+品牌
+Thermo Scientific
+Applied Biosystems
+Invitrogen
+Gibco
+Ion Torrent
+Unity Lab Services
+Patheon
+PPD
+服务条款 个人信息保护政策 定价和运输保险政策 
+Cookie 喜好设置
+
+Cookie设置
+
+我们以及我们的关联方和供应商使用 cookie 及类似技术来运营我们的网站、识别网站的访问者、保障安全登录和收集统计数据以优化网站功能，并提供根据您的兴趣为您量身定制网站内容。点击‘Accept All’（全部接受）以接受所有 cookie 并直接跳转至网站，或点击‘Manage Settings’（管理设置）以查看 cookie 类型的详细说明，并选择是否在网站上接受某些 cookie。
+管理设置
+接受全部
+© 2006-2026 Thermo Fisher Scientific Inc. All rights reserved. All trademarks are the property of Thermo Fisher Scientific and its subsidiaries unless otherwise specified.
+China | 中国
+Select Language:
+China | 中国 - 中文简体 | Simplified Chinese
+China | 中国 - English
+Go
+本网站销售的所有产品均不得用于人类或动物之临床诊断或治疗，仅可用于工业或者科研等非医疗目的。
+经营证照公示 | ICP备案号：沪ICP备11003924号 | 沪公网安备 31011502006935号

@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>PAR-3/PARD3抗体 (ab191204)| Abcam中文官网</title>
+    <link rel="canonical" href="https://www.abcam.cn/products/primary-antibodies/par-3-pard3-antibody-ab191204">
+    <meta name="description" content="兔多克隆PAR-3/PARD3抗体，经蛋白质印迹验证、并经人、 小鼠样本检测。被2篇文献引用。">
+    <meta property="og:title" content="PAR-3/PARD3抗体 (ab191204)| Abcam中文官网">
+    <meta property="og:description" content="兔多克隆PAR-3/PARD3抗体，经蛋白质印迹验证、并经人、 小鼠样本检测。被2篇文献引用。">
+    <meta property="og:url" content="https://www.abcam.cn/products/primary-antibodies/par-3-pard3-antibody-ab191204">
+    <meta property="og:image" content="https://content.abcam.com/products/images/par-3-pard3-antibody-ab191204--western-blot-img129275.jpg/_jcr_content/renditions/webp-768.webp">
+    <meta property="og:image:secure_url" content="https://content.abcam.com/products/images/par-3-pard3-antibody-ab191204--western-blot-img129275.jpg/_jcr_content/renditions/webp-768.webp">
+    <meta property="og:image:alt" content="Western blot - Anti-PAR-3/PARD3 antibody (AB191204)">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="PAR-3/PARD3抗体 (ab191204)| Abcam中文官网">
+    <meta name="twitter:description" content="兔多克隆PAR-3/PARD3抗体，经蛋白质印迹验证、并经人、 小鼠样本检测。被2篇文献引用。">
+    <meta name="twitter:image" content="https://content.abcam.com/products/images/par-3-pard3-antibody-ab191204--western-blot-img129275.jpg/_jcr_content/renditions/webp-768.webp">
+    <meta name="published-time" content="2026-09-15T16:43:50">
+    <meta name="modified-time" content="2026-09-15T16:43:50">
+    <meta name="published-pim" content="2014-06-13T14:32:04">
+    <meta name="category-type" content="Primary Antibodies">
+    <meta name="product-slug" content="par-3-pard3-antibody-ab191204">
+    <meta name="product-seo-level-one" content="primary-antibodies">
+    <meta name="product-id" content="AB191204">
+    <meta name="clickableuri" content="/en-us/products/primary-antibodies/par-3-pard3-antibody-ab191204">
+    <meta name="pageurl" content="/en-us/products/primary-antibodies/par-3-pard3-antibody-ab191204">
+    <meta name="template" content="product-detail-page">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org/",
+  "@type": "Product",
+  "name": "PAR-3/PARD3抗体 (ab191204)| Abcam中文官网",
+  "description": "兔多克隆PAR-3/PARD3抗体，经蛋白质印迹验证、并经人、 小鼠样本检测。被2篇文献引用。",
+  "brand": {
+    "@type": "Brand",
+    "name": "Abcam Limited"
+  },
+  "sku": "AB191204",
+  "offers": {
+    "@type": "Offer",
+    "url": "https://www.abcam.cn/products/primary-antibodies/par-3-pard3-antibody-ab191204",
+    "priceCurrency": "CNY",
+    "price": "4829",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition",
+    "seller": {
+      "@type": "Organization",
+      "name": "Abcam Trading (Shanghai) Co., Ltd."
+    }
+  },
+  "image": [
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://content.abcam.com/products/images/par-3-pard3-antibody-ab191204--western-blot-img129275.jpg",
+      "name": "Western blot - Anti-PAR-3/PARD3 antibody (AB191204)",
+      "creator": {
+        "@type": "Organization",
+        "name": "Abcam Limited"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://content.abcam.com/products/images/par-3-pard3-antibody-ab191204--western-blot-img442344.jpg",
+      "name": "Western blot - Anti-PAR-3/PARD3 antibody (AB191204)",
+      "creator": {
+        "@type": "Organization",
+        "name": "Abcam Limited"
+      }
+    }
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Storage buffer",
+      "value": "pH: 7 - 8\nPreservative: 0.09% Sodium azide\nConstituents: 99% Tris citrate/phosphate"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Isotype",
+      "value": "IgG"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Clonality",
+      "value": "Polyclonal"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Purification technique",
+      "value": "Affinity purification Immunogen"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Form",
+      "value": "Liquid"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Reactive species",
+      "value": [
+        "Mouse",
+        "Human"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Host species",
+      "value": "Rabbit"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Applications",
+      "value": [
+        "WB"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Citation Count",
+      "value": 2
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Concentration",
+      "value": "1 mg/mL"
+    }
+  ],
+  "isRelatedTo": [
+    {
+      "@type": "Product",
+      "url": "https://www.abcam.cn/products/primary-antibodies/par-3-pard3-antibody-ab168106"
+    }
+  ]
+}</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="preload" href="/eds/styles/styles.css" as="style">
+    <link rel="preload" href="/eds/placeholders.json" as="fetch" crossorigin=""><!-- TRANSLATION SCRIPT (runs before main JS) -->
+    <script>
+  (function () {
+    function getLocale() {
+      const host = window.location.hostname;
+      const pathname = window.location.pathname;
+      const pathLocale = pathname.split('/')[1]?.toLowerCase();
+      if (pathLocale === 'jp-ja') return 'ja-jp';
+      if (pathLocale === 'ko-kr' || pathLocale === 'ko') return 'ko';
+      if (host.includes('.co.jp') || host.includes('-jp')) return 'ja-jp';
+      if (host.includes('.cn') || host.includes('-cn')) return 'zh-cn';
+      const locale = pathname.split('/')[1];
+      return locale ? locale.toLowerCase() : 'en-us';
+    }
+
+    function getContentLanguage(locale) {
+      const normalizedLocale = (locale || '').toLowerCase();
+      // Live locales for content-language. Add future locales here.
+      const contentLanguageByLocale = {
+        ko: 'ko',
+        'ko-kr': 'ko',
+        // 'en-us': 'en',
+        // 'zh-cn': 'zh',
+        // 'ja-jp': 'ja',
+        // 'jp-ja': 'ja',
+      };
+
+      return contentLanguageByLocale[normalizedLocale] || '';
+    }
+
+    const locale = getLocale();
+    const contentLanguage = getContentLanguage(locale);
+    if (contentLanguage) {
+      const meta = document.createElement('meta');
+      meta.setAttribute('http-equiv', 'content-language');
+      meta.setAttribute('content', contentLanguage);
+      document.head.appendChild(meta);
+    }
+
+    if (locale !== 'en-us') {
+      const script = document.createElement('script');
+      script.src = 'https://www.onelink-edge.com/moxie.min.js';
+      script.setAttribute('referrerpolicy', 'no-referrer-when-downgrade');
+      script.setAttribute('type', 'text/javascript');
+      script.setAttribute('data-oljs', locale === 'ja-jp' || locale === 'zh-cn' ? 'P40B9-6A17-377D-0038' : 'P2CB2-36A8-D4D6-47C9');
+      document.head.appendChild(script);
+    }
+  })();
+</script>
+    <script src="/eds/scripts/aem.js" type="module"></script>
+    <script src="/eds/scripts/scripts.js" type="module"></script>
+    <link rel="stylesheet" href="/eds/styles/styles.css">
+    <noscript>
+      <style>
+    body {
+      display: block;
+    }
+  </style>
+      <div class="js-disabled-warning" style="text-align: center; padding: 20px;">JavaScript is disabled in your browser. Please enable JavaScript to view this website.</div>
+    </noscript>
+  </head>
+  <body>
+    <header></header>
+    <main>
+      <div>
+        <div class="breadcrumb">
+          <div>
+            <div></div>
+          </div>
+        </div>
+        <div class="product-header reduced-width">
+          <div>
+            <div><em>AB191204</em></div>
+            <div>
+              <h1 id="anti-par-3pard3抗体">Anti-PAR-3/PARD3抗体</h1>
+              <h2 id="anti-par-3pard3-antibody">Anti-PAR-3/PARD3 antibody</h2>
+              <p>Be the first to review this product! <a href="https://www.abcam.com/reviews/submit-review?productCode=">Submit a review</a></p>
+              <p>|</p>
+              <p><em>(2 Publications)</em></p>
+            </div>
+            <div>
+              <p>Rabbit Polyclonal PAR-3/PARD3 antibody. Suitable for WB and reacts with Mouse, Human samples. Cited in 2 publications. Immunogen corresponding to Synthetic Peptide within Human PARD3 aa 1300 to C-terminus.</p>
+              <p>查看别名</p>
+              <p>PAR3, PAR3A, PARD3, Partitioning defective 3 homolog, PAR-3, PARD-3, Atypical PKC isotype-specific-interacting protein, CTCL tumor antigen se2-5, PAR3-alpha, ASIP</p>
+            </div>
+          </div>
+        </div>
+        <div class="product-overview reduced-width">
+          <div>
+            <div>2 Images</div>
+          </div>
+          <div>
+            <div>
+              <img src="https://content.abcam.com/products/images/par-3-pard3-antibody-ab191204--western-blot-img129275.jpg/_jcr_content/renditions/webp-768.webp" alt="Western blot - Anti-PAR-3/PARD3 antibody (AB191204)" loading="lazy">
+            </div>
+            <div>
+              <ul>
+                <li>WB</li>
+              </ul>
+              <p><strong>Supplier Data</strong></p>
+              <h6 id="western-blot---anti-par-3pard3-antibody-ab191204">Western blot - Anti-PAR-3/PARD3 antibody (AB191204)</h6>
+              <p>all samples were prepared using NETN lysis buffer.</p>
+              <p>All lanes:</p>
+              <p>Western blot - Anti-PAR-3/PARD3 antibody (ab191204) at 0.1 µg/mL</p>
+              <p>Lane 1:</p>
+              <p>HeLa whole cell lysate at 50 µg</p>
+              <p>Lane 2:</p>
+              <p>293T whole cell lysate at 50 µg</p>
+              <p>Lane 3:</p>
+              <p>Jurkat whole cell lysate at 50 µg</p>
+              <p>Lane 4:</p>
+              <p>mouse TCMK-1 whole cell lysate at 50 µg</p>
+              <p>Lane 5:</p>
+              <p>mouse NIH 3T3 whole cell lysate at 50 µg</p>
+              <p>Predicted band size: 151 kDa</p>
+              <p><em>true</em></p>
+              <p>Exposure time: 3min</p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <img src="https://content.abcam.com/products/images/par-3-pard3-antibody-ab191204--western-blot-img442344.jpg/_jcr_content/renditions/webp-768.webp" alt="Western blot - Anti-PAR-3/PARD3 antibody (AB191204)" loading="lazy">
+            </div>
+            <div>
+              <ul>
+                <li>WB</li>
+              </ul>
+              <p><strong>CiteAb</strong></p>
+              <h6 id="western-blot---anti-par-3pard3-antibody-ab191204-1">Western blot - Anti-PAR-3/PARD3 antibody (AB191204)</h6>
+              <p>PAR-3/PARD3 western blot using anti-PAR-3/PARD3 antibody ab191204. Publication image and figure legend from Wang, Z. &#x26; Jin, J., 2019, Aging (Albany NY), PubMed 31308265.</p>
+              <p>ab191204 was used in this publication in western blot. This may not be the same as the application(s) guaranteed by Abcam. For a full list of applications guaranteed by Abcam for ab191204 please see the product overview.</p>
+              <p>SLCO4A1-AS1 regulated PARD3 expression by sponging miR-508-3p. (A) The diagram illustrated the predicted and mutant 3’-UTR of PARD3; (B) The targeted miRNA levels were measured by qRT-PCR in SW620 cells; (C) PARD3 expression in SW620 cells after transfection with specific miRNA mimics or inhibitor (miR-508-3p, miR-26a,miR-486-5p) detected by Western blot. (D) Enrichment of SLCO4A1-AS1 and miR-508-3p by using AGO2 antibody in SW620 cells by RIP assay. (E) miR-508-3p binding sites in SLCO4A1-AS1 3’-UTR region were predicted by TargetScan; (F, G) Luciferase activity of HEK293T and SW620 cells after co-transfection with PARD3-3’UTR-WT (or Mut) and miR-508-3p or SLCO4A1-AS-3’UTR-WT (or Mut)and miR-508-3p detected by dual-luciferase assays; (H, I) miR-508-3p expressions with up- or down-regulation of SLCO4A1-AS1 expression in CRC cells by qRT-PCR.</p>
+              <p><em>false</em></p>
+            </div>
+          </div>
+        </div>
+        <div class="product-keyfacts pdp-key-facts reduced-width expand-block">
+          <div>
+            <div>
+              <h3 id="关键信息">关键信息</h3>
+            </div>
+          </div>
+          <div>
+            <div>
+              <h6 id="宿主种属">宿主种属</h6>
+              <p>Rabbit</p>
+            </div>
+            <div>
+              <h6 id="克隆">克隆</h6>
+              <p>Polyclonal</p>
+            </div>
+            <div>
+              <h6 id="亚型">亚型</h6>
+              <p>IgG</p>
+            </div>
+            <div>
+              <h6 id="不含载体蛋白">不含载体蛋白</h6>
+              <p>No</p>
+            </div>
+            <div>
+              <h6 id="反应种属">反应种属</h6>
+              <p>Mouse, Human</p>
+            </div>
+            <div>
+              <h6 id="应用">应用</h6>
+              <p>WB</p>
+              <p><a href="#">applications</a></p>
+            </div>
+            <div>
+              <h6 id="免疫原">免疫原</h6>
+              <p>Synthetic Peptide within Human PARD3 aa 1300 to C-terminus. The exact immunogen used to generate this antibody is proprietary information.</p>
+              <p><a href="https://www.uniprot.org/uniprot/Q8TEW0">Q8TEW0</a></p>
+            </div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="related-products reduced-width">
+          <div>
+            <div>
+              <h3 id="替代产品">替代产品</h3>
+            </div>
+            <div>
+              <h5 id="primary-antibodies">Primary Antibodies</h5>
+              <p>AB168106</p>
+              <p><a href="/products/primary-antibodies/par-3-pard3-antibody-ab168106">Anti-PAR-3/PARD3 antibody</a></p>
+              <ul>
+                <li>0</li>
+                <li>0</li>
+              </ul>
+            </div>
+          </div>
+          <div>
+            <div>
+              <h3 id="搭配使用产品">搭配使用产品</h3>
+            </div>
+            <div>
+              <h5 id="primary-antibodies-1">Primary Antibodies</h5>
+              <p>AB180835</p>
+              <p><a href="/products/primary-antibodies/crb3-antibody-14f9-ab180835">Anti-CRB3 antibody [14F9]</a></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/crb3-antibody-14f9-ab180835--immunocytochemistry-immunofluorescence-img125923.jpg" alt="Immunocytochemistry/ Immunofluorescence - Anti-CRB3 antibody [14F9] (AB180835)" loading="lazy">
+              </p>
+              <ul>
+                <li>2</li>
+                <li>1</li>
+              </ul>
+            </div>
+            <div>
+              <h5 id="primary-antibodies-2">Primary Antibodies</h5>
+              <p>AB308347</p>
+              <p><a href="/products/primary-antibodies/e-cadherin-antibody-hl1229-ab308347">Anti-E Cadherin antibody [HL1229]</a></p>
+              <p></p>
+              <p><em>Recombinant</em></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/e-cadherin-antibody-hl1229-ab308347--immunocytochemistry-immunofluorescence-img407967.jpg" alt="Immunocytochemistry/ Immunofluorescence - Anti-E Cadherin antibody [HL1229] (AB308347)" loading="lazy">
+              </p>
+              <ul>
+                <li>0</li>
+                <li>0</li>
+              </ul>
+            </div>
+            <div>
+              <h5 id="primary-antibodies-3">Primary Antibodies</h5>
+              <p>AB122264</p>
+              <p><a href="/products/primary-antibodies/partitioning-defective-3-like-protein-antibody-ab122264">Anti-Partitioning defective 3-like protein antibody</a></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/partitioning-defective-3-like-protein-antibody-ab122264--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img96694.jpg" alt="Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Partitioning defective 3-like protein antibody (AB122264)" loading="lazy">
+              </p>
+              <ul>
+                <li>4</li>
+                <li>2</li>
+              </ul>
+            </div>
+            <div>
+              <h5 id="primary-antibodies-4">Primary Antibodies</h5>
+              <p>AB307799</p>
+              <p><a href="/products/primary-antibodies/zo-1-antibody-hl1185-ab307799">Anti-ZO-1 antibody [HL1185]</a></p>
+              <p></p>
+              <p><em>Recombinant</em></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/zo-1-antibody-hl1185-ab307799--immunocytochemistry-immunofluorescence-img405294.jpg" alt="Immunocytochemistry/ Immunofluorescence - Anti-ZO-1 antibody [HL1185] (AB307799)" loading="lazy">
+              </p>
+              <ul>
+                <li>1</li>
+                <li>1</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-reactivity reduced-width">
+          <div>
+            <div>
+              <h3 id="反应性数据">反应性数据</h3>
+            </div>
+          </div>
+          <div>
+            <div>{ "title": "Reactivity Data", "filters": { "stats": ["", "Species", "Dilution Info", "Notes"], "tabs": { "all-applications": {"fullname" : "All Applications", "shortname": "All Applications"}, "WB" : {"fullname" : "Western blot", "shortname":"WB"} }, "product-promise": { "all": "all", "testedAndGuaranteed": "tested", "guaranteed": "expected", "predicted": "predicted", "notRecommended": "not-recommended" } }, "values": { "Human": { "WB-species-checked": "testedAndGuaranteed", "WB-species-dilution-info": "1/2000 - 1/10000", "WB-species-notes": "&#x3C;p>&#x3C;/p>" }, "Mouse": { "WB-species-checked": "testedAndGuaranteed", "WB-species-dilution-info": "1/2000 - 1/10000", "WB-species-notes": "&#x3C;p>&#x3C;/p>" }, "Rat": { "WB-species-checked": "predicted", "WB-species-dilution-info": "", "WB-species-notes": "" }, "Chicken": { "WB-species-checked": "predicted", "WB-species-dilution-info": "", "WB-species-notes": "" }, "Chimpanzee": { "WB-species-checked": "predicted", "WB-species-dilution-info": "", "WB-species-notes": "" }, "Cow": { "WB-species-checked": "predicted", "WB-species-dilution-info": "", "WB-species-notes": "" }, "Gorilla": { "WB-species-checked": "predicted", "WB-species-dilution-info": "", "WB-species-notes": "" }, "Horse": { "WB-species-checked": "predicted", "WB-species-dilution-info": "", "WB-species-notes": "" }, "Orangutan": { "WB-species-checked": "predicted", "WB-species-dilution-info": "", "WB-species-notes": "" }, "Pig": { "WB-species-checked": "predicted", "WB-species-dilution-info": "", "WB-species-notes": "" }, "Rhesus monkey": { "WB-species-checked": "predicted", "WB-species-dilution-info": "", "WB-species-notes": "" }, "Sheep": { "WB-species-checked": "predicted", "WB-species-dilution-info": "", "WB-species-notes": "" } } }</div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-notes reduced-width">
+          <div>
+            <div></div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-storage-info reduced-width">
+          <div>
+            <div>
+              <h3 id="性能和储存信息">性能和储存信息</h3>
+            </div>
+          </div>
+          <div>
+            <div>
+              <h5 id="形式">形式</h5>
+            </div>
+            <div>Liquid</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="纯化工艺">纯化工艺</h5>
+            </div>
+            <div>Affinity purification Immunogen</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="存储溶液">存储溶液</h5>
+            </div>
+            <div>pH: 7 - 8 Preservative: 0.09% Sodium azide Constituents: 99% Tris citrate/phosphate</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="运输条件">运输条件</h5>
+            </div>
+            <div>Blue Ice</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="推荐的短期储存时间">推荐的短期储存时间</h5>
+            </div>
+            <div>1-2 weeks</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="推荐的短期储存条件">推荐的短期储存条件</h5>
+            </div>
+            <div>+4°C</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="推荐的长期储存条件">推荐的长期储存条件</h5>
+            </div>
+            <div>+4°C</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="分装信息">分装信息</h5>
+            </div>
+            <div>Upon delivery aliquot</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="储存信息">储存信息</h5>
+            </div>
+            <div>Avoid freeze / thaw cycle</div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-supplementary-info reduced-width">
+          <div>
+            <div></div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-protocols reduced-width">
+          <div>
+            <div>
+              <h3 id="产品实验方案">产品实验方案</h3>
+            </div>
+          </div>
+          <div>
+            <div>For this product, it's our understanding that no specific protocols are required. You can visit:</div>
+            <div>
+              <ul>
+                <li>Visit the <a href="/technical-resources/protocols">General protocols</a></li>
+                <li>Visit the <a href="/technical-resources/troubleshooting">Troubleshooting</a></li>
+              </ul>
+            </div>
+          </div>
+          <div>
+            <div></div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-target-data reduced-width">
+          <div>
+            <div>
+              <h3 id="靶点信息">靶点信息</h3>
+            </div>
+          </div>
+          <div>
+            <div>Adapter protein involved in asymmetrical cell division and cell polarization processes (PubMed : 10954424, PubMed : 27925688). Seems to play a central role in the formation of epithelial tight junctions (PubMed : 27925688). Targets the phosphatase PTEN to cell junctions (By similarity). Involved in Schwann cell peripheral myelination (By similarity). Association with PARD6B may prevent the interaction of PARD3 with F11R/JAM1, thereby preventing tight junction assembly (By similarity). The PARD6-PARD3 complex links GTP-bound Rho small GTPases to atypical protein kinase C proteins (PubMed : 10934474). Required for establishment of neuronal polarity and normal axon formation in cultured hippocampal neurons (PubMed : 19812038, PubMed : 27925688).</div>
+          </div>
+          <div>
+            <div><a href="/targets/pard3/11762">See full target information PARD3</a></div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-publications reduced-width">
+          <div>
+            <div>
+              <h3 id="文献-2">文献 (2)</h3>
+              <p>Recent publications for all applications. Explore the <a href="/products/publications?productId=ab191204">full list</a> and refine your search</p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <p>PLoS pathogens 17:e1009812 <a href="https://www.ncbi.nlm.nih.gov/pubmed/34343212?dopt=Abstract">PubMed34343212</a></p>
+              <p>2021</p>
+            </div>
+            <div>Mouse papillomavirus type 1 (MmuPV1) DNA is frequently integrated in benign tumors by microhomology-mediated end-joining.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Lulu Yu,Vladimir Majerciak,Xiang-Yang Xue,Aayushi Uberoi,Alexei Lobanov,Xiongfong Chen,Maggie Cam,Stephen H Hughes,Paul F Lambert,Zhi-Ming Zheng</div>
+          </div>
+          <div>
+            <div>
+              <p>Aging 11:4876-4889 <a href="https://www.ncbi.nlm.nih.gov/pubmed/31308265?dopt=Abstract">PubMed31308265</a></p>
+              <p>2019</p>
+            </div>
+            <div>LncRNA SLCO4A1-AS1 promotes colorectal cancer cell proliferation by enhancing autophagy via miR-508-3p/PARD3 axis.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Zhaozhi Wang,Jianjun Jin</div>
+          </div>
+          <div>
+            <div><a href="/products/publications?productId=ab191204">View all publications</a></div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="customer-reviews reduced-width">
+          <div>
+            <div></div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-buybox">
+          <div>
+            <div></div>
+          </div>
+        </div>
+        <div class="product-downloads">
+          <div>
+            <div></div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>right-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="recently-viewed">
+          <div>
+            <div></div>
+          </div>
+        </div>
+        <div class="product-pricing hidden">
+          <div>
+            <div>Price: Starts from ¥4829</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-promise reduced-width">
+          <div>
+            <div>
+              <h3 id="abcam-product-promise">Abcam Product Promise</h3>
+            </div>
+          </div>
+          <div>
+            <div>我们致力于为您的研究提供高质量的试剂，为您科研的每一步提供支持。若我们的产品未能达到预期性能，我们向您提供 Abcam Product Promise 保障。</div>
+            <div>详情请参阅我们的<a href="/legal/product-promise-terms-conditions">条款与条件。</a></div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <p>Please note: All products are 'FOR RESEARCH USE ONLY. NOT FOR USE IN DIAGNOSTIC OR THERAPEUTIC PROCEDURES'.</p>
+        <p>For licensing inquiries, please contact partnerships@abcam.com</p>
+      </div>
+    </main>
+    <footer></footer>
+  </body>
+</html>

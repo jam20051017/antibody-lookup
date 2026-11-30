@@ -1,0 +1,220 @@
+首页
+抗体定制
+目录抗体
+产品与服务
+研究领域
+艾比玛特
+人才计划
+蛋白质研究服务 目录抗体
+产品类型
+经典一抗
+二抗
+标签/内参抗体
+Beads抗体
+病理诊断与药物研发
+直标流式抗体
+模式小物种抗体
+辅助产品
+小分子抑制剂
+核酸研究试剂
+细胞因子
+重组蛋白
+酶标试剂盒
+PC7052
+复制
+货号
+规格
+价格(￥)
+PC7052S
+50ul
+2,100
+PC7052M
+100ul
+3,900
+
+以上产品均有现货供应
+
+订购咨询： orders@ab-mart.com
+
+订货热线： 4006-123-828
+
+技术支持：15618194176
+
+经销商名录：点击查看
+
+
+
+
+Note:  Application as IHC, only suitable for histochemical staining or fluorescence staining of paraffin-embedded sections. Application as ICC/IF, suitable for histochemical or fluorescent staining of frozen sections, as well as chemical and fluorescent staining at the cellular level.
+
+注意：抗体应用为IHC的，抗体只适合于石蜡切片的组化染色或者荧光染色。
+
+抗体应用为IF/ICC的，抗体适合于冰冻切片的组化染色或者荧光染色，以及细胞水平的化学染色和荧光染色。
+
+ABMART实验方案下载
+
+    蛋白质免疫共沉淀
+
+    蛋白质印迹
+
+    免疫荧光
+
+    免疫组化
+
+    膜再生
+
+    植物BPP法变性蛋白提取
+
+    组织制备成单细胞悬液
+
+经典一抗-Myosin light chain (phospho S20) Rabbit pAb
+Datasheet
+Background
+收起
+
+The Ca2+/calmodulin-dependent protein kinases (CaM kinases) are a structurally related subfamily of serine/threonine kinases that includes CaMKI, CaMKII, CaMKIV and myosin light chain kinases (MYLK, also designated MLCK). The MYLK kinases phosphorylate myosin regulatory light chains to catalyze myosin interaction with actin filaments resulting in contractile activity. Non-muscle, smooth muscle and skeletal/cardiac muscle MYLK isoforms exist. The MYLK gene (also designated MYLK1) encodes both smooth muscle and non-muscle isoforms as well as telokin, a small C-terminal isoform expressed only in smooth muscle with the capacity to stabilize unphosphorylated myosin filaments. Multiple transcript variants are described for the MYLK gene. Smooth-muscle and non-muscle MYLK isoforms are expressed in a wide variety of adult and fetal tissues. The skeletal/cardiac muscle isoforms of MYLK are encoded by a separate gene, MYLK2 (also designated skMLCK). MYLK appears to be a target for PAKs (p21-activated kinases). PAK1 interaction with MYLK results in a decrease in MYLK activity and myosin light chain phosphorylation.
+
+Alternative Name
+收起
+
+MYL9 (phospho S20); p-MLC(Ser20); phospho-MLC(Ser20); p-Myosin light chain(Ser20); MYL9_HUMAN; Myosin regulatory light polypeptide 9; 20 kDa myosin light chain; LC20; MLC-2C; Myosin RLC; Myosin regulatory light chain 2, smooth muscle isoform; Myosin regulatory light chain 9; Myosin regulatory light chain MRLC1; MLC2; MRLC1; MYRL2.
+
+Reactivity
+收起
+
+Human,Mouse,Rat,Dog,Pig,Cow,Rabbit,Sheep
+
+Application
+收起
+
+WB,IHC,IF,ICC
+
+Recommended Dilution
+收起
+
+WB 1:500-2000
+IHC 1:100-500
+IF 1:100-1:400
+ICC 1:100-1:400
+
+Application Image
+收起
+IHC
+IF
+WB
+	
+
+Tissue/cell: human kidney tissue; 4% Paraformaldehyde-fixed and paraffin-embedded; Antigen retrieval: citrate buffer ( 0.01M, pH 6.0 ), Boiling bathing for 15min; Block endogenous peroxidase by 3% Hydrogen peroxide for 30min; Blocking buffer (normal goat serum) at 37℃ for 20 min; Incubation: Anti-phospho-MLC(Ser20) Polyclonal Antibody, Unconjugated(PC7052) 1:200, overnight at 4°C, followed by conjugation to the secondary antibody(A10026) and DAB staining
+
+
+	
+
+Tissue/cell: human gastric carcinoma; 4% Paraformaldehyde-fixed and paraffin-embedded; Antigen retrieval: citrate buffer ( 0.01M, pH 6.0 ), Boiling bathing for 15min; Block endogenous peroxidase by 3% Hydrogen peroxide for 30min; Blocking buffer (normal goat serum) at 37℃ for 20 min; Incubation: Anti-phospho-MLC(Ser20) Polyclonal Antibody, Unconjugated(PC7052) 1:200, overnight at 4°C, followed by conjugation to the secondary antibody(A10026) and DAB staining
+
+Molecular Weight
+收起
+
+20kD
+
+Gene ID
+收起
+
+85366
+
+UniProt Accession
+收起
+
+P24844
+
+Database Link
+收起
+
+https://www.uniprot.org/uniprotkb/P24844
+
+Subcellular Location
+收起
+
+Cytoplasmic. Co-localizes with phosphorylated myosin light chain (RLCP) at filaments of the myofibrils.
+
+Specificity
+收起
+
+heart and skeletal muscles. Increased expression in the apical tissue compared to the interventricular septal tissue.
+
+Immunogen
+收起
+
+KLH conjugated synthesised phosphopeptide derived from human MYL9 around the phosphorylation site of Ser20
+
+Source
+收起
+
+Rabbit
+
+Clonality
+收起
+
+Polyclonal
+
+Isotype
+收起
+
+IgG
+
+Purification Method
+收起
+
+affinity purified by Protein A
+
+Formulation
+收起
+
+Liquid
+
+Buffer
+收起
+
+0.01M TBS (pH7.4) with 1% BSA, 0.02% Proclin300 and 50% Glycerol.
+
+Storage Conditions
+收起
+
+Shipped at 4℃. Store at -20℃ for one year. Avoid repeated freeze/thaw cycles.
+
+咨询在线客服
+
+艾比玛特医药科技（上海）有限公司
+上海市徐汇区桂平路333号聚科生物园区1号楼1-3层
+
+邮箱：market@ab-mart.com
+
+应聘职位：hr@ab-mart.com
+
+订购专线：4006-123-828
+
+销售电话：13916964679（微信同号）
+
+技术支持：15618194176（微信同号）
+
+华南经销商负责（广东，广西，福建，海南）：
+程经理：手机18616261485（微信同号）
+华北经销商负责（北京，天津，河北）：
+徐经理：手机15618191473（微信同号）
+南方经销商负责：
+
+陆经理：手机13122837132（微信同号）
+北方及西南经销商负责：
+
+张经理：手机13122150513（微信同号）
+
+      微信客服
+
+沪ICP备17056956号-2    沪公网安备31010402336882号
+
+公司历史
+研究领域
+产品和服务
+技术讲座
+发表文献
+招贤纳才
+咨询客服

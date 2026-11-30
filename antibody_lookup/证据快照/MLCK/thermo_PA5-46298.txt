@@ -1,0 +1,187 @@
+一抗
+应用
+靶标种属
+联系我们
+货号直购
+登录
+Loading ...
+Primary Antibodies › MLCK Antibodies
+
+Invitrogen
+
+MLCK Polyclonal Antibody 
+查看其他6个MLCK抗体
+
+促销 
+
+货号 PA5-46298
+ 
+Price (CNY)
+4,248.00
+100 µL
+ 
+下单后预计有货时间 14-Dec-2026
+查看价格
+
+批量或定制请求
+添加到购物车
+ 说明书
+ 证书
+ 实验方案
+ 问题与答案
+ 技术支持
+ 3D 表位 新
+抗体检测数据 (2)
+Application
+
+图: 1 / 2
+
+MLCK Antibody (PA5-46298) in WB
+Western blot analysis of human HepG2 cell lysate using an anti-MLCK polyclonal antibody (Product # PA5-46298).
+
+Please note: We are reviewing Western blot images included in the antibody testing data in our catalog, including those provided by third parties. Unless expressly labeled or annotated as “raw-unedited”, Western blot images included in the antibody testing data in our catalog may have been edited, optimized or otherwise adjusted for presentation.
+
+产品信息
+应用
+建议稀释比
+已发表文章
+免疫印迹 (WB)
+1 µg/mL
+-
+Surface plasmon resonance (SPR)
+Assay-dependent
+-
+产品规格
+种属反应
+Human
+宿主/亚型
+Rabbit / IgG
+分类
+Polyclonal
+类型
+Antibody
+抗原
+Synthetic peptide directed towards the C-terminal of human MYLK3 (aa 751-800).
+3D表位/免疫原
+偶联物
+Unconjugated
+形式
+Liquid
+浓度
+0.5 mg/mL
+规格
+50 µg
+纯化类型
+Affinity Chromatography
+保存液
+PBS with 2% sucrose
+内含物
+0.09% sodium azide
+保存条件
+-20°C, Avoid Freeze/Thaw Cycles
+运输条件
+Ambient (domestic); Wet ice (international)
+RRID
+AB_2607609
+产品详细信息
+
+Peptide sequence: LVKEKSCRMS ATQCLKHEWL NNLPAKASRS KTRLKSQLLL QKYIAQRKWK
+
+Sequence homology: Cow: 79%; Dog: 86%; Guinea Pig: 79%; Horse: 86%; Human: 100%
+
+靶标信息
+
+MLCK (MLCK2), now also known as MYLK3, is of the myosin regulatory light chain kinases which facilitates muscle contraction. MLCK, a member of the Ser/Thr protein kinase family, is responsible for smooth muscle contraction via phosphorylation of a specific serine in the N-terminus of myosin light chains (MLC), an event that facilitates myosin interaction with actin filaments. It is a central determinant in the development of vascular permeability and tissue edema formation. In the nervous system it has been shown to control the growth initiation of astrocytic processes in culture and to participate in transmitter release at synapses formed between cultured sympathetic ganglion cells. MLCK acts as a critical participant in signaling sequences that result in fibroblast apoptosis. Smooth muscle and non-muscle isozymes are expressed in a wide variety of adult and fetal tissues and in cultured endothelium with qualitative expression appearing to be neither tissue- nor development-specific. Non-muscle isoform 2 is the dominant splice variant expressed in various tissues. The Telokin isoform, which binds calmodulin, has been found in a wide variety of adult and fetal tissues. MLCK is probably down-regulated by phosphorylation. The protein contains 1 fibronectin type III domain and 9 immunoglobulin-like C2-type domains.
+
+仅用于科研。不用于诊断过程。未经明确授权不得转售。
+
+篇参考文献 (0)
+您是否在文献中引用过该产品？请点击下方按钮邮件告知我们。
+Cite this product
+生物信息学
+
+蛋白别名: cardiac-MLCK; cardiac-MyBP-C associated Ca/CaM kinase; MLC kinase; putative myosin light chain kinase 3; unnamed protein product
+
+基因别名: caMLCK; MLCK; MLCK2
+
+UniProt ID: (Human) Q32MK0
+
+Entrez Gene ID: (Human) 91807
+
+功能
+protein kinase activity
+calmodulin-dependent protein kinase activity
+myosin light chain kinase activity
+protein binding
+ATP binding
+参与通路
+signal transduction
+sarcomere organization
+sarcomerogenesis
+cardiac myofibril assembly
+positive regulation of sarcomere organization
+cellular response to interleukin-1
+positive regulation of occluding junction disassembly
+positive regulation of membrane permeability
+性能保障
+
+只要您发现Invitrogen抗体在实验中的表现与网站或说明书的所述内容不符，您即可享受免费退换货服务。*
+
+了解更多
+随时为您服务
+
+获取常见问题的专家解答，或者直接联系我们的技术专家，咨询应用、设备、常规产品使用问题。
+
+联系技术支持
+订购
+订单状态查询
+订单支持
+货号直购
+现货供应中心
+电子采购
+支持
+帮助&支持
+联系我们 - 400 820 8982
+仪器咨询与报价
+技术支持中心
+查找文件&证书
+渠道合作伙伴授权查询
+报告网站问题
+资源
+学习中心
+促销
+活动&研讨会
+社交媒体
+关于赛默飞
+关于我们
+招聘 
+投资者关系 
+新闻 
+社会责任 
+商标
+政策和通知
+品牌
+Thermo Scientific
+Applied Biosystems
+Invitrogen
+Gibco
+Ion Torrent
+Unity Lab Services
+Patheon
+PPD
+服务条款 个人信息保护政策 定价和运输保险政策 
+Cookie 喜好设置
+
+Cookie设置
+
+我们以及我们的关联方和供应商使用 cookie 及类似技术来运营我们的网站、识别网站的访问者、保障安全登录和收集统计数据以优化网站功能，并提供根据您的兴趣为您量身定制网站内容。点击‘Accept All’（全部接受）以接受所有 cookie 并直接跳转至网站，或点击‘Manage Settings’（管理设置）以查看 cookie 类型的详细说明，并选择是否在网站上接受某些 cookie。
+管理设置
+接受全部
+© 2006-2026 Thermo Fisher Scientific Inc. All rights reserved. All trademarks are the property of Thermo Fisher Scientific and its subsidiaries unless otherwise specified.
+China | 中国
+Select Language:
+China | 中国 - 中文简体 | Simplified Chinese
+China | 中国 - English
+Go
+本网站销售的所有产品均不得用于人类或动物之临床诊断或治疗，仅可用于工业或者科研等非医疗目的。
+经营证照公示 | ICP备案号：沪ICP备11003924号 | 沪公网安备 31011502006935号

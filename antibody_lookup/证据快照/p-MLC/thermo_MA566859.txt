@@ -1,0 +1,190 @@
+一抗
+应用
+靶标种属
+联系我们
+货号直购
+登录
+Loading ...
+Primary Antibodies › MYL2 Antibodies
+
+Invitrogen
+
+MYL2 Recombinant Rabbit Monoclonal Antibody (K01_3Q87) 
+查看其他24个MYL2抗体
+
+促销 
+
+货号 MA566859
+ 
+Price (CNY)
+5,090.00
+100 µL
+ 
+下单后预计有货时间 14-Dec-2026
+查看价格
+
+批量或定制请求
+添加到购物车
+ 说明书
+ 证书
+ 实验方案
+ 问题与答案
+ 技术支持
+抗体检测数据 (2)
+Application
+
+图: 1 / 2
+
+MYL2 Antibody (MA566859) in IHC (P)
+Immunohistochemical (Paraffin) analysis of MYL2 in Human heart using MYL2 Recombinant Monoclonal Antibody (Product # MA566859). High-pressure and temperature Sodium Citrate pH 6.0 was used for antigen retrieval.
+
+Please note: We are reviewing Western blot images included in the antibody testing data in our catalog, including those provided by third parties. Unless expressly labeled or annotated as “raw-unedited”, Western blot images included in the antibody testing data in our catalog may have been edited, optimized or otherwise adjusted for presentation.
+
+产品信息
+应用
+建议稀释比
+已发表文章
+免疫印迹 (WB)
+1:500-1:1,000
+-
+免疫组化（石蜡） (IHC (P))
+1:50-1:100
+-
+产品规格
+种属反应
+Human, Mouse, Rat
+宿主/亚型
+Rabbit / IgG
+Expression System
+HEK293F
+分类
+Recombinant Monoclonal
+类型
+Antibody
+克隆号
+K01_3Q87
+抗原
+A synthesized peptide derived from human Myosin Light Chain 2.
+偶联物
+Unconjugated
+形式
+Liquid
+浓度
+1 mg/mL
+规格
+100 µg
+纯化类型
+Protein A/G
+保存液
+PBS, pH 7.4, with 150mM NaCl, 50% glycerol, 0.05% BSA
+内含物
+0.02% sodium azide
+保存条件
+Store at 4°C short term. For long term storage, store at -20°C, avoiding freeze/thaw cycles.
+运输条件
+Ambient (domestic); Wet ice (international)
+靶标信息
+
+Thus gene encodes the regulatory light chain associated with cardiac myosin beta heavy chain. Ca+ triggers the phosphorylation of regulatory light chain that in turn triggers contraction. Mutations in this gene are associated with mid-left ventricular chamber type hypertrophic cardiomyopathy.
+
+仅用于科研。不用于诊断过程。未经明确授权不得转售。
+
+篇参考文献 (0)
+您是否在文献中引用过该产品？请点击下方按钮邮件告知我们。
+Cite this product
+生物信息学
+
+蛋白别名: cardiac myosin light chain 2; cardiac myosin light chain-2; cardiac ventricular myosin light chain 2; DKFZp779C0562; MLC2; MYL2; Myosin light chain 2; myosin light chain 2v; myosin light chain phosphatase; myosin light chain, phosphorylatable, cardiac ventricles; myosin, light chain 2, regulatory, cardiac, slow; myosin, light polypeptide 2, regulatory, cardiac, slow; regulatory light chain of myosin; RLC of myosin; S15D myosin regulatory light chain 2; slow cardiac myosin regulatory light chain 2; T160D myosin regulatory light chain 2; unnamed protein product; ventricular myosin light chain 2
+
+查看更多
+
+基因别名: CMH10; Gm32672; MFM12; MLC-2; MLC-2s/v; MLC-2v; MLC2; Mlc2v; Mylpc
+
+UniProt ID: (Human) P10916, (Mouse) P51667, (Rat) P08733
+
+Entrez Gene ID: (Human) 4633, (Mouse) 17906, (Rat) 363925
+
+功能
+actin monomer binding
+calcium ion binding
+protein binding
+structural constituent of muscle
+myosin heavy chain binding
+参与通路
+regulation of the force of heart contraction
+heart morphogenesis
+heart development
+post-embryonic development
+negative regulation of cell growth
+muscle cell fate specification
+muscle cell development
+cardiac myofibril assembly
+ventricular cardiac muscle tissue morphogenesis
+heart contraction
+cardiac muscle contraction
+positive regulation of the force of heart contraction
+regulation of striated muscle contraction
+actin filament-based movement
+cell growth involved in cardiac muscle cell development
+性能保障
+
+只要您发现Invitrogen抗体在实验中的表现与网站或说明书的所述内容不符，您即可享受免费退换货服务。*
+
+了解更多
+随时为您服务
+
+获取常见问题的专家解答，或者直接联系我们的技术专家，咨询应用、设备、常规产品使用问题。
+
+联系技术支持
+订购
+订单状态查询
+订单支持
+货号直购
+现货供应中心
+电子采购
+支持
+帮助&支持
+联系我们 - 400 820 8982
+仪器咨询与报价
+技术支持中心
+查找文件&证书
+渠道合作伙伴授权查询
+报告网站问题
+资源
+学习中心
+促销
+活动&研讨会
+社交媒体
+关于赛默飞
+关于我们
+招聘 
+投资者关系 
+新闻 
+社会责任 
+商标
+政策和通知
+品牌
+Thermo Scientific
+Applied Biosystems
+Invitrogen
+Gibco
+Ion Torrent
+Unity Lab Services
+Patheon
+PPD
+服务条款 个人信息保护政策 定价和运输保险政策 
+Cookie 喜好设置
+
+Cookie设置
+
+我们以及我们的关联方和供应商使用 cookie 及类似技术来运营我们的网站、识别网站的访问者、保障安全登录和收集统计数据以优化网站功能，并提供根据您的兴趣为您量身定制网站内容。点击‘Accept All’（全部接受）以接受所有 cookie 并直接跳转至网站，或点击‘Manage Settings’（管理设置）以查看 cookie 类型的详细说明，并选择是否在网站上接受某些 cookie。
+管理设置
+接受全部
+© 2006-2026 Thermo Fisher Scientific Inc. All rights reserved. All trademarks are the property of Thermo Fisher Scientific and its subsidiaries unless otherwise specified.
+China | 中国
+Select Language:
+China | 中国 - 中文简体 | Simplified Chinese
+China | 中国 - English
+Go
+本网站销售的所有产品均不得用于人类或动物之临床诊断或治疗，仅可用于工业或者科研等非医疗目的。
+经营证照公示 | ICP备案号：沪ICP备11003924号 | 沪公网安备 31011502006935号

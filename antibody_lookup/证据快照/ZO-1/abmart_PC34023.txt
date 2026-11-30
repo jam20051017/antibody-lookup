@@ -1,0 +1,216 @@
+首页
+抗体定制
+目录抗体
+产品与服务
+研究领域
+艾比玛特
+人才计划
+蛋白质研究服务 目录抗体
+产品类型
+经典一抗
+二抗
+标签/内参抗体
+Beads抗体
+病理诊断与药物研发
+直标流式抗体
+模式小物种抗体
+辅助产品
+小分子抑制剂
+核酸研究试剂
+细胞因子
+重组蛋白
+酶标试剂盒
+PC34023
+复制
+货号
+规格
+价格(￥)
+PC34023S
+50ul
+2,100
+PC34023M
+100ul
+3,900
+
+以上产品均有现货供应
+
+订购咨询： orders@ab-mart.com
+
+订货热线： 4006-123-828
+
+技术支持：15618194176
+
+经销商名录：点击查看
+
+
+
+
+Note:  Application as IHC, only suitable for histochemical staining or fluorescence staining of paraffin-embedded sections. Application as ICC/IF, suitable for histochemical or fluorescent staining of frozen sections, as well as chemical and fluorescent staining at the cellular level.
+
+注意：抗体应用为IHC的，抗体只适合于石蜡切片的组化染色或者荧光染色。
+
+抗体应用为IF/ICC的，抗体适合于冰冻切片的组化染色或者荧光染色，以及细胞水平的化学染色和荧光染色。
+
+ABMART实验方案下载
+
+    蛋白质免疫共沉淀
+
+    蛋白质印迹
+
+    免疫荧光
+
+    免疫组化
+
+    膜再生
+
+    植物BPP法变性蛋白提取
+
+    组织制备成单细胞悬液
+
+经典一抗-ZO-1 Rabbit pAb
+Datasheet
+Background
+收起
+
+This gene encodes a member of the membrane-associated guanylate kinase (MAGUK) family of proteins, and acts as a tight junction adaptor protein that also regulates adherens junctions. Tight junctions regulate the movement of ions and macromolecules between endothelial and epithelial cells. The multidomain structure of this scaffold protein, including a postsynaptic density 95/disc-large/zona occludens (PDZ) domain, a Src homology (SH3) domain, a guanylate kinase (GuK) domain and unique (U) motifs all help to co-ordinate binding of transmembrane proteins, cytosolic proteins, and F-actin, which are required for tight junction function. Alternative splicing results in multiple transcript variants encoding different isoforms. [provided by RefSeq, Aug 2017]
+
+Alternative Name
+收起
+
+ZO1_HUMAN; Tight junction protein ZO-1; TJP1; Tight junction protein 1; Zona occludens protein 1; Zonula occludens protein 1;
+
+Reactivity
+收起
+
+Human
+
+Application
+收起
+
+WB,IF,ICC,FC
+
+Recommended Dilution
+收起
+
+WB 1:500-2000
+IF 1:100-1:400
+ICC 1:100-1:400
+FC 1:100
+
+Application Image
+收起
+WB
+	
+
+Sample: Lane 1: Human HeLa cell lysates Lane 2: Human A431 cell lysates Primary: Anti-ZO-1 (PC34023) at 1/1000 dilution Secondary: Goat Anti-Rabbit IgG at 1/20000 dilution Predicted band size: 191 kDa Observed band size: 245 kDa
+
+Molecular Weight
+收起
+
+191kD
+
+Gene ID
+收起
+
+7082
+
+UniProt Accession
+收起
+
+Q07157
+
+Database Link
+收起
+
+https://www.uniprot.org/uniprotkb/Q07157
+
+Subcellular Location
+收起
+
+Cell membrane; Peripheral membrane protein; Cytoplasmic side. Cell junction, tight junction. Cell junction. Cell junction, gap junction. Note=Moves from the cytoplasm to the cell membrane concurrently with cell-cell contact. Detected at the leading edge of migrating and wounded cells.
+
+Specificity
+收起
+
+The alpha-containing isoform is found in most epithelial cell junctions. The short isoform is found both in endothelial cells and the highly specialized epithelial junctions of renal glomeruli and Sertoli cells of the seminiferous tubules.
+
+Immunogen
+收起
+
+KLH conjugated synthetic peptide derived from human ZO-1
+
+Source
+收起
+
+Rabbit
+
+Clonality
+收起
+
+Polyclonal
+
+Isotype
+收起
+
+IgG
+
+Purification Method
+收起
+
+affinity purified by Protein A
+
+Formulation
+收起
+
+Liquid
+
+Buffer
+收起
+
+0.01M TBS (pH7.4) with 1% BSA, 0.02% Proclin300 and 50% Glycerol.
+
+Storage Conditions
+收起
+
+Store at -20℃ for one year. Avoid repeated freeze/thaw cycles. The lyophilized antibody is stable at room temperature for at least one month and for greater than a year when kept at -20°C. When reconstituted in sterile pH 7.4 0.01M PBS or diluent of antibody the antibody is stable for at least two weeks at 2-4℃.
+
+References
+收起
+Articles(4)
+咨询在线客服
+
+艾比玛特医药科技（上海）有限公司
+上海市徐汇区桂平路333号聚科生物园区1号楼1-3层
+
+邮箱：market@ab-mart.com
+
+应聘职位：hr@ab-mart.com
+
+订购专线：4006-123-828
+
+销售电话：13916964679（微信同号）
+
+技术支持：15618194176（微信同号）
+
+华南经销商负责（广东，广西，福建，海南）：
+程经理：手机18616261485（微信同号）
+华北经销商负责（北京，天津，河北）：
+徐经理：手机15618191473（微信同号）
+南方经销商负责：
+
+陆经理：手机13122837132（微信同号）
+北方及西南经销商负责：
+
+张经理：手机13122150513（微信同号）
+
+      微信客服
+
+沪ICP备17056956号-2    沪公网安备31010402336882号
+
+公司历史
+研究领域
+产品和服务
+技术讲座
+发表文献
+招贤纳才
+咨询客服

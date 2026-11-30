@@ -1,0 +1,258 @@
+一抗
+应用
+靶标种属
+联系我们
+货号直购
+登录
+Loading ...
+Primary Antibodies › ZO-1 Antibodies
+
+Invitrogen
+
+ZO-1 Polyclonal Antibody 
+ 高级验证
+ 85个已发表图片
+ 1,417 篇参考文献
+查看其他38个ZO-1抗体
+
+促销 
+
+货号 61-7300
+ 
+Price (CNY)
+5,875.00
+100 µg
+ 
+下单后预计有货时间 待定
+查看价格
+
+批量或定制请求
+添加到购物车
+ 说明书
+ 证书
+ 实验方案
+ 问题与答案
+ 技术支持
+ 3D 表位 新
+抗体检测数据 (11)
+已发表图片 (85)
+高级验证 (3)
+Application
+
+图: 1 / 99
+
+ZO-1 Antibody (61-7300) in WB
+Comparison of western blot performance was done using ZO-1 Polyclonal Antibody (Product # 61-7300) and a top-cited ZO-1 antibody. ZO-1 expression was detected at ~200 kDa in Fig. (a). Caco-2 whole cell extracts loaded at varied concentrations 30 µg (Lane 1), 20 µg (Lane 2), 10 µg (Lane 3) and 5 µg (Lane 4) were electrophoresed using NuPAGE™ 3 to 8%, Tris-Acetate, 1.0 mm, Mini Protein Gel (Product # EC6695BOX), 10-well. Resolved proteins were then transferred onto a nitrocellulose membrane (Product # IB33001) by iBlot™ 3 Western Blot Transf... View More
+
+Please note: We are reviewing Western blot images included in the antibody testing data in our catalog, including those provided by third parties. Unless expressly labeled or annotated as “raw-unedited”, Western blot images included in the antibody testing data in our catalog may have been edited, optimized or otherwise adjusted for presentation.
+
+产品信息
+应用
+建议稀释比
+已发表文章
+免疫印迹 (WB)
+0.01-2 µg/mL
+查看385篇已发表文章
+免疫组化 (IHC)
+2-5 µg/mL
+查看390篇已发表文章
+免疫组化（石蜡） (IHC (P))
+-
+查看65篇已发表文章
+免疫组织化学（多聚甲醛固定） (IHC (PFA))
+-
+查看3篇已发表文章
+免疫组化（冰冻） (IHC (F))
+-
+查看28篇已发表文章
+免疫组织化学（悬浮细胞） (IHC (Free))
+-
+查看2篇已发表文章
+免疫细胞化学 (ICC/IF)
+1-10 µg/mL
+查看479篇已发表文章
+流式细胞分析 (Flow)
+-
+查看3篇已发表文章
+酶联免疫吸附实验 (ELISA)
+Assay-dependent
+查看4篇已发表文章
+免疫沉淀 (IP)
+Assay-dependent
+查看15篇已发表文章
+染色质免疫沉淀 实验 (ChIP)
+-
+查看2篇已发表文章
+Proximity Ligation Assay (PLA) (PLA)
+-
+查看1篇已发表文章
+免疫电镜技术 (IM)
+-
+查看1篇已发表文章
+In Situ Hybridization (ISH)
+-
+查看1篇已发表文章
+其他PubMed (Misc)
+-
+查看38篇已发表文章
+产品规格
+种属反应
+Dog, Guinea pig, Human, Mouse, Non-human primate, Rat
+已发表种属
+Avian, Baboon, Bacteria, Bovine, C. elegans, Cat, Chicken, Cynomolgus monkey, Dog, Fish, Fruit fly, Guinea pig, Hamster, Horse, Human, Insect, Mouse, Non-human primate, Pig, Plant, Rabbit, Rat, Rhesus monkey, Sheep, Tag, Virus, Xenopus, Zebrafish
+宿主/亚型
+Rabbit / IgG
+分类
+Polyclonal
+类型
+Antibody
+抗原
+A 69 kD fusion protein(1) corresponding to amino acids 463-1109 of human ZO-1 cDNA.(2) This sequence lies N-terminal to the 80 amino acid region (the alpha-motif) present in the a+-isoform but absent in the a- isoform due to alternative splicing.
+3D表位/免疫原
+偶联物
+Unconjugated
+形式
+Liquid
+浓度
+0.25 mg/mL
+规格
+100 µg
+纯化类型
+Antigen affinity chromatography
+保存液
+PBS, pH 7.4
+内含物
+0.1% sodium azide
+保存条件
+-20°C
+运输条件
+Ambient (domestic); Wet ice (international)
+RRID
+AB_2533938
+产品详细信息
+
+61-7300 has been successfully used in Western blot, Immunoprecipitation, Immunofluorescence, ELISA and Immunohistochemistry.
+
+To achieve appropriate staining results on formalin-fixed, paraffin embedded tissue sections, protease Type XIV (Actinase E) pretreatment is required. The recommended dilution and incubation for protease is 1-2 mg/mL at 37°C for 10 minutes. Other enzyme and Heat Induced Epitope Retrieval pre-treatment methods may not be suitable for this particular antibody. Frozen sections have been successfully stained after fixation with acetone at 4°C.
+
+靶标信息
+
+ZO-1 forms complexes with either ZO-2 or ZO-3. In addition, these proteins can also associate with claudin, occludin and F-actin, at tight junction stands, where they provide a linkage between the actin cytoskeleton and the tight junction. ZO-1 expression is significantly reduced in many breast cancer lines. ZO-2 and ZO-3 are ubiquitously expressed within epithelial tight junctions, and unlike ZO-1, which is also expressed at cell junctions of cardiac myocytes, ZO-2 is not expressed in nonepithelial tissue. ZO-1 is a protein located on a cytoplasmic membrane surface of intercellular tight junctions. ZO-1 may be involved in signal transduction at cell-cell junctions. Two transcript variants encoding distinct isoforms have been identified for the ZO-1 gene. Diseases associated with ZO-1 dysfunction include Celiac Disease and Congenital Nephrotic Syndrome.
+
+仅用于科研。不用于诊断过程。未经明确授权不得转售。
+
+生物信息学
+
+蛋白别名: DKFZp686M05161; MGC133289; OTTHUMP00000174520; tight junction protein 1 (zona occludens 1); tight junction protein ZO-1; unnamed protein product; zona occludens 1; zona occludens protein 1; zonula occludens 1 protein; zonula occludens protein 1
+
+基因别名: ZO-1; ZO1
+
+UniProt ID: (Human) Q07157, (Dog) O97758, (Mouse) P39447, (Rat) A0A0G2K2P5
+
+Entrez Gene ID: (Human) 7082, (Dog) 403752, (Mouse) 21872, (Rat) 292994, (Guinea pig) 100718142
+
+功能
+protein binding
+cadherin binding
+cell adhesion molecule binding
+calmodulin binding
+beta-catenin binding
+protein domain specific binding
+ion channel binding
+connexin binding
+tight junction
+参与通路
+cell-cell junction assembly
+positive regulation of cell proliferation
+actin cytoskeleton organization
+positive regulation of cell migration
+actomyosin structure organization
+adherens junction maintenance
+maintenance of blood-brain barrier
+ameloblast differentiation
+negative regulation of apoptotic process
+cell-cell junction organization
+regulation of cytoskeleton organization
+negative regulation of stress fiber assembly
+protein localization to adherens junction
+establishment of endothelial intestinal barrier
+cell-cell adhesion
+protein localization to cell-cell junction
+regulation of cell junction assembly
+protein localization to bicellular tight junction
+positive regulation of sprouting angiogenesis
+positive regulation of maintenance of permeability of blood-brain barrier
+positive regulation of cell-cell adhesion mediated by cadherin
+regulation of bicellular tight junction assembly
+bicellular tight junction assembly
+cellular response to calcium ion
+blastocyst formation
+sensory perception of sound
+response to xenobiotic stimulus
+response to lipopolysaccharide
+negative regulation of vascular permeability
+response to ethanol
+response to magnetism
+cellular response to glucose stimulus
+性能保障
+
+只要您发现Invitrogen抗体在实验中的表现与网站或说明书的所述内容不符，您即可享受免费退换货服务。*
+
+了解更多
+随时为您服务
+
+获取常见问题的专家解答，或者直接联系我们的技术专家，咨询应用、设备、常规产品使用问题。
+
+联系技术支持
+订购
+订单状态查询
+订单支持
+货号直购
+现货供应中心
+电子采购
+支持
+帮助&支持
+联系我们 - 400 820 8982
+仪器咨询与报价
+技术支持中心
+查找文件&证书
+渠道合作伙伴授权查询
+报告网站问题
+资源
+学习中心
+促销
+活动&研讨会
+社交媒体
+关于赛默飞
+关于我们
+招聘 
+投资者关系 
+新闻 
+社会责任 
+商标
+政策和通知
+品牌
+Thermo Scientific
+Applied Biosystems
+Invitrogen
+Gibco
+Ion Torrent
+Unity Lab Services
+Patheon
+PPD
+服务条款 个人信息保护政策 定价和运输保险政策 
+Cookie 喜好设置
+
+Cookie设置
+
+我们以及我们的关联方和供应商使用 cookie 及类似技术来运营我们的网站、识别网站的访问者、保障安全登录和收集统计数据以优化网站功能，并提供根据您的兴趣为您量身定制网站内容。点击‘Accept All’（全部接受）以接受所有 cookie 并直接跳转至网站，或点击‘Manage Settings’（管理设置）以查看 cookie 类型的详细说明，并选择是否在网站上接受某些 cookie。
+管理设置
+接受全部
+© 2006-2026 Thermo Fisher Scientific Inc. All rights reserved. All trademarks are the property of Thermo Fisher Scientific and its subsidiaries unless otherwise specified.
+China | 中国
+Select Language:
+China | 中国 - 中文简体 | Simplified Chinese
+China | 中国 - English
+Go
+本网站销售的所有产品均不得用于人类或动物之临床诊断或治疗，仅可用于工业或者科研等非医疗目的。
+经营证照公示 | ICP备案号：沪ICP备11003924号 | 沪公网安备 31011502006935号

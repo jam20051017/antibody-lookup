@@ -1,0 +1,1111 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>GAPDH抗体[mAbcam 9484] - Loading Control (ab9484)| Abcam中文官网</title>
+    <link rel="canonical" href="https://www.abcam.cn/products/primary-antibodies/gapdh-antibody-mabcam-9484-loading-control-ab9484">
+    <meta name="description" content="小鼠单克隆GAPDH抗体[mAbcam 9484]，经免疫组织化学、 蛋白质印迹验证、并经人、 小鼠、 大鼠样本检测。被821篇文献引用。">
+    <meta property="og:title" content="GAPDH抗体[mAbcam 9484] - Loading Control (ab9484)| Abcam中文官网">
+    <meta property="og:description" content="小鼠单克隆GAPDH抗体[mAbcam 9484]，经免疫组织化学、 蛋白质印迹验证、并经人、 小鼠、 大鼠样本检测。被821篇文献引用。">
+    <meta property="og:url" content="https://www.abcam.cn/products/primary-antibodies/gapdh-antibody-mabcam-9484-loading-control-ab9484">
+    <meta property="og:image" content="https://content.abcam.com/products/images/gapdh-antibody-mabcam-9484-loading-control-ab9484--western-blot-img121613.jpg/_jcr_content/renditions/webp-768.webp">
+    <meta property="og:image:secure_url" content="https://content.abcam.com/products/images/gapdh-antibody-mabcam-9484-loading-control-ab9484--western-blot-img121613.jpg/_jcr_content/renditions/webp-768.webp">
+    <meta property="og:image:alt" content="Western blot - Anti-GAPDH antibody [mAbcam 9484] - Loading Control (AB9484)">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="GAPDH抗体[mAbcam 9484] - Loading Control (ab9484)| Abcam中文官网">
+    <meta name="twitter:description" content="小鼠单克隆GAPDH抗体[mAbcam 9484]，经免疫组织化学、 蛋白质印迹验证、并经人、 小鼠、 大鼠样本检测。被821篇文献引用。">
+    <meta name="twitter:image" content="https://content.abcam.com/products/images/gapdh-antibody-mabcam-9484-loading-control-ab9484--western-blot-img121613.jpg/_jcr_content/renditions/webp-768.webp">
+    <meta name="published-time" content="2026-10-10T02:41:17">
+    <meta name="modified-time" content="2026-10-10T02:41:17">
+    <meta name="published-pim" content="2004-11-03T10:41:00">
+    <meta name="category-type" content="Primary Antibodies">
+    <meta name="product-slug" content="gapdh-antibody-mabcam-9484-loading-control-ab9484">
+    <meta name="product-seo-level-one" content="primary-antibodies">
+    <meta name="product-id" content="AB9484">
+    <meta name="clickableuri" content="/en-us/products/primary-antibodies/gapdh-antibody-mabcam-9484-loading-control-ab9484">
+    <meta name="pageurl" content="/en-us/products/primary-antibodies/gapdh-antibody-mabcam-9484-loading-control-ab9484">
+    <meta name="template" content="product-detail-page">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org/",
+  "@type": "Product",
+  "name": "GAPDH抗体[mAbcam 9484] - Loading Control (ab9484)| Abcam中文官网",
+  "description": "小鼠单克隆GAPDH抗体[mAbcam 9484]，经免疫组织化学、 蛋白质印迹验证、并经人、 小鼠、 大鼠样本检测。被821篇文献引用。",
+  "brand": {
+    "@type": "Brand",
+    "name": "Abcam Limited"
+  },
+  "sku": "AB9484",
+  "offers": {
+    "@type": "Offer",
+    "url": "https://www.abcam.cn/products/primary-antibodies/gapdh-antibody-mabcam-9484-loading-control-ab9484",
+    "priceCurrency": "CNY",
+    "price": "1386",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition",
+    "seller": {
+      "@type": "Organization",
+      "name": "Abcam Trading (Shanghai) Co., Ltd."
+    }
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5",
+    "bestRating": "5",
+    "worstRating": "1",
+    "reviewCount": "56",
+    "ratingCount": "56"
+  },
+  "image": [
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://content.abcam.com/products/images/gapdh-antibody-mabcam-9484-loading-control-ab9484--western-blot-img121613.jpg",
+      "name": "Western blot - Anti-GAPDH antibody [mAbcam 9484] - Loading Control (AB9484)",
+      "creator": {
+        "@type": "Organization",
+        "name": "Abcam Limited"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://content.abcam.com/products/images/gapdh-antibody-mabcam-9484-loading-control-ab9484--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img26272.jpg",
+      "name": "Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-GAPDH antibody [mAbcam 9484] - Loading Control (AB9484)",
+      "creator": {
+        "@type": "Organization",
+        "name": "Abcam Limited"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://content.abcam.com/products/images/gapdh-antibody-mabcam-9484-loading-control-ab9484--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img453740.jpg",
+      "name": "Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-GAPDH antibody [mAbcam 9484] - Loading Control (AB9484)",
+      "creator": {
+        "@type": "Organization",
+        "name": "Abcam Limited"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://content.abcam.com/products/images/gapdh-antibody-mabcam-9484-loading-control-ab9484--western-blot-img143162.jpg",
+      "name": "Western blot - Anti-GAPDH antibody [mAbcam 9484] - Loading Control (AB9484)",
+      "creator": {
+        "@type": "Organization",
+        "name": "Abcam Limited"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://content.abcam.com/products/images/gapdh-antibody-mabcam-9484-loading-control-ab9484--western-blot-img93320.jpg",
+      "name": "Western blot - Anti-GAPDH antibody [mAbcam 9484] - Loading Control (AB9484)",
+      "creator": {
+        "@type": "Organization",
+        "name": "Abcam Limited"
+      }
+    }
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Storage buffer",
+      "value": "pH: 7.4\nPreservative: 0.02% Sodium azide\nConstituents: PBS, 6.97% L-Arginine"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Isotype",
+      "value": "IgG2b"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Clonality",
+      "value": "Monoclonal"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Form",
+      "value": "Liquid"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Reactive species",
+      "value": [
+        "Mouse",
+        "Rat",
+        "Chicken",
+        "Cow",
+        "Human",
+        "Pig",
+        "Xenopus laevis",
+        "Chinese hamster"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Host species",
+      "value": "Mouse"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Applications",
+      "value": [
+        "WB",
+        "IHC-P"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Citation Count",
+      "value": 978
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Concentration",
+      "value": "1 mg/mL"
+    }
+  ],
+  "isRelatedTo": [
+    {
+      "@type": "Product",
+      "url": "https://www.abcam.cn/products/primary-antibodies/hrp-gapdh-antibody-epr6256-loading-control-ab185059"
+    },
+    {
+      "@type": "Product",
+      "url": "https://www.abcam.cn/products/primary-antibodies/gapdh-antibody-epr6256-loading-control-ab128915"
+    },
+    {
+      "@type": "Product",
+      "url": "https://www.abcam.cn/products/primary-antibodies/gapdh-antibody-epr16891-loading-control-ab181602"
+    },
+    {
+      "@type": "Product",
+      "url": "https://www.abcam.cn/products/primary-antibodies/alexa-fluor-555-gapdh-antibody-epr16884-ab206629"
+    },
+    {
+      "@type": "Product",
+      "url": "https://www.abcam.cn/products/primary-antibodies/hrp-gapdh-antibody-epr16891-loading-control-ab201822"
+    }
+  ]
+}</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="preload" href="/eds/styles/styles.css" as="style">
+    <link rel="preload" href="/eds/placeholders.json" as="fetch" crossorigin=""><!-- TRANSLATION SCRIPT (runs before main JS) -->
+    <script>
+  (function () {
+    function getLocale() {
+      const host = window.location.hostname;
+      const pathname = window.location.pathname;
+      const pathLocale = pathname.split('/')[1]?.toLowerCase();
+      if (pathLocale === 'jp-ja') return 'ja-jp';
+      if (pathLocale === 'ko-kr' || pathLocale === 'ko') return 'ko';
+      if (host.includes('.co.jp') || host.includes('-jp')) return 'ja-jp';
+      if (host.includes('.cn') || host.includes('-cn')) return 'zh-cn';
+      const locale = pathname.split('/')[1];
+      return locale ? locale.toLowerCase() : 'en-us';
+    }
+
+    function getContentLanguage(locale) {
+      const normalizedLocale = (locale || '').toLowerCase();
+      // Live locales for content-language. Add future locales here.
+      const contentLanguageByLocale = {
+        ko: 'ko',
+        'ko-kr': 'ko',
+        // 'en-us': 'en',
+        // 'zh-cn': 'zh',
+        // 'ja-jp': 'ja',
+        // 'jp-ja': 'ja',
+      };
+
+      return contentLanguageByLocale[normalizedLocale] || '';
+    }
+
+    const locale = getLocale();
+    const contentLanguage = getContentLanguage(locale);
+    if (contentLanguage) {
+      const meta = document.createElement('meta');
+      meta.setAttribute('http-equiv', 'content-language');
+      meta.setAttribute('content', contentLanguage);
+      document.head.appendChild(meta);
+    }
+
+    if (locale !== 'en-us') {
+      const script = document.createElement('script');
+      script.src = 'https://www.onelink-edge.com/moxie.min.js';
+      script.setAttribute('referrerpolicy', 'no-referrer-when-downgrade');
+      script.setAttribute('type', 'text/javascript');
+      script.setAttribute('data-oljs', locale === 'ja-jp' || locale === 'zh-cn' ? 'P40B9-6A17-377D-0038' : 'P2CB2-36A8-D4D6-47C9');
+      document.head.appendChild(script);
+    }
+  })();
+</script>
+    <script src="/eds/scripts/aem.js" type="module"></script>
+    <script src="/eds/scripts/scripts.js" type="module"></script>
+    <link rel="stylesheet" href="/eds/styles/styles.css">
+    <noscript>
+      <style>
+    body {
+      display: block;
+    }
+  </style>
+      <div class="js-disabled-warning" style="text-align: center; padding: 20px;">JavaScript is disabled in your browser. Please enable JavaScript to view this website.</div>
+    </noscript>
+  </head>
+  <body>
+    <header></header>
+    <main>
+      <div>
+        <div class="breadcrumb">
+          <div>
+            <div></div>
+          </div>
+        </div>
+        <div class="product-header reduced-width">
+          <div>
+            <div><em>AB9484</em></div>
+            <div>
+              <h1 id="anti-gapdh-抗体-mabcam-9484---loading-control">Anti-GAPDH 抗体 [mAbcam 9484] - Loading Control</h1>
+              <h2 id="anti-gapdh-antibody-mabcam-9484---loading-control">Anti-GAPDH antibody [mAbcam 9484] - Loading Control</h2>
+              <ul>
+                <li>BOND RX™ Validated</li>
+                <li>Lab Essentials</li>
+                <li><a href="#">了解详情</a></li>
+              </ul>
+              <p><em>5</em></p>
+              <p></p>
+              <p><em>(56 Reviews)</em></p>
+              <p>|</p>
+              <p><em>(978 Publications)</em></p>
+            </div>
+            <div>
+              <p>Anti-GAPDH antibody [mAbcam 9484] - Loading Control (ab9484) is a mouse monoclonal antibody detecting GAPDH in <strong>Western Blot, IHC-P</strong>. Suitable for <strong>Chicken, Chinese hamster, Cow, Human, Mouse, Pig, Rat, Xenopus laevis</strong>.<br><br>- Over 870 publications<br>- Trusted since 2004</p>
+              <p>查看别名</p>
+              <p>GAPD, CDABP0047, OK/SW-cl.12, GAPDH, Glyceraldehyde-3-phosphate dehydrogenase, Peptidyl-cysteine S-nitrosylase GAPDH</p>
+            </div>
+          </div>
+        </div>
+        <div class="product-overview reduced-width">
+          <div>
+            <div>5 Images</div>
+          </div>
+          <div>
+            <div>
+              <img src="https://content.abcam.com/products/images/gapdh-antibody-mabcam-9484-loading-control-ab9484--western-blot-img121613.jpg/_jcr_content/renditions/webp-768.webp" alt="Western blot - Anti-GAPDH antibody [mAbcam 9484] - Loading Control (AB9484)" loading="lazy">
+            </div>
+            <div>
+              <ul>
+                <li>WB</li>
+              </ul>
+              <p><strong>Unknown</strong></p>
+              <h6 id="western-blot---anti-gapdh-antibody-mabcam-9484---loading-control-ab9484">Western blot - Anti-GAPDH antibody [mAbcam 9484] - Loading Control (AB9484)</h6>
+              <p>The membrane 1-5 was blocked in 5% milk (1 hour). The membrane 6-10 was blocked in 5% BSA (1 hour). Milk is not a suitable blocking agent and significantly decreases the signal on the membrane.</p>
+              <p>All lanes:</p>
+              <p>Western blot - Anti-GAPDH antibody [mAbcam 9484] - Loading Control (ab9484) at 1/1000 dilution</p>
+              <p>Lanes 1 and 6:</p>
+              <p>HeLa (Human epithelial carcinoma cell line) Nuclear Lysate at 20 µg</p>
+              <p>Lanes 2 and 7:</p>
+              <p>HeLa (Human epithelial carcinoma cell line) Whole Cell Lysate at 20 µg</p>
+              <p>Lanes 3 and 8:</p>
+              <p>Western blot - A-431 whole cell lysate (&#x3C;a href='/products/cell-lysates/a-431-whole-cell-lysate-ab7909'>ab7909&#x3C;/a>) at 20 µg</p>
+              <p>Lanes 4 and 9:</p>
+              <p>Western blot - Jurkat whole cell lysate (&#x3C;a href='/products/cell-lysates/jurkat-whole-cell-lysate-ab7899'>ab7899&#x3C;/a>) at 20 µg</p>
+              <p>Lanes 5 and 10:</p>
+              <p>Western blot - HEK-293 whole cell lysate (&#x3C;a href='/products/cell-lysates/hek-293-whole-cell-lysate-ab7902'>ab7902&#x3C;/a>) at 20 µg</p>
+              <p><strong>Secondary</strong></p>
+              <p>All lanes:</p>
+              <p>Goat anti-Mouse (HRP conjugated) at 1/5000 dilution</p>
+              <p>Predicted band size: 36 kDa</p>
+              <p>Observed band size: 40 kDa</p>
+              <p><em>false</em></p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <img src="https://content.abcam.com/products/images/gapdh-antibody-mabcam-9484-loading-control-ab9484--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img26272.jpg/_jcr_content/renditions/webp-768.webp" alt="Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-GAPDH antibody [mAbcam 9484] - Loading Control (AB9484)" loading="lazy">
+            </div>
+            <div>
+              <ul>
+                <li>IHC-P</li>
+              </ul>
+              <p><strong>Unknown</strong></p>
+              <h6 id="immunohistochemistry-formalinpfa-fixed-paraffin-embedded-sections---anti-gapdh-antibody-mabcam-9484---loading-control-ab9484">Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-GAPDH antibody [mAbcam 9484] - Loading Control (AB9484)</h6>
+              <p>IHC image of GAPDH staining in human liver FFPE section, performed on a Bond<sup>TM</sup> system using the standard protocol F. The section was pre-treated using heat mediated antigen retrieval with sodium citrate buffer (pH6, epitope retrieval solution 1) for 20 mins. The section was then incubated with ab9484, 5µg/ml, for 8 mins at room temperature and detected using an HRP conjugated compact polymer system. DAB was used as the chromogen. The section was then counterstained with haematoxylin and mounted with DPX.</p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <img src="https://content.abcam.com/products/images/gapdh-antibody-mabcam-9484-loading-control-ab9484--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img453740.jpg/_jcr_content/renditions/webp-768.webp" alt="Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-GAPDH antibody [mAbcam 9484] - Loading Control (AB9484)" loading="lazy">
+            </div>
+            <div>
+              <ul>
+                <li>IHC-P</li>
+              </ul>
+              <p><strong>Lab</strong></p>
+              <h6 id="immunohistochemistry-formalinpfa-fixed-paraffin-embedded-sections---anti-gapdh-antibody-mabcam-9484---loading-control-ab9484-1">Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-GAPDH antibody [mAbcam 9484] - Loading Control (AB9484)</h6>
+              <p>Immunohistochemical analysis of formalin fixed paraffin embedded human liver labelling Cleaved GAPDH with ab9484 at a concentration of 3µg/ml. The immunostaining was performed on a Ventana DISCOVERY ULTRA (Roche Tissue Diagnostics) instrument with a OptiView DAB IHC Detection Kit. Heat mediated antigen retrieval was performed with DISCOVERY cell conditioning solution (CC1) 100°C, pH8.5 for 32mins. ab9484 Anti-GAPDH antibody [mAbcam 9484] was incubated for 16mins at 37°C. Sections were counterstained with Hematoxylin II. Image inset shows absence of staining in secondary antibody only control.</p>
+              <p>Customers are encouraged to optimise antigen retrieval conditions, antibody concentration, incubation times and temperature for best results in their own IHC assay workflow (automated and manual).</p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <img src="https://content.abcam.com/products/images/gapdh-antibody-mabcam-9484-loading-control-ab9484--western-blot-img143162.jpg/_jcr_content/renditions/webp-768.webp" alt="Western blot - Anti-GAPDH antibody [mAbcam 9484] - Loading Control (AB9484)" loading="lazy">
+            </div>
+            <div>
+              <ul>
+                <li>WB</li>
+              </ul>
+              <p><strong>Unknown</strong></p>
+              <h6 id="western-blot---anti-gapdh-antibody-mabcam-9484---loading-control-ab9484-1">Western blot - Anti-GAPDH antibody [mAbcam 9484] - Loading Control (AB9484)</h6>
+              <p>The membrane was blocked in 5% BSA in TBST for 1 hour, then incubated for 1 hour in primary antibody diluted in TBST.</p>
+              <p>All lanes:</p>
+              <p>Western blot - Anti-GAPDH antibody [mAbcam 9484] - Loading Control (ab9484) at 1/5000 dilution</p>
+              <p>Lane 1:</p>
+              <p>Hela whole cell (Human)</p>
+              <p>Lane 2:</p>
+              <p>3T3 cell (Mouse)</p>
+              <p>Lane 3:</p>
+              <p>Rat brain</p>
+              <p>Lane 4:</p>
+              <p>Xenopus laevis embryo</p>
+              <p>Lane 5:</p>
+              <p>Chicken Liver</p>
+              <p>Lane 6:</p>
+              <p>EBTr cell (Cow)</p>
+              <p>Lane 7:</p>
+              <p>CHO cell (Chinese hamster)</p>
+              <p>Lane 8:</p>
+              <p>Pig liver</p>
+              <p><strong>Secondary</strong></p>
+              <p>All lanes:</p>
+              <p>Western blot - Rabbit Anti-Mouse IgG H&#x26;L (HRP) (&#x3C;a href='/products/secondary-antibodies/rabbit-mouse-igg-h-l-hrp-ab6728'>ab6728&#x3C;/a>) at 1/5000 dilution</p>
+              <p>Predicted band size: 36 kDa</p>
+              <p>Observed band size: 40 kDa</p>
+              <p><em>false</em></p>
+              <p>Exposure time: 10s</p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <img src="https://content.abcam.com/products/images/gapdh-antibody-mabcam-9484-loading-control-ab9484--western-blot-img93320.jpg/_jcr_content/renditions/webp-768.webp" alt="Western blot - Anti-GAPDH antibody [mAbcam 9484] - Loading Control (AB9484)" loading="lazy">
+            </div>
+            <div>
+              <ul>
+                <li>WB</li>
+              </ul>
+              <p><strong>Lab</strong></p>
+              <h6 id="western-blot---anti-gapdh-antibody-mabcam-9484---loading-control-ab9484-2">Western blot - Anti-GAPDH antibody [mAbcam 9484] - Loading Control (AB9484)</h6>
+              <p>This blot was produced using a 4-12% Bis-tris gel under the MOPS buffer system. The gel was run at 200V for 50 minutes before being transferred onto a Nitrocellulose membrane at 30V for 70 minutes. The membrane was then blocked for an hour using 2% Bovine Serum Albumin before being incubated with ab9484 overnight at 4°C. Antibody binding was detected using an anti-rabbit antibody conjugated to HRP, and visualised using ECL development solution <a href="/products/assay-kits/ecl-substrate-kit-high-sensitivity-ab133406">ab133406</a></p>
+              <p>All lanes:</p>
+              <p>Western blot - Anti-GAPDH antibody [mAbcam 9484] - Loading Control (ab9484) at 1 µg/mL</p>
+              <p>Lane 1:</p>
+              <p>HeLa Whole Cell Lysate at 20 µg</p>
+              <p>Lane 2:</p>
+              <p>NIH 3T3 Whole Cell Lysate at 20 µg</p>
+              <p>Lane 3:</p>
+              <p>PC12 Whole Cell Lysate at 20 µg</p>
+              <p><strong>Secondary</strong></p>
+              <p>All lanes:</p>
+              <p>Goat polyclonal to Mouse IgG - H&#x26;L - Pre-Adsorbed (HRP) at 1/5000 dilution</p>
+              <p>Predicted band size: 36 kDa</p>
+              <p><em>true</em></p>
+              <p>Exposure time: 1min</p>
+            </div>
+          </div>
+        </div>
+        <div class="product-variations reduced-width">
+          <div>
+            <div>
+              <h3 id="不同偶联物与剂型-4">不同偶联物与剂型 (4)</h3>
+            </div>
+          </div>
+          <div>
+            <div>
+              <ul>
+                <li>
+                  <p><em>665</em> <a href="/products/primary-antibodies/alexa-fluor-647-gapdh-antibody-mabcam-9484-ab196697">Alexa Fluor® 647</a></p>
+                  <p>Alexa Fluor® 647 Anti-GAPDH antibody [mAbcam 9484]</p>
+                </li>
+                <li>
+                  <p><em>702</em> <a href="/products/primary-antibodies/alexa-fluor-680-gapdh-antibody-mabcam-9484-loading-control-ab184095">Alexa Fluor® 680</a></p>
+                  <p>Alexa Fluor® 680 Anti-GAPDH antibody [mAbcam 9484] - Loading Control</p>
+                </li>
+                <li>
+                  <p><em>805</em> <a href="/products/primary-antibodies/alexa-fluor-790-gapdh-antibody-mabcam-9484-loading-control-ab184578">Alexa Fluor® 790</a></p>
+                  <p>Alexa Fluor® 790 Anti-GAPDH antibody [mAbcam 9484] - Loading Control</p>
+                </li>
+                <li>
+                  <p><a href="/products/primary-antibodies/hrp-gapdh-antibody-mabcam-9484-loading-control-ab9482">HRP</a></p>
+                  <p>HRP Anti-GAPDH antibody [mAbcam 9484] - Loading Control</p>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="product-keyfacts pdp-key-facts reduced-width expand-block">
+          <div>
+            <div>
+              <h3 id="关键信息">关键信息</h3>
+            </div>
+          </div>
+          <div>
+            <div>
+              <h6 id="宿主种属">宿主种属</h6>
+              <p>Mouse</p>
+            </div>
+            <div>
+              <h6 id="克隆">克隆</h6>
+              <p>Monoclonal</p>
+            </div>
+            <div>
+              <h6 id="克隆号">克隆号</h6>
+              <p>mAbcam 9484</p>
+            </div>
+            <div>
+              <h6 id="亚型">亚型</h6>
+              <p>IgG2b</p>
+            </div>
+            <div>
+              <h6 id="轻链类型">轻链类型</h6>
+              <p>kappa</p>
+            </div>
+            <div>
+              <h6 id="不含载体蛋白">不含载体蛋白</h6>
+              <p>No</p>
+            </div>
+            <div>
+              <h6 id="反应种属">反应种属</h6>
+              <p>Mouse, Rat, Chicken, Cow, Human, Pig, Xenopus laevis, Chinese hamster</p>
+            </div>
+            <div>
+              <h6 id="应用">应用</h6>
+              <p>WB, IHC-P</p>
+              <p><a href="#">applications</a></p>
+            </div>
+            <div>
+              <h6 id="免疫原">免疫原</h6>
+              <p>The exact immunogen used to generate this antibody is proprietary information.</p>
+            </div>
+            <div>
+              <h6 id="特异性">特异性</h6>
+              <p>&#x3C;p>In western blot, this product typically gives a lower signal in rat lysates compared to human and mouse lysates.&#x3C;/p></p>
+            </div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="related-products reduced-width">
+          <div>
+            <div>
+              <h3 id="替代产品">替代产品</h3>
+            </div>
+            <div>
+              <h5 id="primary-antibodies">Primary Antibodies</h5>
+              <p>AB185059</p>
+              <p><a href="/products/primary-antibodies/hrp-gapdh-antibody-epr6256-loading-control-ab185059">HRP Anti-GAPDH antibody [EPR6256] - Loading Control</a></p>
+              <p></p>
+              <p><em>RabMAb|Recombinant</em></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/hrp-gapdh-antibody-epr6256-loading-control-ab185059--western-blot-img78510.jpg" alt="Western blot - HRP Anti-GAPDH antibody [EPR6256] - Loading Control (AB185059)" loading="lazy">
+              </p>
+              <ul>
+                <li>5</li>
+                <li>2</li>
+              </ul>
+            </div>
+            <div>
+              <h5 id="primary-antibodies-1">Primary Antibodies</h5>
+              <p>AB128915</p>
+              <p><a href="/products/primary-antibodies/gapdh-antibody-epr6256-loading-control-ab128915">Anti-GAPDH antibody [EPR6256] - Loading Control</a></p>
+              <p></p>
+              <p><em>20ul selling size|RabMAb|Recombinant|Lab Essentials|Trial Size</em></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/gapdh-antibody-epr6256-loading-control-ab128915--flow-cytometry-intracellular-img26648.jpg" alt="Flow Cytometry (Intracellular) - Anti-GAPDH antibody [EPR6256] - Loading Control (AB128915)" loading="lazy">
+              </p>
+              <ul>
+                <li>5</li>
+                <li>11</li>
+              </ul>
+            </div>
+            <div>
+              <h5 id="primary-antibodies-2">Primary Antibodies</h5>
+              <p>AB181602</p>
+              <p><a href="/products/primary-antibodies/gapdh-antibody-epr16891-loading-control-ab181602">Anti-GAPDH antibody [EPR16891] - Loading Control</a></p>
+              <p></p>
+              <p><em>KD Validated|RabMAb|Recombinant|Lab Essentials|20ul selling size</em></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/gapdh-antibody-epr16891-loading-control-ab181602--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img117949.jpg" alt="Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-GAPDH antibody [EPR16891] - Loading Control (AB181602)" loading="lazy">
+              </p>
+              <ul>
+                <li>5</li>
+                <li>23</li>
+              </ul>
+            </div>
+            <div>
+              <h5 id="primary-antibodies-3">Primary Antibodies</h5>
+              <p>AB206629</p>
+              <p><a href="/products/primary-antibodies/alexa-fluor-555-gapdh-antibody-epr16884-ab206629">Alexa Fluor® 555 Anti-GAPDH antibody [EPR16884]</a></p>
+              <p></p>
+              <p><em>RabMAb|Recombinant</em></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/alexa-fluor-555-gapdh-antibody-epr16884-ab206629--immunocytochemistry-immunofluorescence-img38517.jpg" alt="Immunocytochemistry/ Immunofluorescence - Alexa Fluor® 555 Anti-GAPDH antibody [EPR16884] (AB206629)" loading="lazy">
+              </p>
+              <ul>
+                <li>0</li>
+                <li>0</li>
+              </ul>
+            </div>
+            <div>
+              <h5 id="primary-antibodies-4">Primary Antibodies</h5>
+              <p>AB201822</p>
+              <p><a href="/products/primary-antibodies/hrp-gapdh-antibody-epr16891-loading-control-ab201822">HRP Anti-GAPDH antibody [EPR16891] - Loading Control</a></p>
+              <p></p>
+              <p><em>RabMAb|Recombinant</em></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/hrp-gapdh-antibody-epr16891-loading-control-ab201822--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img77199.jpg" alt="Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - HRP Anti-GAPDH antibody [EPR16891] - Loading Control (AB201822)" loading="lazy">
+              </p>
+              <ul>
+                <li>0</li>
+                <li>0</li>
+              </ul>
+            </div>
+          </div>
+          <div>
+            <div>
+              <h3 id="搭配使用产品">搭配使用产品</h3>
+            </div>
+            <div>
+              <h5 id="reagents-controls--accessories">Reagents, Controls &#x26; Accessories</h5>
+              <p>AB116028</p>
+              <p><a href="/products/standards/prestained-protein-ladder-broad-molecular-weight-10-245-kda-ab116028">Prestained Protein Ladder - Broad molecular weight (10 - 245 kDa)</a></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/prestained-protein-ladder-broad-molecular-weight-10-245-kda-ab116028--sds-page-img81792.jpg" alt="SDS-PAGE - Prestained Protein Ladder - Broad molecular weight (10 - 245 kDa) (AB116028)" loading="lazy">
+              </p>
+              <ul>
+                <li>5</li>
+                <li>3</li>
+              </ul>
+            </div>
+            <div>
+              <h5 id="reagents-controls--accessories-1">Reagents, Controls &#x26; Accessories</h5>
+              <p>AB119211</p>
+              <p><a href="/products/reagents/instantblue-coomassie-protein-stain-isb1l-ab119211">InstantBlue® Coomassie Protein Stain (ISB1L)</a></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/instantblue-coomassie-protein-stain-isb1l-ab119211--western-blot-img107215.jpg" alt="Western blot - InstantBlue® Coomassie Protein Stain (ISB1L) (AB119211)" loading="lazy">
+              </p>
+              <ul>
+                <li>5</li>
+                <li>5</li>
+              </ul>
+            </div>
+            <div>
+              <h5 id="sample-prep--detection-kits">Sample Prep &#x26; Detection Kits</h5>
+              <p>AB269822</p>
+              <p><a href="/products/conjugation-kits/alexa-fluor-594-conjugation-kit-fast-lightning-link-ab269822">Alexa Fluor® 594 Conjugation Kit (Fast) - Lightning-Link®</a></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/alexa-fluor-594-conjugation-kit-fast-lightning-link-ab269822--schematic-diagram-img450545.jpg" alt="Schematic Diagram - Alexa Fluor® 594 Conjugation Kit (Fast) - Lightning-Link® (AB269822)" loading="lazy">
+              </p>
+              <ul>
+                <li>5</li>
+                <li>1</li>
+              </ul>
+            </div>
+            <div>
+              <h5 id="primary-antibodies-5">Primary Antibodies</h5>
+              <p>AB115777</p>
+              <p><a href="/products/primary-antibodies/beta-actin-antibody-sp124-cytoskeleton-marker-ab115777">Anti-beta Actin antibody [SP124] - Cytoskeleton Marker</a></p>
+              <p></p>
+              <p><em>20ul selling size|RabMAb|Lab Essentials|Recombinant</em></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/beta-actin-antibody-sp124-cytoskeleton-marker-ab115777--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img64422.jpg" alt="Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-beta Actin antibody [SP124] - Cytoskeleton Marker (AB115777)" loading="lazy">
+              </p>
+              <ul>
+                <li>4</li>
+                <li>1</li>
+              </ul>
+            </div>
+            <div>
+              <h5 id="primary-antibodies-6">Primary Antibodies</h5>
+              <p>AB16667</p>
+              <p><a href="/products/primary-antibodies/ki67-antibody-sp6-ab16667">Anti-Ki67 antibody [SP6]</a></p>
+              <p></p>
+              <p><em>BOND RX™ Validated|KO Validated|RabMAb|Advanced Validation|Recombinant|20ul selling size</em></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/ki67-antibody-sp6-ab16667--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img417456.jpg" alt="Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Ki67 antibody [SP6] (AB16667)" loading="lazy">
+              </p>
+              <ul>
+                <li>5</li>
+                <li>133</li>
+              </ul>
+            </div>
+            <div>
+              <h5 id="primary-antibodies-7">Primary Antibodies</h5>
+              <p>AB32503</p>
+              <p><a href="/products/primary-antibodies/bax-antibody-e63-ab32503">Anti-Bax antibody [E63]</a></p>
+              <p></p>
+              <p><em>BOND RX™ Validated|20ul selling size|RabMAb|Recombinant|KO Validated</em></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/bax-antibody-e63-ab32503--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img77283.jpg" alt="Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Bax antibody [E63] (AB32503)" loading="lazy">
+              </p>
+              <ul>
+                <li>4</li>
+                <li>12</li>
+              </ul>
+            </div>
+            <div>
+              <h5 id="primary-antibodies-8">Primary Antibodies</h5>
+              <p>AB183734</p>
+              <p><a href="/products/primary-antibodies/gfp-antibody-epr14104-ab183734">Anti-GFP antibody [EPR14104]</a></p>
+              <p></p>
+              <p><em>RabMAb|Recombinant|Lab Essentials|20ul selling size</em></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/gfp-antibody-epr14104-ab183734--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img118591.jpg" alt="Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-GFP antibody [EPR14104] (AB183734)" loading="lazy">
+              </p>
+              <ul>
+                <li>5</li>
+                <li>24</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-reactivity reduced-width">
+          <div>
+            <div>
+              <h3 id="反应性数据">反应性数据</h3>
+            </div>
+          </div>
+          <div>
+            <div>{ "title": "Reactivity Data", "filters": { "stats": ["", "Species", "Dilution Info", "Notes"], "tabs": { "all-applications": {"fullname" : "All Applications", "shortname": "All Applications"}, "WB" : {"fullname" : "Western blot", "shortname":"WB"}, "IHCP" : {"fullname" : "Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections)", "shortname":"IHC-P"} }, "product-promise": { "all": "all", "testedAndGuaranteed": "tested", "guaranteed": "expected", "predicted": "predicted", "notRecommended": "not-recommended" } }, "values": { "Human": { "WB-species-checked": "testedAndGuaranteed", "WB-species-dilution-info": "0.1-1 µg/mL", "WB-species-notes": "&#x3C;p>Do not block with milk. Block with 5% BSA for 1 hour. Our labs have thoroughly investigated the blocking conditions for this antibody. We found that milk significantly decreases the signal and is therefore not a suitable blocking agent for this antibody (see images).&#x3C;/p>", "IHCP-species-checked": "testedAndGuaranteed", "IHCP-species-dilution-info": "5 µg/mL", "IHCP-species-notes": "&#x3C;p>&#x3C;/p> Perform heat-mediated antigen retrieval before commencing with IHC staining protocol." }, "Mouse": { "WB-species-checked": "testedAndGuaranteed", "WB-species-dilution-info": "0.1-1 µg/mL", "WB-species-notes": "&#x3C;p>Do not block with milk. Block with 5% BSA for 1 hour. Our labs have thoroughly investigated the blocking conditions for this antibody. We found that milk significantly decreases the signal and is therefore not a suitable blocking agent for this antibody (see images).&#x3C;/p>", "IHCP-species-checked": "guaranteed", "IHCP-species-dilution-info": "", "IHCP-species-notes": "" }, "Rat": { "WB-species-checked": "testedAndGuaranteed", "WB-species-dilution-info": "0.1-1 µg/µL", "WB-species-notes": "&#x3C;p>Do not block with milk. Block with 5% BSA for 1 hour. Our labs have thoroughly investigated the blocking conditions for this antibody. We found that milk significantly decreases the signal and is therefore not a suitable blocking agent for this antibody (see images).&#x3C;/p>", "IHCP-species-checked": "guaranteed", "IHCP-species-dilution-info": "", "IHCP-species-notes": "" }, "Chicken": { "WB-species-checked": "testedAndGuaranteed", "WB-species-dilution-info": "0.1-1 µg/mL", "WB-species-notes": "&#x3C;p>Do not block with milk. Block with 5% BSA for 1 hour. Our labs have thoroughly investigated the blocking conditions for this antibody. We found that milk significantly decreases the signal and is therefore not a suitable blocking agent for this antibody (see images).&#x3C;/p>", "IHCP-species-checked": "guaranteed", "IHCP-species-dilution-info": "", "IHCP-species-notes": "" }, "Chinese hamster": { "WB-species-checked": "testedAndGuaranteed", "WB-species-dilution-info": "0.1-1 µg/mL", "WB-species-notes": "&#x3C;p>Do not block with milk. Block with 5% BSA for 1 hour. Our labs have thoroughly investigated the blocking conditions for this antibody. We found that milk significantly decreases the signal and is therefore not a suitable blocking agent for this antibody (see images).&#x3C;/p>", "IHCP-species-checked": "guaranteed", "IHCP-species-dilution-info": "", "IHCP-species-notes": "" }, "Cow": { "WB-species-checked": "testedAndGuaranteed", "WB-species-dilution-info": "0.1-1 µg/mL", "WB-species-notes": "&#x3C;p>Do not block with milk. Block with 5% BSA for 1 hour. Our labs have thoroughly investigated the blocking conditions for this antibody. We found that milk significantly decreases the signal and is therefore not a suitable blocking agent for this antibody (see images).&#x3C;/p>", "IHCP-species-checked": "guaranteed", "IHCP-species-dilution-info": "", "IHCP-species-notes": "" }, "Cynomolgus monkey": { "WB-species-checked": "predicted", "WB-species-dilution-info": "", "WB-species-notes": "", "IHCP-species-checked": "predicted", "IHCP-species-dilution-info": "", "IHCP-species-notes": "" }, "Dog": { "WB-species-checked": "predicted", "WB-species-dilution-info": "", "WB-species-notes": "", "IHCP-species-checked": "predicted", "IHCP-species-dilution-info": "", "IHCP-species-notes": "" }, "Pig": { "WB-species-checked": "testedAndGuaranteed", "WB-species-dilution-info": "0.1-1 µg/mL", "WB-species-notes": "&#x3C;p>Do not block with milk. Block with 5% BSA for 1 hour. Our labs have thoroughly investigated the blocking conditions for this antibody. We found that milk significantly decreases the signal and is therefore not a suitable blocking agent for this antibody (see images).&#x3C;/p>", "IHCP-species-checked": "guaranteed", "IHCP-species-dilution-info": "", "IHCP-species-notes": "" }, "Rabbit": { "WB-species-checked": "predicted", "WB-species-dilution-info": "", "WB-species-notes": "", "IHCP-species-checked": "predicted", "IHCP-species-dilution-info": "", "IHCP-species-notes": "" }, "Xenopus laevis": { "WB-species-checked": "testedAndGuaranteed", "WB-species-dilution-info": "0.1-1 µg/mL", "WB-species-notes": "&#x3C;p>Do not block with milk. Block with 5% BSA for 1 hour. Our labs have thoroughly investigated the blocking conditions for this antibody. We found that milk significantly decreases the signal and is therefore not a suitable blocking agent for this antibody (see images).&#x3C;/p>", "IHCP-species-checked": "guaranteed", "IHCP-species-dilution-info": "", "IHCP-species-notes": "" } } }</div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-notes reduced-width">
+          <div>
+            <div>
+              <h3 id="产品详情">产品详情</h3>
+            </div>
+          </div>
+          <div>
+            <div>
+              <p>For Western blotting, do not use milk for blocking. Our labs have extensively tested the blocking conditions for this antibody and recommend using 5% BSA for 1 hour. The comparison data is shown in the images section.</p>
+              <p><strong>Product Specifications</strong><br>Anti-GAPDH antibody [mAbcam 9484] - Loading Control (ab9484) is a mouse monoclonal antibody and is validated for use in IHC-P, WB in chicken, hamster, cow, human, mouse, pig, rat, xenopus laevis samples.<br>GAPDH antibodies are often used as loading controls in Western Blot. Anti-GAPDH antibody [mAbcam 9484] - Loading Control has been verified in Western Blot samples and detects a band at 36kDa Molecular weight.<br>Anti-GAPDH antibody [mAbcam 9484] - Loading Control (ab9484) specifically detects GAPDH (UniProt ID: P04406; Molecular weight: 36kDa) and is sold in 100 µg selling sizes.<br><br><strong>Quality and Validation</strong><br>Abcam's high quality validation processes ensure Anti-GAPDH antibody [mAbcam 9484] - Loading Control (ab9484) has high sensitivity and specificity.<br>Anti-GAPDH antibody [mAbcam 9484] - Loading Control (ab9484) has been cited over 875 times in peer reviewed journals and is trusted by the scientific community.<br>Anti-GAPDH antibody [mAbcam 9484] - Loading Control (ab9484) has 55 independent reviews from customers.<br><br><strong>Related Products</strong><br>Antibody clone mAbcam 9484 is also available pre-conjugated to a variety of labels for your convenience - HRP, Alexa Fluor® 680, Alexa Fluor® 790, Alexa Fluor® 647 (<a href="/products/primary-antibodies/hrp-gapdh-antibody-mabcam-9484-loading-control-ab9482">ab9482</a>, <a href="/products/primary-antibodies/alexa-fluor-680-gapdh-antibody-mabcam-9484-loading-control-ab184095">ab184095</a>, <a href="/products/primary-antibodies/alexa-fluor-790-gapdh-antibody-mabcam-9484-loading-control-ab184578">ab184578</a>, <a href="/products/primary-antibodies/alexa-fluor-647-gapdh-antibody-mabcam-9484-ab196697">ab196697</a>).</p>
+              <p><strong>Want a custom formulation?</strong><br>This antibody clone is manufactured by Abcam. If you require a custom buffer formulation or conjugation for your experiments, please contact orders@abcam.com</p>
+            </div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-storage-info reduced-width">
+          <div>
+            <div>
+              <h3 id="性能和储存信息">性能和储存信息</h3>
+            </div>
+          </div>
+          <div>
+            <div>
+              <h5 id="形式">形式</h5>
+            </div>
+            <div>Liquid</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="纯度">纯度</h5>
+            </div>
+            <div>IgG fraction</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="存储溶液">存储溶液</h5>
+            </div>
+            <div>pH: 7.4 Preservative: 0.02% Sodium azide Constituents: PBS, 6.97% L-Arginine</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="运输条件">运输条件</h5>
+            </div>
+            <div>Blue Ice</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="推荐的短期储存时间">推荐的短期储存时间</h5>
+            </div>
+            <div>1-2 weeks</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="推荐的短期储存条件">推荐的短期储存条件</h5>
+            </div>
+            <div>+4°C</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="推荐的长期储存条件">推荐的长期储存条件</h5>
+            </div>
+            <div>-20°C</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="分装信息">分装信息</h5>
+            </div>
+            <div>Upon delivery aliquot</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="储存信息">储存信息</h5>
+            </div>
+            <div>Avoid freeze / thaw cycle</div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-supplementary-info reduced-width">
+          <div>
+            <div>
+              <h3 id="补充信息">补充信息</h3>
+              <p>This supplementary information is collated from multiple sources and compiled automatically.</p>
+            </div>
+          </div>
+          <div>
+            <div>Glyceraldehyde-3-phosphate dehydrogenase commonly known as GAPDH is an enzyme involved in glycolysis. Its molecular weight (MW) is approximately 36 kDa. The protein is expressed ubiquitously in almost all tissues reflecting its essential role in energy production. GAPDH catalyzes the sixth step of glycolysis converting glyceraldehyde-3-phosphate into 13-bisphosphoglycerate. Due to its stable expression researchers often use GAPDH as a loading control in western blot experiments.</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="biological-function-summary">Biological function summary</h5>
+              <p>GAPDH serves important metabolic functions beyond its enzymatic role in glycolysis. It functions as part of a multi-enzyme complex within the cytoplasm which facilitates efficient substrate channeling during glycolysis. Additionally GAPDH has non-glycolytic roles including involvement in nuclear processes like RNA export and DNA repair. Its ubiquitous presence across different cellular compartments indicates its multiple functions beyond metabolic pathways.</p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <h5 id="pathways">Pathways</h5>
+              <p>GAPDH integrates into significant cellular functions like the glycolytic pathway and apoptotic pathways. In glycolysis GAPDH collaborates with enzymes like phosphoglycerate kinase forming a cohesive link in the energy conversion chain. Its participation in apoptotic pathways highlights GAPDH's involvement in cellular death processes interacting with proteins like Bcl-2 to influence apoptosis progression. These roles reinforce its presence in central metabolic and regulatory pathways.</p>
+            </div>
+          </div>
+          <div>
+            <div>GAPDH has associations with neurodegenerative diseases and cancer. In neurodegenerative disorders such as Alzheimer's disease GAPDH’s altered enzymatic activity is frequently observed influencing cellular energy homeostasis. Moreover overexpression or aberrant regulation of GAPDH relates to cancer cell proliferation and metastasis implicating proteins like p53 in these pathways. The diverse functions and interactions of GAPDH emphasize its importance in both normal cellular function and disease states.</div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-protocols reduced-width">
+          <div>
+            <div>
+              <h3 id="产品实验方案">产品实验方案</h3>
+            </div>
+          </div>
+          <div>
+            <div>For this product, it's our understanding that no specific protocols are required. You can visit:</div>
+            <div>
+              <ul>
+                <li>Visit the <a href="/technical-resources/protocols">General protocols</a></li>
+                <li>Visit the <a href="/technical-resources/troubleshooting">Troubleshooting</a></li>
+              </ul>
+            </div>
+          </div>
+          <div>
+            <div></div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-target-data reduced-width">
+          <div>
+            <div>
+              <h3 id="靶点信息">靶点信息</h3>
+            </div>
+          </div>
+          <div>
+            <div>Catalyzes the conversion of D-glyceraldehyde 3-phosphate (G3P) into 3-phospho-D-glyceroyl phosphate in glycolysis and the reverse reaction in gluconeogenesis (PubMed : 11724794, PubMed : 3170585). Also shows nitrosylase activity, thereby playing a role in nuclear functions (PubMed : 11724794, PubMed : 3170585). Modulates the organization and assembly of the cytoskeleton (By similarity). Facilitates the CHP1-dependent microtubule and membrane associations through its ability to stimulate the binding of CHP1 to microtubules (By similarity). Component of the GAIT (gamma interferon-activated inhibitor of translation) complex which mediates interferon-gamma-induced transcript-selective translation inhibition in inflammation processes (PubMed : 23071094). Upon interferon-gamma treatment assembles into the GAIT complex which binds to stem loop-containing GAIT elements in the 3'-UTR of diverse inflammatory mRNAs (such as ceruplasmin) and suppresses their translation (PubMed : 23071094). Also plays a role in innate immunity by promoting TNF-induced NF-kappa-B activation and type I interferon production, via interaction with TRAF2 and TRAF3, respectively (PubMed : 23332158, PubMed : 27387501). Participates in nuclear events including transcription, RNA transport, DNA replication and apoptosis (By similarity). Nuclear functions are probably due to the nitrosylase activity that mediates cysteine S-nitrosylation of nuclear target proteins such as SIRT1, HDAC2 and PRKDC (By similarity).</div>
+          </div>
+          <div>
+            <div><a href="/targets/gapdh/3375">See full target information GAPDH</a></div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-publications reduced-width">
+          <div>
+            <div>
+              <h3 id="文献-978">文献 (978)</h3>
+              <p>Recent publications for all applications. Explore the <a href="/products/publications?productId=ab9484">full list</a> and refine your search</p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <p>Pharmaceuticals (Basel, Switzerland) 18: <a href="https://www.ncbi.nlm.nih.gov/pubmed/41011253?dopt=Abstract">PubMed41011253</a></p>
+              <p>2025</p>
+            </div>
+            <div>Lipoprotein(a)/CD36 Interaction Drives IL-6/RhoA-GTP Signaling and miRNA Epigenetic Regulation in Coronary Artery Spasm.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Yen-Kuang Lin,Tsung-Han Hsieh,Chi-Tai Yeh,Vijesh Kumar Yadav,Iat-Hang Fong,Kuang-Tai Kuo,Nicholas G Kounis,Patrick Hu,Ming-Yow Hung</div>
+          </div>
+          <div>
+            <div>
+              <p>Journal of translational medicine 23:958 <a href="https://www.ncbi.nlm.nih.gov/pubmed/40855559?dopt=Abstract">PubMed40855559</a></p>
+              <p>2025</p>
+            </div>
+            <div>Quercetin promotes angiogenesis and protects the blood-spinal cord barrier structure after spinal cord injury by targeting the PI3K/Akt signaling pathway.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Xinfang Liu,Xuhua Liu,Sidong Luo,Di Chen,Jinbo Lin,Man Xiong,Lei Yang,Kaifan Li,Dawei Sun,Lina Wei,Sheng Luo,Yeyang Wang</div>
+          </div>
+          <div>
+            <div>
+              <p>Cells 14: <a href="https://www.ncbi.nlm.nih.gov/pubmed/40801567?dopt=Abstract">PubMed40801567</a></p>
+              <p>2025</p>
+            </div>
+            <div>Estradiol Downregulates MicroRNA-193a to Mediate Its Angiogenic Actions.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Lisa Rigassi,Mirel Adrian Popa,Ruth Stiller,Brigitte Leeners,Marinella Rosselli,Raghvendra Krishna Dubey</div>
+          </div>
+          <div>
+            <div>
+              <p>Cells 14: <a href="https://www.ncbi.nlm.nih.gov/pubmed/40801565?dopt=Abstract">PubMed40801565</a></p>
+              <p>2025</p>
+            </div>
+            <div>Estradiol Downregulates MicroRNA-193a to Mediate Its Anti-Mitogenic Actions on Human Coronary Artery Smooth Muscle Cell Growth.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Lisa Rigassi,Marinella Rosselli,Brigitte Leeners,Mirel Adrian Popa,Raghvendra Krishna Dubey</div>
+          </div>
+          <div>
+            <div>
+              <p>International journal of biological sciences 21:3934-3948 <a href="https://www.ncbi.nlm.nih.gov/pubmed/40612684?dopt=Abstract">PubMed40612684</a></p>
+              <p>2025</p>
+            </div>
+            <div>WNT5B regulates myogenesis and fiber type conversion by affecting mRNA stability.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Danyang Fan,Yilong Yao,Chao Yan,Fanqinyu Li,Yalan Yang,Bingkun Xie,Zhonglin Tang</div>
+          </div>
+          <div>
+            <div>
+              <p>Journal of inflammation research 18:7167-7181 <a href="https://www.ncbi.nlm.nih.gov/pubmed/40487287?dopt=Abstract">PubMed40487287</a></p>
+              <p>2025</p>
+            </div>
+            <div>N4BP3 Activates TLR4-NF-κB Pathway in Inflammatory Bowel Disease by Promoting K48-Linked IκBα Ubiquitination.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Wang Jiang,Jie Yin,Min Han,Wenhua He,Yan Zhao,Jinyue Hu,Meiwei Wang,Sikai Wang,Jiafan Xu,Chongtian Deng,Jiajia Li,Xiaonuo Gong,Yueming Shen</div>
+          </div>
+          <div>
+            <div>
+              <p>Clinical and experimental medicine 25:190 <a href="https://www.ncbi.nlm.nih.gov/pubmed/40481899?dopt=Abstract">PubMed40481899</a></p>
+              <p>2025</p>
+            </div>
+            <div>CD44-downregulation in multiple myeloma inhibits cytoskeleton rearrangement through actin depolymerization.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Zhenkui Wang,Yutong Guo,Chun Yang,Hongyan Liang,Jie Zhou,Lei Huang,Yan Xu,Li Xue</div>
+          </div>
+          <div>
+            <div>
+              <p>Frontiers in cell and developmental biology 13:1520723 <a href="https://www.ncbi.nlm.nih.gov/pubmed/40103630?dopt=Abstract">PubMed40103630</a></p>
+              <p>2025</p>
+            </div>
+            <div>The BBS/CCT chaperonin complex ensures the localization of the adhesion G protein-coupled receptor ADGRV1 to the base of primary cilia.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Joshua Linnert,Deva Krupakar Kusuluri,Baran E Güler,Sarita Rani Patnaik,Helen Louise May-Simera,Uwe Wolfrum</div>
+          </div>
+          <div>
+            <div>
+              <p>The Journal of cell biology 224: <a href="https://www.ncbi.nlm.nih.gov/pubmed/40052924?dopt=Abstract">PubMed40052924</a></p>
+              <p>2025</p>
+            </div>
+            <div>SNX10 functions as a modulator of piecemeal mitophagy and mitochondrial bioenergetics.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Laura Trachsel-Moncho,Chiara Veroni,Benan John Mathai,Ana Lapao,Sakshi Singh,Nagham Theres Asp,Sebastian W Schultz,Serhiy Pankiv,Anne Simonsen</div>
+          </div>
+          <div>
+            <div>
+              <p>Open biology 15:240225 <a href="https://www.ncbi.nlm.nih.gov/pubmed/39965656?dopt=Abstract">PubMed39965656</a></p>
+              <p>2025</p>
+            </div>
+            <div>Proximal partners of the organellar N-terminal acetyltransferase NAA60: insights into Golgi structure and transmembrane protein topology.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Sebastian Tanco,Veronique Jonckheere,Arun Kumar Tharkeshwar,Annelies Bogaert,Kris Gevaert,Wim Annaert,Petra Van Damme</div>
+          </div>
+          <div>
+            <div><a href="/products/publications?productId=ab9484">View all publications</a></div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="customer-reviews reduced-width">
+          <div>
+            <div></div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-buybox">
+          <div>
+            <div></div>
+          </div>
+        </div>
+        <div class="product-downloads">
+          <div>
+            <div></div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>right-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="recently-viewed">
+          <div>
+            <div></div>
+          </div>
+        </div>
+        <div class="product-pricing hidden">
+          <div>
+            <div>Price: Starts from ¥1386</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-promise reduced-width">
+          <div>
+            <div>
+              <h3 id="abcam-product-promise">Abcam Product Promise</h3>
+            </div>
+          </div>
+          <div>
+            <div>我们致力于为您的研究提供高质量的试剂，为您科研的每一步提供支持。若我们的产品未能达到预期性能，我们向您提供 Abcam Product Promise 保障。</div>
+            <div>详情请参阅我们的<a href="/legal/product-promise-terms-conditions">条款与条件。</a></div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <p>Please note: All products are 'FOR RESEARCH USE ONLY. NOT FOR USE IN DIAGNOSTIC OR THERAPEUTIC PROCEDURES'.</p>
+        <p>For licensing inquiries, please contact partnerships@abcam.com</p>
+      </div>
+    </main>
+    <footer></footer>
+  </body>
+</html>

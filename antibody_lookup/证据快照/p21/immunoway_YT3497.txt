@@ -1,0 +1,637 @@
+联系我们
+
+400-8787-807
+
+积分商城
+登录/注册
+快速订购
+ 加入购物车
+产品
+抗体
+一抗
+二抗
+精品
+兔多克隆抗体
+精品
+小鼠单克隆抗体
+重组
+兔单克隆抗体
+磷酸化抗体
+甲基化抗体
+乙酰化抗体
+瓜氨酸化抗体
+泛修饰性抗体
+乳酸化抗体
+泛素化抗体
+流式细胞术抗体
+纳米抗体
+hot
+IHC抗体/即用型
+直标一抗
+同型对照抗体
+内参抗体
+标签抗体
+Polymer酶标二抗
+hot
+IP专用二抗
+抗体套装
+试剂盒
+mIHC/mIF检测试剂盒
+IHC抗体试剂盒
+Sandwich ELISA试剂盒
+Cell Based ELISA试剂盒
+免疫组化试剂盒
+实验试剂
+Western Blot实验试剂
+IHC辅助试剂
+IF辅助试剂
+mIHC/mIF辅助试剂
+实验佐剂
+阳性对照
+重组蛋白
+真核重组蛋白
+原核重组蛋白
+研究领域
+癌症
+免疫学
+心血管
+细胞生物学
+表观遗传学
+干细胞
+代谢
+神经科学
+微生物学
+发育生物学
+信号通路
+查看所有细胞信号转导通路
+定制服务
+抗体定制服务
+病理检测服务
+蛋白免疫功能服务
+蛋白表达服务
+激光切割服务
+支持信息
+实验Protocols
+Western Blot
+IHC
+IF/ICC
+IP
+实验疑难解答
+Western Blot疑难排除
+IHC疑难排除
+IF/ICC疑难排除
+ELISA 疑难排除
+其他常见问题
+网站资源
+基因&蛋白信息库
+文献检索科学网站
+视频与学术研讨会
+实验教学视频
+学术会议
+宣传资料
+产品/专题刊物
+文献中心
+公司简介
+关于我们
+加入我们
+合作伙伴
+联系我们
+我的购物车
+Chinese
+Chinese
+English
+双十一购物狂欢：抗体买一送一！
+双十一购物狂欢：抗体买一送一！
+双十一购物狂欢：抗体买一送一！
+产品
+研究领域
+信号通路
+定制服务
+支持信息
+公司简介
+All Products
+Primary Antibodies
+Secondary Antibodies
+Proteins
+Sandwich ELISA Kits
+IHC reagents
+WB reagents
+
+相关搜索记录
+
+清除记录
+
+搜索建议
+
+首页
+>
+Products
+>
+Primary Antibodies
+>
+p21 Rabbit pAb
+
+Go Back
+
+p21 Rabbit pAb
+
+-YT3497
+
+文献引用（18）
+
+说明书
+
+SDS
+
+FAQ
+
+主要信息
+Target
+
+p21
+
+Host Species
+
+Rabbit
+
+Reactivity
+
+Human, Mouse, Rat
+
+Applications
+
+WB, IHC, IF, ELISA
+
+MW
+
+21kD (Observed)
+
+Conjugate/Modification
+
+Unmodified
+
+详细信息
+相关产品
+抗原&靶点信息
+信号通路
+文献引用(18)
+详细信息
+推荐稀释比
+IF 1:50-200; WB 1:500-1:2000; ELISA 1:20000; Not yet tested in other applications
+组成
+Liquid in PBS containing 50% glycerol, 0.5% BSA and 0.02% sodium azide.
+特异性
+p21 Polyclonal Antibody detects endogenous levels of p21 protein.
+纯化工艺
+The antibody was affinity-purified from rabbit antiserum by affinity-chromatography using epitope-specific immunogen.
+储存
+-15°C to -25°C/1 year (Do not lower than -25°C)
+浓度
+1 mg/ml
+实测条带
+21kD
+修饰
+Unmodified
+克隆性
+Polyclonal
+同种型
+IgG
+RRID号
+AB_3095659
+相关产品
+Secondary Antibodies
+Goat Anti Mouse IgG(H+L) (HRP)
+RS0001
+
+预览→
+
+Secondary Antibodies
+Goat Anti Rabbit IgG(H+L) (HRP)
+RS0002
+
+预览→
+
+Primary Antibodies
+β-actin (PTR2364) Mouse mAb
+YM3028
+
+预览→
+
+Primary Antibodies
+GAPDH (PTR2304) Mouse mAb
+YM3029
+
+预览→
+
+抗原&靶点信息
+免疫原:
+The antiserum was produced against synthesized peptide derived from human p21 Cip1. AA range:111-160
+特异性:
+p21 Polyclonal Antibody detects endogenous levels of p21 protein.
+基因名称:
+CDKN1A CAP20 CDKN1 CIP1 MDA6 PIC1 SDI1 WAF1
+蛋白名称:
+Cyclin-dependent kinase inhibitor 1
+别名:
+CDKN1A ;
+CAP20 ;
+CDKN1 ;
+CIP1 ;
+MDA6 ;
+PIC1 ;
+SDI1 ;
+WAF1 ;
+Cyclin-dependent kinase inhibitor 1 ;
+CDK-interacting protein 1 ;
+Melanoma differentiation-associated protein 6 ;
+MDA-6 ;
+p21 ;
+
+展开内容
+数据库链接:
+Organism	基因 ID	SwissProt
+Human	1026;	P38936;
+Mouse	12575;	P39689;
+背景:
+This gene encodes a potent cyclin-dependent kinase inhibitor. The encoded protein binds to and inhibits the activity of cyclin-cyclin-dependent kinase2 or -cyclin-dependent kinase4 complexes , and thus functions as a regulator of cell cycle progression at G1. The expression of this gene is tightly controlled by the tumor suppressor protein p53 , through which this protein mediates the p53-dependent cell cycle G1 phase arrest in response to a variety of stress stimuli. This protein can interact with proliferating cell nuclear antigen , a DNA polymerase accessory factor , and plays a regulatory role in S phase DNA replication and DNA damage repair. This protein was reported to be specifically cleaved by CASP3-like caspases , which thus leads to a dramatic activation of cyclin-dependent kinase2 , and may be instrumental in the execution of apoptosis following caspase activation. Mice that lac
+展开内容
+功能:
+Function:May be the important intermediate by which p53 mediates its role as an inhibitor of cellular proliferation in response to DNA damage. Binds to and inhibits cyclin-dependent kinase activity , preventing phosphorylation of critical cyclin-dependent kinase substrates and blocking cell cycle progression. ,induction:By p53 , mezerein (antileukemic compound) and interferon beta. ,PTM:Phosphorylation of Thr-145 by Akt or of Ser-146 by PKC impairs binding to PCNA. ,similarity:Belongs to the CDI family. ,tissue specificity:Expressed in all adult human tissues , with 5-fold lower levels observed in the brain. ,
+展开内容
+细胞定位:
+Cytoplasm . Nucleus .
+组织表达:
+Expressed in all adult tissues , with 5-fold lower levels observed in the brain.
+研究领域:
+>>Endocrine resistance ;
+>>Platinum drug resistance ;
+>>ErbB signaling pathway ;
+>>HIF-1 signaling pathway ;
+>>FoxO signaling pathway ;
+>>Cell cycle ;
+>>p53 signaling pathway ;
+>>PI3K-Akt signaling pathway ;
+>>Cellular senescence ;
+>>JAK-STAT signaling pathway ;
+>>Oxytocin signaling pathway ;
+>>Parathyroid hormone synthesis , secretion and action ;
+>>Cushing syndrome ;
+>>Hepatitis C ;
+>>Hepatitis B ;
+>>Human cytomegalovirus infection ;
+>>Human papillomavirus infection ;
+>>Human T-cell leukemia virus 1 infection ;
+>>Kaposi sarcoma-associated herpesvirus infection ;
+>>Epstein-Barr virus infection ;
+>>Pathways in cancer ;
+>>Transcriptional misregulation in cancer ;
+>>Viral carcinogenesis ;
+>>Proteoglycans in cancer ;
+>>MicroRNAs in cancer ;
+>>Colorectal cancer ;
+>>Renal cell carcinoma ;
+>>Pancreatic cancer ;
+>>Endometrial cancer ;
+>>Glioma ;
+>>Prostate cancer ;
+>>Thyroid cancer ;
+>>Basal cell carcinoma ;
+>>Melanoma ;
+>>Bladder cancer ;
+>>Chronic myeloid leukemia ;
+>>Small cell lung cancer ;
+>>Non-small cell lung cancer ;
+>>Breast cancer ;
+>>Hepatocellular carcinoma ;
+>>Gastric cancer
+展开内容
+信号通路
+Cellular Processes >> Cell growth and death >> Cell cycle
+Cellular Processes >> Cell growth and death >> p53 signaling pathway
+Cellular Processes >> Cell growth and death >> Cellular senescence
+Organismal Systems >> Endocrine system >> Oxytocin signaling pathway
+Human Diseases >> Cancer: overview >> Pathways in cancer
+Human Diseases >> Cancer: overview >> Transcriptional misregulation in cancer
+Human Diseases >> Cancer: overview >> MicroRNAs in cancer
+Human Diseases >> Cancer: specific types >> Colorectal cancer
+Human Diseases >> Cancer: specific types >> Pancreatic cancer
+Human Diseases >> Cancer: specific types >> Hepatocellular carcinoma
+Human Diseases >> Cancer: specific types >> Gastric cancer
+Human Diseases >> Cancer: specific types >> Glioma
+Human Diseases >> Cancer: specific types >> Thyroid cancer
+Human Diseases >> Cancer: specific types >> Chronic myeloid leukemia
+Human Diseases >> Cancer: specific types >> Basal cell carcinoma
+Human Diseases >> Cancer: specific types >> Melanoma
+Human Diseases >> Cancer: specific types >> Renal cell carcinoma
+Human Diseases >> Cancer: specific types >> Bladder cancer
+Human Diseases >> Cancer: specific types >> Prostate cancer
+Human Diseases >> Cancer: specific types >> Endometrial cancer
+Human Diseases >> Cancer: specific types >> Breast cancer
+Human Diseases >> Cancer: specific types >> Small cell lung cancer
+Human Diseases >> Cancer: specific types >> Non-small cell lung cancer
+Environmental Information Processing >> Signal transduction >> ErbB signaling pathway
+Environmental Information Processing >> Signal transduction >> JAK-STAT signaling pathway
+Environmental Information Processing >> Signal transduction >> HIF-1 signaling pathway
+Environmental Information Processing >> Signal transduction >> FoxO signaling pathway
+Environmental Information Processing >> Signal transduction >> PI3K-Akt signaling pathway
+文献引用（18）
+Filter by
+
+Applications:
+
+IHC (5)
+WB (16)
+IF (2)
+
+Reactivity:
+
+Human (8)
+Mouse (12)
+Rat (1)
+others (2)
+
+Sort by:
+
+Exosomal transfer of miR-181b-5p confers senescence-mediated doxorubicin resistance via modulating BCLAF1 in breast cancer
+Journal：
+
+BRITISH JOURNAL OF CANCER
+
+Author：
+
+Zhao, Shaorong
+
+Year：
+
+2022
+
+Applications：
+
+WB
+
+Reactivity：
+
+Human, Mouse
+
+Ginsenoside Rg1 improves fertility and reduces ovarian pathological damages in premature ovarian failure model of mice:
+Journal：
+
+EXPERIMENTAL BIOLOGY AND MEDICINE
+
+Author：
+
+Lianli He
+
+Year：
+
+2017
+
+Applications：
+
+WB
+
+Reactivity：
+
+Mouse
+
+Irisin ameliorates nicotine-mediated atherosclerosis via inhibition of the PI3K pathway
+Journal：
+
+Annals of Translational Medicine
+
+Author：
+
+Kang Li
+
+Year：
+
+2021
+
+Applications：
+
+WB
+
+Reactivity：
+
+Mouse
+
+Irisin ameliorates nicotine-mediated atherosclerosis via inhibition of the PI3K pathway
+Journal：
+
+Annals of Translational Medicine
+
+Author：
+
+Kang Li
+
+Year：
+
+2021
+
+Applications：
+
+WB
+
+Reactivity：
+
+Mouse
+
+Irisin ameliorates nicotine-mediated atherosclerosis via inhibition of the PI3K pathway
+Journal：
+
+Annals of Translational Medicine
+
+Author：
+
+Kang Li
+
+Year：
+
+2021
+
+Applications：
+
+WB
+
+Reactivity：
+
+Mouse
+
+sST2: A Bridge Between Sirt1/p53/p21 Signal-Induced Senescence and TGF-β1/Smad2/3 Regulation of Cardiac Fibrosis in Mouse Viral Myocarditis
+Journal：
+
+INFLAMMATION
+
+Author：
+
+Tan Jiajia
+
+Year：
+
+2023
+
+Applications：
+
+WB,IF
+
+Reactivity：
+
+Mouse
+
+Identification of the Kupffer cell-derived circulating IGFBP-3 as a universal radiation biomarker for heavy ion, proton, and X-ray exposure
+Journal：
+
+ECOTOXICOLOGY AND ENVIRONMENTAL SAFETY
+
+Author：
+
+Hao Bai
+
+Year：
+
+2023
+
+Applications：
+
+WB
+
+Reactivity：
+
+Mouse
+
+Paeonol Attenuates Atherosclerosis by Inhibiting Vascular Smooth Muscle Cells Senescence via SIRT1/P53/TRF2 Signaling Pathway
+Journal：
+
+MOLECULES
+
+Author：
+
+Min Zhou
+
+Year：
+
+2024
+
+Applications：
+
+WB
+
+Reactivity：
+
+Mouse
+
+Metochalcone induces senescence-associated secretory phenotype via JAK2/STAT3 pathway in breast cancer
+Journal：
+
+ONCOLOGY RESEARCH
+
+Author：
+
+JIANBO ZHOU
+
+Year：
+
+2024
+
+Applications：
+
+IHC
+
+Reactivity：
+
+Mouse
+
+Rescuing ACE2-Deficiency-Mediated Nucleus Pulposus Senescence and Intervertebral Disc Degeneration by a Nanotopology-Enhanced RNAi System
+Journal：
+
+ADVANCED SCIENCE
+
+Author：
+
+Kaiqiang Sun
+
+Year：
+
+2025
+
+Applications：
+
+IHC
+
+Reactivity：
+
+12
+货号: YT3497
+规格
+价格
+货期
+数量
+200μL
+￥3780
+一个月
+
+0
+
+100μL
+￥2300
+一个月
+
+0
+
+40μL
+￥960
+一个月
+
+0
+
+加入购物车
+
+收藏
+
+定制服务咨询
+Recently Viewed Products
+Clear all
+产品
+一抗
+二抗
+磷酸化抗体
+乙酰化抗体
+瓜氨酸化抗体
+纳米抗体
+hot
+IHC抗体/即用型
+直标一抗
+mIHC/mIF检测试剂盒
+Sandwich ELISA试剂盒
+定制服务
+抗体定制服务
+病理检测服务
+蛋白免疫功能服务
+蛋白表达服务
+激光切割服务
+支持信息
+实验Protocols
+实验疑难解答
+网站资源
+视频与学术研讨会
+宣传资料
+公司简介
+关于我们
+加入我们
+合作伙伴
+联系我们
+
+We believe that every breakthrough in life sciences is the result of collaborative efforts.. Our mission is to empower the scientific community to advance the frontiers of knowledge, accelerate the pace of research, and ultimately contribute to the progress of human health and well-being.
+
+微信公众号
+
+丁香通
+
+小红书
+
+Copyright © 2024 Immunoway Biotechnology Co., LTD. All rights reserved Xiang ICP 苏ICP备15021248号-3
+|
+隐私政策
+|
+使用条款
+×

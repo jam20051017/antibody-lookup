@@ -1,0 +1,944 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Myosin light chain kinase/MLCK抗体[EP1458Y] (ab76092)| Abcam中文官网</title>
+    <link rel="canonical" href="https://www.abcam.cn/products/primary-antibodies/myosin-light-chain-kinase-mlck-antibody-ep1458y-ab76092">
+    <meta name="description" content="购买重组Myosin light chain kinase/MLCK兔单克隆抗体[EP1458Y](ab76092)，Myosin light chain kinase/MLCK抗体，可与人,小鼠,大鼠样本反应。57篇文献引用，15个独立用户反馈。">
+    <meta property="og:title" content="Myosin light chain kinase/MLCK抗体[EP1458Y] (ab76092)| Abcam中文官网">
+    <meta property="og:description" content="购买重组Myosin light chain kinase/MLCK兔单克隆抗体[EP1458Y](ab76092)，Myosin light chain kinase/MLCK抗体，可与人,小鼠,大鼠样本反应。57篇文献引用，15个独立用户反馈。">
+    <meta property="og:url" content="https://www.abcam.cn/products/primary-antibodies/myosin-light-chain-kinase-mlck-antibody-ep1458y-ab76092">
+    <meta property="og:image" content="https://content.abcam.com/products/images/myosin-light-chain-kinase-mlck-antibody-ep1458y-ab76092--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img172404.jpg/_jcr_content/renditions/webp-768.webp">
+    <meta property="og:image:secure_url" content="https://content.abcam.com/products/images/myosin-light-chain-kinase-mlck-antibody-ep1458y-ab76092--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img172404.jpg/_jcr_content/renditions/webp-768.webp">
+    <meta property="og:image:alt" content="Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Myosin light chain kinase/MLCK antibody [EP1458Y] (AB76092)">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Myosin light chain kinase/MLCK抗体[EP1458Y] (ab76092)| Abcam中文官网">
+    <meta name="twitter:description" content="购买重组Myosin light chain kinase/MLCK兔单克隆抗体[EP1458Y](ab76092)，Myosin light chain kinase/MLCK抗体，可与人,小鼠,大鼠样本反应。57篇文献引用，15个独立用户反馈。">
+    <meta name="twitter:image" content="https://content.abcam.com/products/images/myosin-light-chain-kinase-mlck-antibody-ep1458y-ab76092--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img172404.jpg/_jcr_content/renditions/webp-768.webp">
+    <meta name="published-time" content="2026-09-15T15:30:38">
+    <meta name="modified-time" content="2026-09-15T15:30:38">
+    <meta name="published-pim" content="2009-02-06T16:09:51">
+    <meta name="category-type" content="Primary Antibodies">
+    <meta name="product-slug" content="myosin-light-chain-kinase-mlck-antibody-ep1458y-ab76092">
+    <meta name="product-seo-level-one" content="primary-antibodies">
+    <meta name="product-id" content="AB76092">
+    <meta name="clickableuri" content="/en-us/products/primary-antibodies/myosin-light-chain-kinase-mlck-antibody-ep1458y-ab76092">
+    <meta name="pageurl" content="/en-us/products/primary-antibodies/myosin-light-chain-kinase-mlck-antibody-ep1458y-ab76092">
+    <meta name="template" content="product-detail-page">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org/",
+  "@type": "Product",
+  "name": "Myosin light chain kinase/MLCK抗体[EP1458Y] (ab76092)| Abcam中文官网",
+  "description": "购买重组Myosin light chain kinase/MLCK兔单克隆抗体[EP1458Y](ab76092)，Myosin light chain kinase/MLCK抗体，可与人,小鼠,大鼠样本反应。57篇文献引用，15个独立用户反馈。",
+  "brand": {
+    "@type": "Brand",
+    "name": "Abcam Limited"
+  },
+  "sku": "AB76092",
+  "offers": {
+    "@type": "Offer",
+    "url": "https://www.abcam.cn/products/primary-antibodies/myosin-light-chain-kinase-mlck-antibody-ep1458y-ab76092",
+    "priceCurrency": "CNY",
+    "price": "2805",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition",
+    "seller": {
+      "@type": "Organization",
+      "name": "Abcam Trading (Shanghai) Co., Ltd."
+    }
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4",
+    "bestRating": "5",
+    "worstRating": "1",
+    "reviewCount": "15",
+    "ratingCount": "15"
+  },
+  "image": [
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://content.abcam.com/products/images/myosin-light-chain-kinase-mlck-antibody-ep1458y-ab76092--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img172404.jpg",
+      "name": "Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Myosin light chain kinase/MLCK antibody [EP1458Y] (AB76092)",
+      "creator": {
+        "@type": "Organization",
+        "name": "Abcam Limited"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://content.abcam.com/products/images/myosin-light-chain-kinase-mlck-antibody-ep1458y-ab76092--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img177453.jpg",
+      "name": "Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Myosin light chain kinase/MLCK antibody [EP1458Y] (AB76092)",
+      "creator": {
+        "@type": "Organization",
+        "name": "Abcam Limited"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://content.abcam.com/products/images/myosin-light-chain-kinase-mlck-antibody-ep1458y-ab76092--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img165018.jpg",
+      "name": "Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Myosin light chain kinase/MLCK antibody [EP1458Y] (AB76092)",
+      "creator": {
+        "@type": "Organization",
+        "name": "Abcam Limited"
+      }
+    }
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Storage buffer",
+      "value": "pH: 7.2 - 7.4\nPreservative: 0.01% Sodium azide\nConstituents: PBS, 40% Glycerol (glycerin, glycerine), 0.05% BSA"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Isotype",
+      "value": "IgG"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Clonality",
+      "value": "Monoclonal"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Purification technique",
+      "value": "Affinity purification Protein A"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Form",
+      "value": "Liquid"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Reactive species",
+      "value": [
+        "Human",
+        "Mouse",
+        "Rat"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Host species",
+      "value": "Rabbit"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Applications",
+      "value": [
+        "IHC-P"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Citation Count",
+      "value": 71
+    }
+  ],
+  "isRelatedTo": [
+    {
+      "@type": "Product",
+      "url": "https://www.abcam.cn/products/primary-antibodies/myosin-light-chain-kinase-mlck-antibody-ab203292"
+    },
+    {
+      "@type": "Product",
+      "url": "https://www.abcam.cn/products/primary-antibodies/myosin-light-chain-kinase-mlck-phospho-s1760-antibody-ab200809"
+    },
+    {
+      "@type": "Product",
+      "url": "https://www.abcam.cn/products/primary-antibodies/myosin-light-chain-kinase-mlck-antibody-ab232949"
+    },
+    {
+      "@type": "Product",
+      "url": "https://www.abcam.cn/products/primary-antibodies/myosin-light-chain-kinase-mlck-antibody-ab236299"
+    }
+  ]
+}</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="preload" href="/eds/styles/styles.css" as="style">
+    <link rel="preload" href="/eds/placeholders.json" as="fetch" crossorigin=""><!-- TRANSLATION SCRIPT (runs before main JS) -->
+    <script>
+  (function () {
+    function getLocale() {
+      const host = window.location.hostname;
+      const pathname = window.location.pathname;
+      const pathLocale = pathname.split('/')[1]?.toLowerCase();
+      if (pathLocale === 'jp-ja') return 'ja-jp';
+      if (pathLocale === 'ko-kr' || pathLocale === 'ko') return 'ko';
+      if (host.includes('.co.jp') || host.includes('-jp')) return 'ja-jp';
+      if (host.includes('.cn') || host.includes('-cn')) return 'zh-cn';
+      const locale = pathname.split('/')[1];
+      return locale ? locale.toLowerCase() : 'en-us';
+    }
+
+    function getContentLanguage(locale) {
+      const normalizedLocale = (locale || '').toLowerCase();
+      // Live locales for content-language. Add future locales here.
+      const contentLanguageByLocale = {
+        ko: 'ko',
+        'ko-kr': 'ko',
+        // 'en-us': 'en',
+        // 'zh-cn': 'zh',
+        // 'ja-jp': 'ja',
+        // 'jp-ja': 'ja',
+      };
+
+      return contentLanguageByLocale[normalizedLocale] || '';
+    }
+
+    const locale = getLocale();
+    const contentLanguage = getContentLanguage(locale);
+    if (contentLanguage) {
+      const meta = document.createElement('meta');
+      meta.setAttribute('http-equiv', 'content-language');
+      meta.setAttribute('content', contentLanguage);
+      document.head.appendChild(meta);
+    }
+
+    if (locale !== 'en-us') {
+      const script = document.createElement('script');
+      script.src = 'https://www.onelink-edge.com/moxie.min.js';
+      script.setAttribute('referrerpolicy', 'no-referrer-when-downgrade');
+      script.setAttribute('type', 'text/javascript');
+      script.setAttribute('data-oljs', locale === 'ja-jp' || locale === 'zh-cn' ? 'P40B9-6A17-377D-0038' : 'P2CB2-36A8-D4D6-47C9');
+      document.head.appendChild(script);
+    }
+  })();
+</script>
+    <script src="/eds/scripts/aem.js" type="module"></script>
+    <script src="/eds/scripts/scripts.js" type="module"></script>
+    <link rel="stylesheet" href="/eds/styles/styles.css">
+    <noscript>
+      <style>
+    body {
+      display: block;
+    }
+  </style>
+      <div class="js-disabled-warning" style="text-align: center; padding: 20px;">JavaScript is disabled in your browser. Please enable JavaScript to view this website.</div>
+    </noscript>
+  </head>
+  <body>
+    <header></header>
+    <main>
+      <div>
+        <div class="breadcrumb">
+          <div>
+            <div></div>
+          </div>
+        </div>
+        <div class="product-header reduced-width">
+          <div>
+            <div><em>AB76092</em></div>
+            <div>
+              <h1 id="重组anti-myosin-light-chain-kinasemlck抗体ep1458y">重组Anti-Myosin light chain kinase/MLCK抗体[EP1458Y]</h1>
+              <h2 id="anti-myosin-light-chain-kinasemlck-antibody-ep1458y">Anti-Myosin light chain kinase/MLCK antibody [EP1458Y]</h2>
+              <ul>
+                <li>BOND RX™ Validated</li>
+                <li>RabMAb</li>
+                <li>Recombinant</li>
+                <li><a href="#">了解详情</a></li>
+              </ul>
+              <p><em>4</em></p>
+              <p></p>
+              <p><em>(15 Reviews)</em></p>
+              <p>|</p>
+              <p><em>(71 Publications)</em></p>
+            </div>
+            <div>
+              <p>Rabbit Recombinant Monoclonal Myosin light chain kinase/MLCK antibody. Suitable for IHC-P and reacts with Rat, Mouse, Human samples. Cited in 71 publications.</p>
+              <p>查看别名</p>
+              <p>MLCK, MLCK1, MYLK1, MYLK, smMLCK, Kinase-related protein, Telokin, KRP</p>
+            </div>
+          </div>
+        </div>
+        <div class="product-overview reduced-width">
+          <div>
+            <div>3 Images</div>
+          </div>
+          <div>
+            <div>
+              <img src="https://content.abcam.com/products/images/myosin-light-chain-kinase-mlck-antibody-ep1458y-ab76092--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img172404.jpg/_jcr_content/renditions/webp-768.webp" alt="Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Myosin light chain kinase/MLCK antibody [EP1458Y] (AB76092)" loading="lazy">
+            </div>
+            <div>
+              <ul>
+                <li>IHC-P</li>
+              </ul>
+              <p><strong>Lab</strong></p>
+              <h6 id="immunohistochemistry-formalinpfa-fixed-paraffin-embedded-sections---anti-myosin-light-chain-kinasemlck-antibody-ep1458y-ab76092">Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Myosin light chain kinase/MLCK antibody [EP1458Y] (AB76092)</h6>
+              <p>Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) analysis of human colon tissue sections labelling Myosin light chain kinase/MLCK with purified ab76092 at 1/25000 dilution (0.005 μg/ml). Heat mediated antigen retrieval was performed using Heat mediated antigen retrieval using Bond™ Epitope Retrieval Solution 2 (pH 9.0) . Tissue was counterstained with Hematoxylin. Rabbit specific IHC polymer detection kit HRP/DAB (<a href="/products/ihc-kits/rabbit-specific-ihc-polymer-detection-kit-hrp-dab-ab209101">ab209101</a>) secondary antibody was used. PBS instead of the primary antibody was used as the negative control. The immunostaining was performed on a Leica Biosystems BOND® RX instrument.</p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <img src="https://content.abcam.com/products/images/myosin-light-chain-kinase-mlck-antibody-ep1458y-ab76092--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img177453.jpg/_jcr_content/renditions/webp-768.webp" alt="Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Myosin light chain kinase/MLCK antibody [EP1458Y] (AB76092)" loading="lazy">
+            </div>
+            <div>
+              <ul>
+                <li>IHC-P</li>
+              </ul>
+              <p><strong>Lab</strong></p>
+              <h6 id="immunohistochemistry-formalinpfa-fixed-paraffin-embedded-sections---anti-myosin-light-chain-kinasemlck-antibody-ep1458y-ab76092-1">Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Myosin light chain kinase/MLCK antibody [EP1458Y] (AB76092)</h6>
+              <p>Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) analysis of rat colon tissue sections labelling Myosin light chain kinase/MLCK with purified ab76092 at 1/25000 dilution (0.005 μg/ml). Heat mediated antigen retrieval was performed using Heat mediated antigen retrieval using Bond™ Epitope Retrieval Solution 2 (pH 9.0) . Tissue was counterstained with Hematoxylin. Rabbit specific IHC polymer detection kit HRP/DAB (<a href="/products/ihc-kits/rabbit-specific-ihc-polymer-detection-kit-hrp-dab-ab209101">ab209101</a>) secondary antibody was used. PBS instead of the primary antibody was used as the negative control. The immunostaining was performed on a Leica Biosystems BOND® RX instrument.</p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <img src="https://content.abcam.com/products/images/myosin-light-chain-kinase-mlck-antibody-ep1458y-ab76092--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img165018.jpg/_jcr_content/renditions/webp-768.webp" alt="Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Myosin light chain kinase/MLCK antibody [EP1458Y] (AB76092)" loading="lazy">
+            </div>
+            <div>
+              <ul>
+                <li>IHC-P</li>
+              </ul>
+              <p><strong>Lab</strong></p>
+              <h6 id="immunohistochemistry-formalinpfa-fixed-paraffin-embedded-sections---anti-myosin-light-chain-kinasemlck-antibody-ep1458y-ab76092-2">Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Myosin light chain kinase/MLCK antibody [EP1458Y] (AB76092)</h6>
+              <p>Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) analysis of mouse colon tissue sections labelling Myosin light chain kinase/MLCK with purified ab76092 at 1/25000 dilution (0.005 μg/ml). Heat mediated antigen retrieval was performed using Heat mediated antigen retrieval using Bond™ Epitope Retrieval Solution 2 (pH 9.0) . Tissue was counterstained with Hematoxylin. Rabbit specific IHC polymer detection kit HRP/DAB (<a href="/products/ihc-kits/rabbit-specific-ihc-polymer-detection-kit-hrp-dab-ab209101">ab209101</a>) secondary antibody was used. PBS instead of the primary antibody was used as the negative control. The immunostaining was performed on a Leica Biosystems BOND® RX instrument.</p>
+            </div>
+          </div>
+        </div>
+        <div class="product-variations reduced-width">
+          <div>
+            <div>
+              <h3 id="不同偶联物与剂型-8">不同偶联物与剂型 (8)</h3>
+            </div>
+          </div>
+          <div>
+            <div>
+              <ul>
+                <li>
+                  <p><a href="/products/primary-antibodies/myosin-light-chain-kinase-mlck-antibody-ep1458y-bsa-and-azide-free-ab238429">Carrier free</a></p>
+                  <p>Anti-Myosin light chain kinase/MLCK antibody [EP1458Y] - BSA and Azide free</p>
+                </li>
+                <li>
+                  <p><em>660</em> <a href="/products/primary-antibodies/apc-myosin-light-chain-kinase-mlck-antibody-ep1458y-ab317953">APC</a></p>
+                  <p>APC Anti-Myosin light chain kinase/MLCK antibody [EP1458Y]</p>
+                </li>
+                <li>
+                  <p><em>519</em> <a href="/products/primary-antibodies/alexa-fluor-488-myosin-light-chain-kinase-mlck-antibody-ep1458y-ab317994">Alexa Fluor® 488</a></p>
+                  <p>Alexa Fluor® 488 Anti-Myosin light chain kinase/MLCK antibody [EP1458Y]</p>
+                </li>
+                <li>
+                  <p><em>565</em> <a href="/products/primary-antibodies/alexa-fluor-555-myosin-light-chain-kinase-mlck-antibody-ep1458y-ab318078">Alexa Fluor® 555</a></p>
+                  <p>Alexa Fluor® 555 Anti-Myosin light chain kinase/MLCK antibody [EP1458Y]</p>
+                </li>
+                <li>
+                  <p><em>617</em> <a href="/products/primary-antibodies/alexa-fluor-594-myosin-light-chain-kinase-mlck-antibody-ep1458y-ab318036">Alexa Fluor® 594</a></p>
+                  <p>Alexa Fluor® 594 Anti-Myosin light chain kinase/MLCK antibody [EP1458Y]</p>
+                </li>
+                <li>
+                  <p><em>665</em> <a href="/products/primary-antibodies/alexa-fluor-647-myosin-light-chain-kinase-mlck-antibody-ep1458y-ab318119">Alexa Fluor® 647</a></p>
+                  <p>Alexa Fluor® 647 Anti-Myosin light chain kinase/MLCK antibody [EP1458Y]</p>
+                </li>
+                <li>
+                  <p><em>775</em> <a href="/products/primary-antibodies/alexa-fluor-750-myosin-light-chain-kinase-mlck-antibody-ep1458y-ab321713">Alexa Fluor® 750</a></p>
+                  <p>Alexa Fluor® 750 Anti-Myosin light chain kinase/MLCK antibody [EP1458Y]</p>
+                </li>
+                <li>
+                  <p><em>578</em> <a href="/products/primary-antibodies/pe-myosin-light-chain-kinase-mlck-antibody-ep1458y-ab317912">PE</a></p>
+                  <p>PE Anti-Myosin light chain kinase/MLCK antibody [EP1458Y]</p>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="product-keyfacts pdp-key-facts reduced-width expand-block">
+          <div>
+            <div>
+              <h3 id="关键信息">关键信息</h3>
+            </div>
+          </div>
+          <div>
+            <div>
+              <h6 id="宿主种属">宿主种属</h6>
+              <p>Rabbit</p>
+            </div>
+            <div>
+              <h6 id="克隆">克隆</h6>
+              <p>Monoclonal</p>
+            </div>
+            <div>
+              <h6 id="克隆号">克隆号</h6>
+              <p>EP1458Y</p>
+            </div>
+            <div>
+              <h6 id="亚型">亚型</h6>
+              <p>IgG</p>
+            </div>
+            <div>
+              <h6 id="不含载体蛋白">不含载体蛋白</h6>
+              <p>No</p>
+            </div>
+            <div>
+              <h6 id="反应种属">反应种属</h6>
+              <p>Human, Mouse, Rat</p>
+            </div>
+            <div>
+              <h6 id="应用">应用</h6>
+              <p>IHC-P</p>
+              <p><a href="#">applications</a></p>
+            </div>
+            <div>
+              <h6 id="免疫原">免疫原</h6>
+              <p>The exact immunogen used to generate this antibody is proprietary information.</p>
+            </div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="related-products reduced-width">
+          <div>
+            <div>
+              <h3 id="替代产品">替代产品</h3>
+            </div>
+            <div>
+              <h5 id="primary-antibodies">Primary Antibodies</h5>
+              <p>AB203292</p>
+              <p><a href="/products/primary-antibodies/myosin-light-chain-kinase-mlck-antibody-ab203292">Anti-Myosin light chain kinase/MLCK antibody</a></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/myosin-light-chain-kinase-mlck-antibody-ab203292--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img51434.jpg" alt="Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Myosin light chain kinase/MLCK antibody (AB203292)" loading="lazy">
+              </p>
+              <ul>
+                <li>3</li>
+                <li>3</li>
+              </ul>
+            </div>
+            <div>
+              <h5 id="primary-antibodies-1">Primary Antibodies</h5>
+              <p>AB200809</p>
+              <p><a href="/products/primary-antibodies/myosin-light-chain-kinase-mlck-phospho-s1760-antibody-ab200809">Anti-Myosin light chain kinase/MLCK (phospho S1760) antibody</a></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/myosin-light-chain-kinase-mlck-phospho-s1760-antibody-ab200809--western-blot-img130610.jpg" alt="Western blot - Anti-Myosin light chain kinase/MLCK (phospho S1760) antibody (AB200809)" loading="lazy">
+              </p>
+              <ul>
+                <li>2</li>
+                <li>1</li>
+              </ul>
+            </div>
+            <div>
+              <h5 id="primary-antibodies-2">Primary Antibodies</h5>
+              <p>AB232949</p>
+              <p><a href="/products/primary-antibodies/myosin-light-chain-kinase-mlck-antibody-ab232949">Anti-Myosin light chain kinase/MLCK antibody</a></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/myosin-light-chain-kinase-mlck-antibody-ab232949--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img43588.jpg" alt="Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Myosin light chain kinase/MLCK antibody (AB232949)" loading="lazy">
+              </p>
+              <ul>
+                <li>3</li>
+                <li>1</li>
+              </ul>
+            </div>
+            <div>
+              <h5 id="primary-antibodies-3">Primary Antibodies</h5>
+              <p>AB236299</p>
+              <p><a href="/products/primary-antibodies/myosin-light-chain-kinase-mlck-antibody-ab236299">Anti-Myosin light chain kinase/MLCK antibody</a></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/myosin-light-chain-kinase-mlck-antibody-ab236299--immunocytochemistry-immunofluorescence-img99798.jpg" alt="Immunocytochemistry/ Immunofluorescence - Anti-Myosin light chain kinase/MLCK antibody (AB236299)" loading="lazy">
+              </p>
+              <ul>
+                <li>0</li>
+                <li>0</li>
+              </ul>
+            </div>
+          </div>
+          <div>
+            <div>
+              <h3 id="搭配使用产品">搭配使用产品</h3>
+            </div>
+            <div>
+              <h5 id="primary-antibodies-4">Primary Antibodies</h5>
+              <p>AB124964</p>
+              <p><a href="/products/primary-antibodies/alpha-smooth-muscle-actin-antibody-epr5368-ab124964">Anti-alpha smooth muscle Actin antibody [EPR5368]</a></p>
+              <p></p>
+              <p><em>BOND RX™ Validated|RabMAb|Recombinant|KO Validated|20ul selling size</em></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/alpha-smooth-muscle-actin-antibody-epr5368-ab124964--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img131221.jpg" alt="Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-alpha smooth muscle Actin antibody [EPR5368] (AB124964)" loading="lazy">
+              </p>
+              <ul>
+                <li>5</li>
+                <li>19</li>
+              </ul>
+            </div>
+            <div>
+              <h5 id="primary-antibodies-5">Primary Antibodies</h5>
+              <p>AB92721</p>
+              <p><a href="/products/primary-antibodies/myosin-light-chain-2-antibody-epr3741-ab92721">Anti-Myosin Light Chain 2 antibody [EPR3741]</a></p>
+              <p></p>
+              <p><em>20ul selling size|BOND RX™ Validated|RabMAb|Recombinant</em></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/myosin-light-chain-2-antibody-epr3741-ab92721--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img179167.jpg" alt="Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Myosin Light Chain 2 antibody [EPR3741] (AB92721)" loading="lazy">
+              </p>
+              <ul>
+                <li>3</li>
+                <li>5</li>
+              </ul>
+            </div>
+            <div>
+              <h5 id="primary-antibodies-6">Primary Antibodies</h5>
+              <p>AB14106</p>
+              <p><a href="/products/primary-antibodies/tagln-transgelin-antibody-ab14106">Anti-TAGLN/Transgelin antibody</a></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/tagln-transgelin-antibody-ab14106--immunocytochemistry-immunofluorescence-img114616.jpg" alt="Immunocytochemistry/ Immunofluorescence - Anti-TAGLN/Transgelin antibody (AB14106)" loading="lazy">
+              </p>
+              <ul>
+                <li>5</li>
+                <li>27</li>
+              </ul>
+            </div>
+            <div>
+              <h5 id="primary-antibodies-7">Primary Antibodies</h5>
+              <p>AB138492</p>
+              <p><a href="/products/primary-antibodies/collagen-i-antibody-epr7785-ab138492">Anti-Collagen I antibody [EPR7785]</a></p>
+              <p></p>
+              <p><em>20ul selling size|BOND RX™ Validated|KO Validated|RabMAb|Recombinant|Lab Essentials</em></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/collagen-i-antibody-epr7785-ab138492--immunohistochemistry-frozen-sections-img179180.jpg" alt="Immunohistochemistry (Frozen sections) - Anti-Collagen I antibody [EPR7785] (AB138492)" loading="lazy">
+              </p>
+              <ul>
+                <li>4</li>
+                <li>37</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-reactivity reduced-width">
+          <div>
+            <div>
+              <h3 id="反应性数据">反应性数据</h3>
+            </div>
+          </div>
+          <div>
+            <div>{ "title": "Reactivity Data", "filters": { "stats": ["", "Species", "Dilution Info", "Notes"], "tabs": { "all-applications": {"fullname" : "All Applications", "shortname": "All Applications"}, "IHCP" : {"fullname" : "Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections)", "shortname":"IHC-P"} }, "product-promise": { "all": "all", "testedAndGuaranteed": "tested", "guaranteed": "expected", "predicted": "predicted", "notRecommended": "not-recommended" } }, "values": { "Human": { "IHCP-species-checked": "testedAndGuaranteed", "IHCP-species-dilution-info": "1/25000", "IHCP-species-notes": "&#x3C;p>Use of HRP-conjugated or polymerized HRP secondary antibodies, stronger signals have been found using the polymerized HRP secondary.&#x3C;/p>" }, "Mouse": { "IHCP-species-checked": "testedAndGuaranteed", "IHCP-species-dilution-info": "1/25000", "IHCP-species-notes": "&#x3C;p>Use of HRP-conjugated or polymerized HRP secondary antibodies, stronger signals have been found using the polymerized HRP secondary.&#x3C;/p>" }, "Rat": { "IHCP-species-checked": "testedAndGuaranteed", "IHCP-species-dilution-info": "1/25000", "IHCP-species-notes": "&#x3C;p>Use of HRP-conjugated or polymerized HRP secondary antibodies, stronger signals have been found using the polymerized HRP secondary.&#x3C;/p>" } } }</div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-notes reduced-width">
+          <div>
+            <div>
+              <h3 id="产品详情">产品详情</h3>
+            </div>
+          </div>
+          <div>
+            <div>
+              <p><strong>Patented technology</strong><br>Our RabMAb<sup>®</sup> technology is a patented hybridoma-based technology for making rabbit monoclonal antibodies. For details on our patents, please refer to <a href="/legal/rabmab-patents">RabMAb<sup>®</sup> patents</a>.</p>
+              <p><strong>What are the advantages of a recombinant monoclonal antibody?</strong><br>This product is a recombinant monoclonal antibody, which offers several advantages including:</p>
+              <ul>
+                <li>- High batch-to-batch consistency and reproducibility</li>
+                <li>- Improved sensitivity and specificity</li>
+                <li>- Long-term security of supply</li>
+                <li>- Animal-free batch production</li>
+              </ul>
+              <p>For more information, read more on <a href="/products/primary-antibodies/monoclonal-recombinant-antibodies/recombinant-antibodies">recombinant antibodies</a>.</p>
+            </div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-storage-info reduced-width">
+          <div>
+            <div>
+              <h3 id="性能和储存信息">性能和储存信息</h3>
+            </div>
+          </div>
+          <div>
+            <div>
+              <h5 id="形式">形式</h5>
+            </div>
+            <div>Liquid</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="纯化工艺">纯化工艺</h5>
+            </div>
+            <div>Affinity purification Protein A</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="存储溶液">存储溶液</h5>
+            </div>
+            <div>pH: 7.2 - 7.4 Preservative: 0.01% Sodium azide Constituents: PBS, 40% Glycerol (glycerin, glycerine), 0.05% BSA</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="运输条件">运输条件</h5>
+            </div>
+            <div>Conditional Ambient</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="推荐的短期储存条件">推荐的短期储存条件</h5>
+            </div>
+            <div>+4°C</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="推荐的长期储存条件">推荐的长期储存条件</h5>
+            </div>
+            <div>-20°C</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="分装信息">分装信息</h5>
+            </div>
+            <div>Upon delivery aliquot</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="储存信息">储存信息</h5>
+            </div>
+            <div>Avoid freeze / thaw cycle</div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-supplementary-info reduced-width">
+          <div>
+            <div>
+              <h3 id="补充信息">补充信息</h3>
+              <p>This supplementary information is collated from multiple sources and compiled automatically.</p>
+            </div>
+          </div>
+          <div>
+            <div>Myosin light chain kinase also known as MLCK is an enzyme that phosphorylates myosin light chain proteins facilitating muscle contraction. This kinase primarily interacts with myosin a molecular motor protein responsible for converting chemical energy into mechanical force. The myosin light chains are a part of this complex and are important for regulating myosin's ATPase activity. The molecular weight of MLCK is approximately 130 kDa. It is expressed in various tissues including smooth muscle skeletal muscle and endothelial cells reflecting its central role in these muscle types.</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="biological-function-summary">Biological function summary</h5>
+              <p>Myosin light chain kinase plays a critical role in the regulation of muscle contraction and cellular motility. By phosphorylating the myosin light chain MLCK allows the interaction of actin and myosin which is essential for muscle contraction and movement. In smooth muscle MLCK activity is important for regulating vascular tone and blood pressure. As part of a complex with calmodulin MLCK activation depends on calcium levels linking its activity with intracellular signaling pathways influenced by calcium ions.</p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <h5 id="pathways">Pathways</h5>
+              <p>Myosin light chain kinase is an integral part of the calcium-calmodulin pathway where it acts in response to increased intracellular calcium levels signaled through various cellular activities. This kinase is also involved in the RhoA-Rho kinase pathway which regulates smooth muscle contraction and cytoskeletal dynamics. Related proteins in these pathways include calmodulin whose binding activates MLCK and RhoA a small GTPase associated with the assembly of actin-myosin filaments.</p>
+            </div>
+          </div>
+          <div>
+            <div>Myosin light chain kinase has links to cardiovascular diseases such as hypertension due to its role in smooth muscle contraction and blood vessel function. Asthma is another condition related to MLCK as the kinase influences airway smooth muscle tone which can affect breathing. Dysregulation of MLCK activity can manifest in altered muscle contractility in these diseases making it a potential target for therapeutic intervention. Research continues to explore the kinase's interactions with calmodulin and other proteins within these disease pathways.</div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-protocols reduced-width">
+          <div>
+            <div>
+              <h3 id="产品实验方案">产品实验方案</h3>
+            </div>
+          </div>
+          <div>
+            <div>For this product, it's our understanding that no specific protocols are required. You can visit:</div>
+            <div>
+              <ul>
+                <li>Visit the <a href="/technical-resources/protocols">General protocols</a></li>
+                <li>Visit the <a href="/technical-resources/troubleshooting">Troubleshooting</a></li>
+              </ul>
+            </div>
+          </div>
+          <div>
+            <div></div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-target-data reduced-width">
+          <div>
+            <div>
+              <h3 id="靶点信息">靶点信息</h3>
+            </div>
+          </div>
+          <div>
+            <div>Calcium/calmodulin-dependent myosin light chain kinase implicated in smooth muscle contraction via phosphorylation of myosin light chains (MLC). Also regulates actin-myosin interaction through a non-kinase activity. Phosphorylates PTK2B/PYK2 and myosin light-chains. Involved in the inflammatory response (e.g. apoptosis, vascular permeability, leukocyte diapedesis), cell motility and morphology, airway hyperreactivity and other activities relevant to asthma. Required for tonic airway smooth muscle contraction that is necessary for physiological and asthmatic airway resistance. Necessary for gastrointestinal motility. Implicated in the regulation of endothelial as well as vascular permeability, probably via the regulation of cytoskeletal rearrangements. In the nervous system it has been shown to control the growth initiation of astrocytic processes in culture and to participate in transmitter release at synapses formed between cultured sympathetic ganglion cells. Critical participant in signaling sequences that result in fibroblast apoptosis. Plays a role in the regulation of epithelial cell survival. Required for epithelial wound healing, especially during actomyosin ring contraction during purse-string wound closure. Mediates RhoA-dependent membrane blebbing. Triggers TRPC5 channel activity in a calcium-dependent signaling, by inducing its subcellular localization at the plasma membrane. Promotes cell migration (including tumor cells) and tumor metastasis. PTK2B/PYK2 activation by phosphorylation mediates ITGB2 activation and is thus essential to trigger neutrophil transmigration during acute lung injury (ALI). May regulate optic nerve head astrocyte migration. Probably involved in mitotic cytoskeletal regulation. Regulates tight junction probably by modulating ZO-1 exchange in the perijunctional actomyosin ring. Mediates burn-induced microvascular barrier injury; triggers endothelial contraction in the development of microvascular hyperpermeability by phosphorylating MLC. Essential for intestinal barrier dysfunction. Mediates Giardia spp.-mediated reduced epithelial barrier function during giardiasis intestinal infection via reorganization of cytoskeletal F-actin and tight junctional ZO-1. Necessary for hypotonicity-induced Ca(2+) entry and subsequent activation of volume-sensitive organic osmolyte/anion channels (VSOAC) in cervical cancer cells. Responsible for high proliferative ability of breast cancer cells through anti-apoptosis.</div>
+          </div>
+          <div>
+            <div><a href="/targets/mylk/27044">See full target information MYLK</a></div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-publications reduced-width">
+          <div>
+            <div>
+              <h3 id="文献-71">文献 (71)</h3>
+              <p>Recent publications for all applications. Explore the <a href="/products/publications?productId=ab76092">full list</a> and refine your search</p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <p>The Journal of biological chemistry 301:108400 <a href="https://www.ncbi.nlm.nih.gov/pubmed/40081573?dopt=Abstract">PubMed40081573</a></p>
+              <p>2025</p>
+            </div>
+            <div>Declining activity of serum response factor in aging aorta in relation to aneurysm progression.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Catarina Rippe,Joakim Armstrong Bastrup,Johan Holmberg,Katarzyna Kawka,Marycarmen Arévalo Martinez,Sebastian Albinsson,Thomas A Jepps,Karl Swärd</div>
+          </div>
+          <div>
+            <div>
+              <p>Physiological reports 12:e16014 <a href="https://www.ncbi.nlm.nih.gov/pubmed/38644513?dopt=Abstract">PubMed38644513</a></p>
+              <p>2024</p>
+            </div>
+            <div>A novel mouse model carrying a gene trap insertion into the Hmgxb4 gene locus to examine Hmgxb4 expression in vivo.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Liang Wang,Xiangqin He,Guoqing Hu,Jinhua Liu,Xiuhua Kang,Luyi Yu,Kunzhe Dong,Juanjuan Zhao,Aizhen Zhang,Wei Zhang,Michael W Brands,Huabo Su,Zeqi Zheng,Jiliang Zhou</div>
+          </div>
+          <div>
+            <div>
+              <p>Clinical and experimental pharmacology &#x26; physiology 51:e13858 <a href="https://www.ncbi.nlm.nih.gov/pubmed/38636940?dopt=Abstract">PubMed38636940</a></p>
+              <p>2024</p>
+            </div>
+            <div>Loganin exerts neuroprotective effect by inhibiting neuronal pyroptosis in rat with cerebral haemorrhage.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Yu Wang,Min Zhao,Jing Li,Yue Liu</div>
+          </div>
+          <div>
+            <div>
+              <p>iScience 27:109156 <a href="https://www.ncbi.nlm.nih.gov/pubmed/38439960?dopt=Abstract">PubMed38439960</a></p>
+              <p>2024</p>
+            </div>
+            <div>Trifluoperazine regulates blood-brain barrier permeability via the MLCK/p-MLC pathway to promote ischemic stroke recovery.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Wentao Zhang,Sisi Chen,Bin Ma,Yingmei Ding,Xiaofen Liu,Caijun He,Biao Wang,Mei Yuan</div>
+          </div>
+          <div>
+            <div>
+              <p>International journal of biological sciences 20:367-386 <a href="https://www.ncbi.nlm.nih.gov/pubmed/38164187?dopt=Abstract">PubMed38164187</a></p>
+              <p>2024</p>
+            </div>
+            <div>Rebalancing TGF-β/PGE breaks RT-induced immunosuppressive barriers by enhancing tumor-infiltrated dendritic cell homing.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Ziqi Zhou,Qianqian Zhou,Jing Zhao,Xiaorong Hou,Junfang Yan,Xiansong Sun,Zhiwei Yang,Jiabin Ma,Fuquan Zhang,Linsheng Zhan,Ke Hu</div>
+          </div>
+          <div>
+            <div>
+              <p>American journal of physiology. Lung cellular and molecular physiology 325:L741-L755 <a href="https://www.ncbi.nlm.nih.gov/pubmed/37847687?dopt=Abstract">PubMed37847687</a></p>
+              <p>2023</p>
+            </div>
+            <div>Loss of prolyl hydroxylase 1 and 2 in SM22α-expressing cells prevents Hypoxia-Induced pulmonary hypertension.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Elizabeth A Barnes,Reiji Ito,Xibing Che,Cristina M Alvira,David N Cornfield</div>
+          </div>
+          <div>
+            <div>
+              <p>JCI insight 8: <a href="https://www.ncbi.nlm.nih.gov/pubmed/37561588?dopt=Abstract">PubMed37561588</a></p>
+              <p>2023</p>
+            </div>
+            <div>Vascular smooth muscle-specific YAP/TAZ deletion triggers aneurysm development in mouse aorta.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Marycarmen Arévalo Martínez,Olivia Ritsvall,Joakim Armstrong Bastrup,Selvi Celik,Gabriel Jakobsson,Fatima Daoud,Christopher Winqvist,Anders Aspberg,Catarina Rippe,Lars Maegdefessel,Alexandru Schiopu,Thomas A Jepps,Johan Holmberg,Karl Swärd,Sebastian Albinsson</div>
+          </div>
+          <div>
+            <div>
+              <p>Shock (Augusta, Ga.) 60:280-290 <a href="https://www.ncbi.nlm.nih.gov/pubmed/37405872?dopt=Abstract">PubMed37405872</a></p>
+              <p>2023</p>
+            </div>
+            <div>CHRONIC ETHANOL USE WORSENS GUT PERMEABILITY AND ALTERS TIGHT JUNCTION EXPRESSION IN A MURINE SEPSIS MODEL.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Takehiko Oami,Tetsuya Yumoto,Takashi Shimazui,Sofia Sarmiento,Nathan J Klingensmith,Ching-Wen Chen,Shunsuke Otani,Zhe Liang,Eileen M Burd,Zaid K Mahdi,Mandy L Ford,Craig M Coopersmith</div>
+          </div>
+          <div>
+            <div>
+              <p>Cell death &#x26; disease 14:391 <a href="https://www.ncbi.nlm.nih.gov/pubmed/37391432?dopt=Abstract">PubMed37391432</a></p>
+              <p>2023</p>
+            </div>
+            <div>Internalization of apoptotic cells during efferocytosis requires Mertk-mediated calcium influx.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Susumin Yang,Chanhyuk Min,Hyunji Moon,Byeongjin Moon,Juyeon Lee,Jaeseon Jeon,Hagyeong Kwon,Deokyun Jang,Daeho Park</div>
+          </div>
+          <div>
+            <div>
+              <p>Neurogastroenterology and motility 35:e14472 <a href="https://www.ncbi.nlm.nih.gov/pubmed/36264152?dopt=Abstract">PubMed36264152</a></p>
+              <p>2022</p>
+            </div>
+            <div>Heterozygous Actg2 mice mimic the phenotype of megacystis microcolon intestinal hypoperistalsis syndrome.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Hui Cai,Yongtao Xiao,Shanshan Chen,Ying Lu,Jun Du,Yaying You,Jing Zhu,Jie Zhou,Wei Cai,Ying Wang</div>
+          </div>
+          <div>
+            <div><a href="/products/publications?productId=ab76092">View all publications</a></div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="customer-reviews reduced-width">
+          <div>
+            <div></div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-buybox">
+          <div>
+            <div></div>
+          </div>
+        </div>
+        <div class="product-downloads">
+          <div>
+            <div></div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>right-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="recently-viewed">
+          <div>
+            <div></div>
+          </div>
+        </div>
+        <div class="product-pricing hidden">
+          <div>
+            <div>Price: Starts from ¥2805</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-promise reduced-width">
+          <div>
+            <div>
+              <h3 id="abcam-product-promise">Abcam Product Promise</h3>
+            </div>
+          </div>
+          <div>
+            <div>我们致力于为您的研究提供高质量的试剂，为您科研的每一步提供支持。若我们的产品未能达到预期性能，我们向您提供 Abcam Product Promise 保障。</div>
+            <div>详情请参阅我们的<a href="/legal/product-promise-terms-conditions">条款与条件。</a></div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <p>Please note: All products are 'FOR RESEARCH USE ONLY. NOT FOR USE IN DIAGNOSTIC OR THERAPEUTIC PROCEDURES'.</p>
+        <p>For licensing inquiries, please contact partnerships@abcam.com</p>
+      </div>
+    </main>
+    <footer></footer>
+  </body>
+</html>

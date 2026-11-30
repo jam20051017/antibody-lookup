@@ -1,0 +1,209 @@
+首页
+抗体定制
+目录抗体
+产品与服务
+研究领域
+艾比玛特
+人才计划
+蛋白质研究服务 目录抗体
+产品类型
+经典一抗
+二抗
+标签/内参抗体
+Beads抗体
+病理诊断与药物研发
+直标流式抗体
+模式小物种抗体
+辅助产品
+小分子抑制剂
+核酸研究试剂
+细胞因子
+重组蛋白
+酶标试剂盒
+PC4705
+复制
+货号
+规格
+价格(￥)
+PC4705S
+50ul
+2,100
+PC4705M
+100ul
+3,900
+
+以上产品均有现货供应
+
+订购咨询： orders@ab-mart.com
+
+订货热线： 4006-123-828
+
+技术支持：15618194176
+
+经销商名录：点击查看
+
+
+
+
+Note:  Application as IHC, only suitable for histochemical staining or fluorescence staining of paraffin-embedded sections. Application as ICC/IF, suitable for histochemical or fluorescent staining of frozen sections, as well as chemical and fluorescent staining at the cellular level.
+
+注意：抗体应用为IHC的，抗体只适合于石蜡切片的组化染色或者荧光染色。
+
+抗体应用为IF/ICC的，抗体适合于冰冻切片的组化染色或者荧光染色，以及细胞水平的化学染色和荧光染色。
+
+ABMART实验方案下载
+
+    蛋白质免疫共沉淀
+
+    蛋白质印迹
+
+    免疫荧光
+
+    免疫组化
+
+    膜再生
+
+    植物BPP法变性蛋白提取
+
+    组织制备成单细胞悬液
+
+经典一抗-MLCK Rabbit pAb
+Datasheet
+Background
+收起
+
+This gene, a muscle member of the immunoglobulin gene superfamily, encodes myosin light chain kinase which is a calcium/calmodulin dependent enzyme. This kinase phosphorylates myosin regulatory light chains to facilitate myosin interaction with actin filaments to produce contractile activity. This gene encodes both smooth muscle and nonmuscle isoforms. In addition, using a separate promoter in an intron in the 3' region, it encodes telokin, a small protein identical in sequence to the C-terminus of myosin light chain kinase, that is independently expressed in smooth muscle and functions to stabilize unphosphorylated myosin filaments. A pseudogene is located on the p arm of chromosome 3. Four transcript variants that produce four isoforms of the calcium/calmodulin dependent enzyme have been identified as well as two transcripts that produce two isoforms of telokin. Additional variants have been identified but lack full length transcripts. [provided by RefSeq].
+
+Alternative Name
+收起
+
+myosin light chain kinase; DKFZp686I10125; EC 2.7.11.18; FLJ12216; Kinase related protein; KRP; MLCK; MLCK1; MLCK108; MLCK210; MSTP083; MYLK1; Myosin light chain kinase smooth muscle and non muscle isozymes; Myosin light polypeptide kinase; OTTHUMP00000180642; OTTHUMP00000180643; smMLCK; Smooth muscle myosin light chain kinase; Telokin; deglutamylated form; MLCK; MYLK_HUMAN.
+
+Reactivity
+收起
+
+Human,Rat,Mouse,Chicken,Dog,Pig,Cow,Horse,Sheep,GuineaPig
+
+Application
+收起
+
+IHC,IF,ICC,FC
+
+Recommended Dilution
+收起
+
+IHC 1:50-1:200
+IF 1:100-500
+ICC 1:100-1:400
+FC 1:100
+
+Application Image
+收起
+FC
+IF
+	
+
+Blank control（black line）:HepG2. Primary Antibody (green line): Rabbit Anti-MLCK antibody (PC4705) Dilution:1ug/Test; Secondary Antibody（white blue line）: Goat anti-rabbit IgG-AF488 Dilution: 0.5ug/Test. Isotype control（orange line）: Normal Rabbit IgG Protocol The cells were fixed with 4% PFA (10min at room temperature)and then permeabilized with 90% ice-cold methanol for 20 min at -20℃, The cells were then incubated in 5%BSA to block non-specific protein-protein interactions for 30 min at room temperature .Cells stained with Primary Antibody for 30 min at room temperature. The secondary antibody used for 40 min at room temperature. Acquisition of 20,000 events was performed.
+
+
+	
+
+Blank control（black line）:HepG2. Primary Antibody (green line): Rabbit Anti-MLCK antibody (PC4705) Dilution:1ug/Test; Secondary Antibody（white blue line）: Goat anti-rabbit IgG-AF488 Dilution: 0.5ug/Test. Isotype control（orange line）: Normal Rabbit IgG Protocol The cells were fixed with 4% PFA (10min at room temperature)and then permeabilized with 90% ice-cold methanol for 20 min at -20℃, The cells were then incubated in 5%BSA to block non-specific protein-protein interactions for 30 min at room temperature .Cells stained with Primary Antibody for 30 min at room temperature. The secondary antibody used for 40 min at room temperature. Acquisition of 20,000 events was performed.
+
+Molecular Weight
+收起
+
+210kD
+
+Gene ID
+收起
+
+4638
+
+UniProt Accession
+收起
+
+Q15746
+
+Database Link
+收起
+
+https://www.uniprot.org/uniprotkb/Q15746
+
+Specificity
+收起
+
+Smooth muscle and non-muscle isozymes are expressed in a wide variety of adult and fetal tissues and in cultured endothelium with qualitative expression appearing to be neither tissue- nor development-specific. Non-muscle isoform 2 is the dominant splice variant expressed in various tissues. Telokin has been found in a wide variety of adult and fetal tissues.
+
+Immunogen
+收起
+
+KLH conjugated synthetic peptide derived from human MLCK
+
+Source
+收起
+
+Rabbit
+
+Clonality
+收起
+
+Polyclonal
+
+Purification Method
+收起
+
+affinity purified by Protein A
+
+Formulation
+收起
+
+Liquid
+
+Buffer
+收起
+
+0.01M TBS (pH7.4) with 1% BSA, 0.02% Proclin300 and 50% Glycerol.
+
+Storage Conditions
+收起
+
+Shipped at 4℃. Store at -20℃ for one year. Avoid repeated freeze/thaw cycles.
+
+咨询在线客服
+
+艾比玛特医药科技（上海）有限公司
+上海市徐汇区桂平路333号聚科生物园区1号楼1-3层
+
+邮箱：market@ab-mart.com
+
+应聘职位：hr@ab-mart.com
+
+订购专线：4006-123-828
+
+销售电话：13916964679（微信同号）
+
+技术支持：15618194176（微信同号）
+
+华南经销商负责（广东，广西，福建，海南）：
+程经理：手机18616261485（微信同号）
+华北经销商负责（北京，天津，河北）：
+徐经理：手机15618191473（微信同号）
+南方经销商负责：
+
+陆经理：手机13122837132（微信同号）
+北方及西南经销商负责：
+
+张经理：手机13122150513（微信同号）
+
+      微信客服
+
+沪ICP备17056956号-2    沪公网安备31010402336882号
+
+公司历史
+研究领域
+产品和服务
+技术讲座
+发表文献
+招贤纳才
+咨询客服

@@ -1,0 +1,409 @@
+联系我们
+
+400-8787-807
+
+积分商城
+登录/注册
+快速订购
+ 加入购物车
+产品
+抗体
+一抗
+二抗
+精品
+兔多克隆抗体
+精品
+小鼠单克隆抗体
+重组
+兔单克隆抗体
+磷酸化抗体
+甲基化抗体
+乙酰化抗体
+瓜氨酸化抗体
+泛修饰性抗体
+乳酸化抗体
+泛素化抗体
+流式细胞术抗体
+纳米抗体
+hot
+IHC抗体/即用型
+直标一抗
+同型对照抗体
+内参抗体
+标签抗体
+Polymer酶标二抗
+hot
+IP专用二抗
+抗体套装
+试剂盒
+mIHC/mIF检测试剂盒
+IHC抗体试剂盒
+Sandwich ELISA试剂盒
+Cell Based ELISA试剂盒
+免疫组化试剂盒
+实验试剂
+Western Blot实验试剂
+IHC辅助试剂
+IF辅助试剂
+mIHC/mIF辅助试剂
+实验佐剂
+阳性对照
+重组蛋白
+真核重组蛋白
+原核重组蛋白
+研究领域
+癌症
+免疫学
+心血管
+细胞生物学
+表观遗传学
+干细胞
+代谢
+神经科学
+微生物学
+发育生物学
+信号通路
+查看所有细胞信号转导通路
+定制服务
+抗体定制服务
+病理检测服务
+蛋白免疫功能服务
+蛋白表达服务
+激光切割服务
+支持信息
+实验Protocols
+Western Blot
+IHC
+IF/ICC
+IP
+实验疑难解答
+Western Blot疑难排除
+IHC疑难排除
+IF/ICC疑难排除
+ELISA 疑难排除
+其他常见问题
+网站资源
+基因&蛋白信息库
+文献检索科学网站
+视频与学术研讨会
+实验教学视频
+学术会议
+宣传资料
+产品/专题刊物
+文献中心
+公司简介
+关于我们
+加入我们
+合作伙伴
+联系我们
+我的购物车
+Chinese
+Chinese
+English
+双十一购物狂欢：抗体买一送一！
+双十一购物狂欢：抗体买一送一！
+双十一购物狂欢：抗体买一送一！
+产品
+研究领域
+信号通路
+定制服务
+支持信息
+公司简介
+All Products
+Primary Antibodies
+Secondary Antibodies
+Proteins
+Sandwich ELISA Kits
+IHC reagents
+WB reagents
+
+相关搜索记录
+
+清除记录
+
+搜索建议
+
+首页
+>
+Products
+>
+Primary Antibodies
+>
+MYLK (Phospho Tyr471) Rabbit pAb
+
+Go Back
+
+MYLK (Phospho Tyr471) Rabbit pAb
+
+-YP1603
+
+文献引用（2）
+
+说明书
+
+SDS
+
+FAQ
+
+主要信息
+Target
+
+MYLK Phospho Tyr471
+
+Host Species
+
+Rabbit
+
+Reactivity
+
+Human, Mouse, Rat
+
+Applications
+
+WB, IHC
+
+MW
+
+200kD (Observed)
+
+Conjugate/Modification
+
+phosphate
+
+All
+IHC
+1 / 1
+详细信息
+相关产品
+抗原&靶点信息
+信号通路
+文献引用(2)
+详细信息
+推荐稀释比
+WB 1:500-2000; IHC 1:50-300
+Note: For IHC, we suggest antigen retrieval with TE buffer pH 9.0 (Cat#YS0004)
+组成
+Liquid in PBS containing 50% glycerol, 0.5% BSA and 0.02% sodium azide.
+特异性
+This antibody detects endogenous levels of Human,Mouse,Rat MLCK (Phospho Tyr471).The name of modified sites may be influenced by many factors, such as species (the modified site was not originally found in human samples) and the change of protein sequence (the previous protein sequence is incomplete, and the protein sequence may be prolonged with the development of protein sequencing technology). When naming, we will use the "numbers" in historical reference to keep the sites consistent with the reports. The antibody binds to the following modification sequence (lowercase letters are modification sites):GSHyL
+纯化工艺
+The antibody was affinity-purified from rabbit serum by affinity-chromatography using specific immunogen.
+储存
+-15°C to -25°C/1 year (Do not lower than -25°C)
+浓度
+1 mg/ml
+实测条带
+200kD
+修饰
+phosphate
+克隆性
+Polyclonal
+同种型
+IgG
+相关产品
+Secondary Antibodies
+Goat Anti Mouse IgG(H+L) (HRP)
+RS0001
+
+预览→
+
+Secondary Antibodies
+Goat Anti Rabbit IgG(H+L) (HRP)
+RS0002
+
+预览→
+
+Primary Antibodies
+β-actin (PTR2364) Mouse mAb
+YM3028
+
+预览→
+
+抗原&靶点信息
+免疫原:
+Synthesized peptide derived from human MLCK (Phospho Tyr471)
+特异性:
+This antibody detects endogenous levels of Human,Mouse,Rat MLCK (Phospho Tyr471).The name of modified sites may be influenced by many factors, such as species (the modified site was not originally found in human samples) and the change of protein sequence (the previous protein sequence is incomplete, and the protein sequence may be prolonged with the development of protein sequencing technology). When naming, we will use the "numbers" in historical reference to keep the sites consistent with the reports. The antibody binds to the following modification sequence (lowercase letters are modification sites):GSHyL
+展开内容
+基因名称:
+MYLK MLCK MLCK1 MYLK1
+蛋白名称:
+MLCK (Phospho Tyr471)
+别名:
+MYLK ;
+MLCK ;
+MLCK1 ;
+MYLK1 ;
+Myosin light chain kinase,smooth muscle ;
+MLCK ;
+smMLCK ;
+Kinase-related protein ;
+KRP ;
+Telokin ;
+[Cleaved into: Myosin light chain kinase,smooth muscle,deglutamylated form]
+展开内容
+数据库链接:
+Organism	基因 ID	SwissProt
+Human	4638;	Q15746;
+Mouse		Q6PDN3;
+背景:
+myosin light chain kinase (MYLK) Homo sapiens This gene , a muscle member of the immunoglobulin gene superfamily , encodes myosin light chain kinase which is a calcium/calmodulin dependent enzyme. This kinase phosphorylates myosin regulatory light chains to facilitate myosin interaction with actin filaments to produce contractile activity. This gene encodes both smooth muscle and nonmuscle isoforms. In addition , using a separate promoter in an intron in the 3&apos; region , it encodes telokin , a small protein identical in sequence to the C-terminus of myosin light chain kinase , that is independently expressed in smooth muscle and functions to stabilize unphosphorylated myosin filaments. A pseudogene is located on the p arm of chromosome 3. Four transcript variants that produce four isoforms of the calcium/calmodulin dependent enzyme have been identified as well as two transcripts that produce two isoforms of telokin. Additional variants have been
+展开内容
+功能:
+Alternative products:Additional isoforms seem to exist ,Catalytic activity:ATP + [myosin light-chain] = ADP + [myosin light-chain] phosphate. ,cofactor:Calcium. ,cofactor:Magnesium. ,enzyme regulation:Isoform 1 is activated by phosphorylation on Tyr-464 and Tyr-471. Isoforms which lack these tyrosine residues are not regulated in this way. All catalytically active isoforms require binding to calcium and calmodulin for activation. ,Function:Calcium/calmodulin-dependent enzyme implicated in smooth muscle contraction via phosphorylation of myosin light chains (MLC) . Implicated in the regulation of endothelial as well as vascular permeability. In the nervous system it has been shown to control the growth initiation of astrocytic processes in culture and to participate in transmitter release at synapses formed between cultured sympathetic ganglion cells. Critical participant in signaling sequences that result in fibroblast apoptosis. ,online information:Myosin light-chain kinase entry ,PTM:MLCK is probably down-regulated by phosphorylation. ,similarity:Belongs to the protein kinase superfamily. CAMK Ser/Thr protein kinase family. ,similarity:Contains 1 fibronectin type-III domain. ,similarity:Contains 1 protein kinase domain. ,similarity:Contains 9 Ig-like C2-type (immunoglobulin-like) domains. ,subunit:All isoforms including Telokin bind calmodulin. ,tissue specificity:Smooth muscle and non-muscle isozymes are expressed in a wide variety of adult and fetal tissues and in cultured endothelium with qualitative expression appearing to be neither tissue- nor development-specific. Non-muscle isoform 2 is the dominant splice variant expressed in various tissues. Telokin has been found in a wide variety of adult and fetal tissues. ,
+展开内容
+细胞定位:
+Cytoplasm . Cell projection , lamellipodium . Cleavage furrow . Cytoplasm , cytoskeleton , stress fiber . Localized to stress fibers during interphase and to the cleavage furrow during mitosis. .
+组织表达:
+Smooth muscle and non-muscle isozymes are expressed in a wide variety of adult and fetal tissues and in cultured endothelium with qualitative expression appearing to be neither tissue- nor development-specific. Non-muscle isoform 2 is the dominant splice variant expressed in various tissues. Telokin has been found in a wide variety of adult and fetal tissues. Accumulates in well differentiated enterocytes of the intestinal epithelium in response to tumor necrosis factor (TNF) .
+展开内容
+研究领域:
+>>Calcium signaling pathway ;
+>>cGMP-PKG signaling pathway ;
+>>Vascular smooth muscle contraction ;
+>>Apelin signaling pathway ;
+>>Focal adhesion ;
+>>Platelet activation ;
+>>Regulation of actin cytoskeleton ;
+>>Oxytocin signaling pathway ;
+>>Gastric acid secretion
+展开内容
+信号通路
+Cellular Processes >> Cellular community - eukaryotes >> Focal adhesion
+Cellular Processes >> Cell motility >> Regulation of actin cytoskeleton
+Organismal Systems >> Immune system >> Platelet activation
+Organismal Systems >> Endocrine system >> Oxytocin signaling pathway
+Organismal Systems >> Circulatory system >> Vascular smooth muscle contraction
+Environmental Information Processing >> Signal transduction >> Apelin signaling pathway
+Environmental Information Processing >> Signal transduction >> Calcium signaling pathway
+Environmental Information Processing >> Signal transduction >> cGMP-PKG signaling pathway
+文献引用（2）
+Filter by
+
+Applications:
+
+WB (2)
+
+Reactivity:
+
+Rat (2)
+
+Sort by:
+
+Yu-Ping-Feng Formula Ameliorates Alveolar-Capillary Barrier Injury Induced by Exhausted-Exercise via Regulation of Cytoskeleton
+Journal：
+
+Frontiers in Pharmacology
+
+Author：
+
+Di Wang
+
+Year：
+
+2022
+
+Applications：
+
+WB
+
+Reactivity：
+
+Rat
+
+Resveratrol Suppresses Sepsis-Induced Micro-vascular Hypo-Reactivity Through Rac1-MLCK Pathway
+Journal：
+
+JOURNAL OF SURGICAL RESEARCH
+
+Author：
+
+Zi-Gang Zhao
+
+Year：
+
+2026
+
+Applications：
+
+WB
+
+Reactivity：
+
+Rat
+
+1
+货号: YP1603
+规格
+价格
+货期
+数量
+200μL
+￥4680
+现货
+
+0
+
+100μL
+￥2800
+现货
+
+0
+
+50μL
+￥1500
+现货
+
+0
+
+加入购物车
+
+收藏
+
+定制服务咨询
+Recently Viewed Products
+Clear all
+产品
+一抗
+二抗
+磷酸化抗体
+乙酰化抗体
+瓜氨酸化抗体
+纳米抗体
+hot
+IHC抗体/即用型
+直标一抗
+mIHC/mIF检测试剂盒
+Sandwich ELISA试剂盒
+定制服务
+抗体定制服务
+病理检测服务
+蛋白免疫功能服务
+蛋白表达服务
+激光切割服务
+支持信息
+实验Protocols
+实验疑难解答
+网站资源
+视频与学术研讨会
+宣传资料
+公司简介
+关于我们
+加入我们
+合作伙伴
+联系我们
+
+We believe that every breakthrough in life sciences is the result of collaborative efforts.. Our mission is to empower the scientific community to advance the frontiers of knowledge, accelerate the pace of research, and ultimately contribute to the progress of human health and well-being.
+
+微信公众号
+
+丁香通
+
+小红书
+
+Copyright © 2024 Immunoway Biotechnology Co., LTD. All rights reserved Xiang ICP 苏ICP备15021248号-3
+|
+隐私政策
+|
+使用条款
+×

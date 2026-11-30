@@ -1,0 +1,1401 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Occludin抗体[EPR20992] (ab216327)| Abcam中文官网</title>
+    <link rel="canonical" href="https://www.abcam.cn/products/primary-antibodies/occludin-antibody-epr20992-ab216327">
+    <meta name="description" content="购买经敲除验证的重组Occludin兔单克隆抗体[EPR20992](ab216327)，Occludin抗体经WB,IP验证，可与人,小鼠,大鼠样本反应。237篇文献引用，8个独立用户反馈。">
+    <meta property="og:title" content="Occludin抗体[EPR20992] (ab216327)| Abcam中文官网">
+    <meta property="og:description" content="购买经敲除验证的重组Occludin兔单克隆抗体[EPR20992](ab216327)，Occludin抗体经WB,IP验证，可与人,小鼠,大鼠样本反应。237篇文献引用，8个独立用户反馈。">
+    <meta property="og:url" content="https://www.abcam.cn/products/primary-antibodies/occludin-antibody-epr20992-ab216327">
+    <meta property="og:image" content="https://content.abcam.com/products/images/occludin-antibody-epr20992-ab216327--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img68696.jpg/_jcr_content/renditions/webp-768.webp">
+    <meta property="og:image:secure_url" content="https://content.abcam.com/products/images/occludin-antibody-epr20992-ab216327--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img68696.jpg/_jcr_content/renditions/webp-768.webp">
+    <meta property="og:image:alt" content="Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Occludin antibody [EPR20992] (AB216327)">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Occludin抗体[EPR20992] (ab216327)| Abcam中文官网">
+    <meta name="twitter:description" content="购买经敲除验证的重组Occludin兔单克隆抗体[EPR20992](ab216327)，Occludin抗体经WB,IP验证，可与人,小鼠,大鼠样本反应。237篇文献引用，8个独立用户反馈。">
+    <meta name="twitter:image" content="https://content.abcam.com/products/images/occludin-antibody-epr20992-ab216327--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img68696.jpg/_jcr_content/renditions/webp-768.webp">
+    <meta name="published-time" content="2026-09-15T15:58:59">
+    <meta name="modified-time" content="2026-09-15T15:58:59">
+    <meta name="published-pim" content="2017-08-18T13:33:39">
+    <meta name="category-type" content="Primary Antibodies">
+    <meta name="product-slug" content="occludin-antibody-epr20992-ab216327">
+    <meta name="product-seo-level-one" content="primary-antibodies">
+    <meta name="product-id" content="AB216327">
+    <meta name="clickableuri" content="/en-us/products/primary-antibodies/occludin-antibody-epr20992-ab216327">
+    <meta name="pageurl" content="/en-us/products/primary-antibodies/occludin-antibody-epr20992-ab216327">
+    <meta name="template" content="product-detail-page">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org/",
+  "@type": "Product",
+  "name": "Occludin抗体[EPR20992] (ab216327)| Abcam中文官网",
+  "description": "购买经敲除验证的重组Occludin兔单克隆抗体[EPR20992](ab216327)，Occludin抗体经WB,IP验证，可与人,小鼠,大鼠样本反应。237篇文献引用，8个独立用户反馈。",
+  "brand": {
+    "@type": "Brand",
+    "name": "Abcam Limited"
+  },
+  "sku": "AB216327",
+  "offers": {
+    "@type": "Offer",
+    "url": "https://www.abcam.cn/products/primary-antibodies/occludin-antibody-epr20992-ab216327",
+    "priceCurrency": "CNY",
+    "price": "1902",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition",
+    "seller": {
+      "@type": "Organization",
+      "name": "Abcam Trading (Shanghai) Co., Ltd."
+    }
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4",
+    "bestRating": "5",
+    "worstRating": "1",
+    "reviewCount": "7",
+    "ratingCount": "7"
+  },
+  "image": [
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://content.abcam.com/products/images/occludin-antibody-epr20992-ab216327--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img68696.jpg",
+      "name": "Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Occludin antibody [EPR20992] (AB216327)",
+      "creator": {
+        "@type": "Organization",
+        "name": "Abcam Limited"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://content.abcam.com/products/images/occludin-antibody-epr20992-ab216327--immunohistochemistry-frozen-sections-img441760.jpg",
+      "name": "Immunohistochemistry (Frozen sections) - Anti-Occludin antibody [EPR20992] (AB216327)",
+      "creator": {
+        "@type": "Organization",
+        "name": "Abcam Limited"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://content.abcam.com/products/images/occludin-antibody-epr20992-ab216327--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img438038.jpg",
+      "name": "Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Occludin antibody [EPR20992] (AB216327)",
+      "creator": {
+        "@type": "Organization",
+        "name": "Abcam Limited"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://content.abcam.com/products/images/occludin-antibody-epr20992-ab216327--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img132763.jpg",
+      "name": "Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Occludin antibody [EPR20992] (AB216327)",
+      "creator": {
+        "@type": "Organization",
+        "name": "Abcam Limited"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://content.abcam.com/products/images/occludin-antibody-epr20992-ab216327--flow-cytometry-intracellular-img26076.jpg",
+      "name": "Flow Cytometry (Intracellular) - Anti-Occludin antibody [EPR20992] (AB216327)",
+      "creator": {
+        "@type": "Organization",
+        "name": "Abcam Limited"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://content.abcam.com/products/images/occludin-antibody-epr20992-ab216327--immunocytochemistry-immunofluorescence-img71841.jpg",
+      "name": "Immunocytochemistry/ Immunofluorescence - Anti-Occludin antibody [EPR20992] (AB216327)",
+      "creator": {
+        "@type": "Organization",
+        "name": "Abcam Limited"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://content.abcam.com/products/images/occludin-antibody-epr20992-ab216327--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img417483.jpg",
+      "name": "Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Occludin antibody [EPR20992] (AB216327)",
+      "creator": {
+        "@type": "Organization",
+        "name": "Abcam Limited"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://content.abcam.com/products/images/occludin-antibody-epr20992-ab216327--immunoprecipitation-img5037.jpg",
+      "name": "Immunoprecipitation - Anti-Occludin antibody [EPR20992] (AB216327)",
+      "creator": {
+        "@type": "Organization",
+        "name": "Abcam Limited"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://content.abcam.com/products/images/occludin-antibody-epr20992-ab216327--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img131030.jpg",
+      "name": "Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Occludin antibody [EPR20992] (AB216327)",
+      "creator": {
+        "@type": "Organization",
+        "name": "Abcam Limited"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://content.abcam.com/products/images/occludin-antibody-epr20992-ab216327--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img438036.jpg",
+      "name": "Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Occludin antibody [EPR20992] (AB216327)",
+      "creator": {
+        "@type": "Organization",
+        "name": "Abcam Limited"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://content.abcam.com/products/images/occludin-antibody-epr20992-ab216327--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img67007.jpg",
+      "name": "Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Occludin antibody [EPR20992] (AB216327)",
+      "creator": {
+        "@type": "Organization",
+        "name": "Abcam Limited"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://content.abcam.com/products/images/occludin-antibody-epr20992-ab216327--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img438037.jpg",
+      "name": "Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Occludin antibody [EPR20992] (AB216327)",
+      "creator": {
+        "@type": "Organization",
+        "name": "Abcam Limited"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://content.abcam.com/products/images/occludin-antibody-epr20992-ab216327--western-blot-img165487.jpg",
+      "name": "Western blot - Anti-Occludin antibody [EPR20992] (AB216327)",
+      "creator": {
+        "@type": "Organization",
+        "name": "Abcam Limited"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://content.abcam.com/products/images/occludin-antibody-epr20992-ab216327--western-blot-img139434.jpg",
+      "name": "Western blot - Anti-Occludin antibody [EPR20992] (AB216327)",
+      "creator": {
+        "@type": "Organization",
+        "name": "Abcam Limited"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://content.abcam.com/products/images/occludin-antibody-epr20992-ab216327--western-blot-img438232.jpg",
+      "name": "Western blot - Anti-Occludin antibody [EPR20992] (AB216327)",
+      "creator": {
+        "@type": "Organization",
+        "name": "Abcam Limited"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://content.abcam.com/products/images/occludin-antibody-epr20992-ab216327--western-blot-img438233.jpg",
+      "name": "Western blot - Anti-Occludin antibody [EPR20992] (AB216327)",
+      "creator": {
+        "@type": "Organization",
+        "name": "Abcam Limited"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://content.abcam.com/products/images/occludin-antibody-epr20992-ab216327--western-blot-img170764.jpg",
+      "name": "Western blot - Anti-Occludin antibody [EPR20992] (AB216327)",
+      "creator": {
+        "@type": "Organization",
+        "name": "Abcam Limited"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://content.abcam.com/products/images/occludin-antibody-epr20992-ab216327--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img417797.jpg",
+      "name": "Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Occludin antibody [EPR20992] (AB216327)",
+      "creator": {
+        "@type": "Organization",
+        "name": "Abcam Limited"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://content.abcam.com/products/images/occludin-antibody-epr20992-ab216327--immunocytochemistry-immunofluorescence-img22922.jpg",
+      "name": "Immunocytochemistry/ Immunofluorescence - Anti-Occludin antibody [EPR20992] (AB216327)",
+      "creator": {
+        "@type": "Organization",
+        "name": "Abcam Limited"
+      }
+    }
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Storage buffer",
+      "value": "pH: 7.2 - 7.4\nPreservative: 0.01% Sodium azide\nConstituents: PBS, 40% Glycerol (glycerin, glycerine), 0.05% BSA"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Isotype",
+      "value": "IgG"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Clonality",
+      "value": "Monoclonal"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Purification technique",
+      "value": "Affinity purification Protein A"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Form",
+      "value": "Liquid"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Reactive species",
+      "value": [
+        "Mouse",
+        "Rat",
+        "Dog",
+        "Human"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Host species",
+      "value": "Rabbit"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Applications",
+      "value": [
+        "IP",
+        "IHC-P",
+        "WB",
+        "Flow Cyt (Intra)",
+        "IHC-Fr",
+        "ICC/IF"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Citation Count",
+      "value": 452
+    }
+  ],
+  "isRelatedTo": [
+    {
+      "@type": "Product",
+      "url": "https://www.abcam.cn/products/primary-antibodies/occludin-antibody-cl1555-ab242202"
+    },
+    {
+      "@type": "Product",
+      "url": "https://www.abcam.cn/products/primary-antibodies/occludin-antibody-ab31721"
+    },
+    {
+      "@type": "Product",
+      "url": "https://www.abcam.cn/products/primary-antibodies/occludin-antibody-ab235986"
+    },
+    {
+      "@type": "Product",
+      "url": "https://www.abcam.cn/products/primary-antibodies/occludin-antibody-ab222691"
+    }
+  ]
+}</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="preload" href="/eds/styles/styles.css" as="style">
+    <link rel="preload" href="/eds/placeholders.json" as="fetch" crossorigin=""><!-- TRANSLATION SCRIPT (runs before main JS) -->
+    <script>
+  (function () {
+    function getLocale() {
+      const host = window.location.hostname;
+      const pathname = window.location.pathname;
+      const pathLocale = pathname.split('/')[1]?.toLowerCase();
+      if (pathLocale === 'jp-ja') return 'ja-jp';
+      if (pathLocale === 'ko-kr' || pathLocale === 'ko') return 'ko';
+      if (host.includes('.co.jp') || host.includes('-jp')) return 'ja-jp';
+      if (host.includes('.cn') || host.includes('-cn')) return 'zh-cn';
+      const locale = pathname.split('/')[1];
+      return locale ? locale.toLowerCase() : 'en-us';
+    }
+
+    function getContentLanguage(locale) {
+      const normalizedLocale = (locale || '').toLowerCase();
+      // Live locales for content-language. Add future locales here.
+      const contentLanguageByLocale = {
+        ko: 'ko',
+        'ko-kr': 'ko',
+        // 'en-us': 'en',
+        // 'zh-cn': 'zh',
+        // 'ja-jp': 'ja',
+        // 'jp-ja': 'ja',
+      };
+
+      return contentLanguageByLocale[normalizedLocale] || '';
+    }
+
+    const locale = getLocale();
+    const contentLanguage = getContentLanguage(locale);
+    if (contentLanguage) {
+      const meta = document.createElement('meta');
+      meta.setAttribute('http-equiv', 'content-language');
+      meta.setAttribute('content', contentLanguage);
+      document.head.appendChild(meta);
+    }
+
+    if (locale !== 'en-us') {
+      const script = document.createElement('script');
+      script.src = 'https://www.onelink-edge.com/moxie.min.js';
+      script.setAttribute('referrerpolicy', 'no-referrer-when-downgrade');
+      script.setAttribute('type', 'text/javascript');
+      script.setAttribute('data-oljs', locale === 'ja-jp' || locale === 'zh-cn' ? 'P40B9-6A17-377D-0038' : 'P2CB2-36A8-D4D6-47C9');
+      document.head.appendChild(script);
+    }
+  })();
+</script>
+    <script src="/eds/scripts/aem.js" type="module"></script>
+    <script src="/eds/scripts/scripts.js" type="module"></script>
+    <link rel="stylesheet" href="/eds/styles/styles.css">
+    <noscript>
+      <style>
+    body {
+      display: block;
+    }
+  </style>
+      <div class="js-disabled-warning" style="text-align: center; padding: 20px;">JavaScript is disabled in your browser. Please enable JavaScript to view this website.</div>
+    </noscript>
+  </head>
+  <body>
+    <header></header>
+    <main>
+      <div>
+        <div class="breadcrumb">
+          <div>
+            <div></div>
+          </div>
+        </div>
+        <div class="product-header reduced-width">
+          <div>
+            <div><em>AB216327</em></div>
+            <div>
+              <h1 id="anti-occludin-抗体-epr20992">Anti-Occludin 抗体 [EPR20992]</h1>
+              <h2 id="anti-occludin-antibody-epr20992">Anti-Occludin antibody [EPR20992]</h2>
+              <ul>
+                <li>RabMAb</li>
+                <li>Recombinant</li>
+                <li>KO Validated</li>
+                <li>20ul selling size</li>
+                <li><a href="#">了解详情</a></li>
+              </ul>
+              <p><em>4</em></p>
+              <p></p>
+              <p><em>(7 Reviews)</em></p>
+              <p>|</p>
+              <p><em>(452 Publications)</em></p>
+            </div>
+            <div>
+              <p>Anti-Occludin antibody [EPR20992] (ab216327) is a rabbit monoclonal antibody detecting Occludin in <strong>Western Blot, Flow Cytometry (Intra), IP, IHC-P, IHC-Fr, ICC/IF</strong>. Suitable for <strong>Dog, Human, Mouse, Rat</strong>.<br><br>- KO validated for confirmed specificity<br>- Biophysical QC for unrivalled batch-batch consistency<br>- Over 230 publications</p>
+              <p>查看别名</p>
+              <p>Occludin, OCLN</p>
+            </div>
+          </div>
+        </div>
+        <div class="product-overview reduced-width">
+          <div>
+            <div>19 Images</div>
+          </div>
+          <div>
+            <div>
+              <img src="https://content.abcam.com/products/images/occludin-antibody-epr20992-ab216327--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img68696.jpg/_jcr_content/renditions/webp-768.webp" alt="Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Occludin antibody [EPR20992] (AB216327)" loading="lazy">
+            </div>
+            <div>
+              <ul>
+                <li>IHC-P</li>
+              </ul>
+              <p><strong>Supplier Data</strong></p>
+              <h6 id="immunohistochemistry-formalinpfa-fixed-paraffin-embedded-sections---anti-occludin-antibody-epr20992-ab216327">Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Occludin antibody [EPR20992] (AB216327)</h6>
+              <p>Immunohistochemical analysis of paraffin-embedded human colon tissue labeling Occludin with ab216327 at 1/200 dilution, followed by Goat Anti-Rabbit IgG H&#x26;L (HRP) ready to use. Membranous staining on human colon is observed (PMID : 24268521). Counter stained with Hematoxylin.</p>
+              <p>Secondary antibody only control : <a href="/products/ihc-kits/rabbit-specific-ihc-polymer-detection-kit-hrp-dab-ab209101">ab209101</a> (Rabbit specific IHC polymer detection kit HRP/DAB).</p>
+              <p>Perform heat mediated antigen retrieval with Tris/EDTA buffer pH 9.0 before commencing with IHC staining protocol.</p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <img src="https://content.abcam.com/products/images/occludin-antibody-epr20992-ab216327--immunohistochemistry-frozen-sections-img441760.jpg/_jcr_content/renditions/webp-768.webp" alt="Immunohistochemistry (Frozen sections) - Anti-Occludin antibody [EPR20992] (AB216327)" loading="lazy">
+            </div>
+            <div>
+              <ul>
+                <li>IHC-Fr</li>
+              </ul>
+              <p><strong>AbReview</strong>85038****</p>
+              <h6 id="immunohistochemistry-frozen-sections---anti-occludin-antibody-epr20992-ab216327">Immunohistochemistry (Frozen sections) - Anti-Occludin antibody [EPR20992] (AB216327)</h6>
+              <p>Immunohistochemistry analysis of PFA-fixed, 0.3% Triton X-100 permeabilized frozen Human choroid plexus organoid (fresh frozen) tissue labelling Occludin with ab216327 at 1/200 dilution, followed by Donkey anti Rabbit (Alexa Fluor® 488) secondary antibody at 1/500 dilution dilution (green). The section was incubated with ab216327 for 24 hours at 4°C.</p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <img src="https://content.abcam.com/products/images/occludin-antibody-epr20992-ab216327--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img438038.jpg/_jcr_content/renditions/webp-768.webp" alt="Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Occludin antibody [EPR20992] (AB216327)" loading="lazy">
+            </div>
+            <div>
+              <ul>
+                <li>IHC-P</li>
+              </ul>
+              <p><strong>Lab</strong></p>
+              <h6 id="immunohistochemistry-formalinpfa-fixed-paraffin-embedded-sections---anti-occludin-antibody-epr20992-ab216327-1">Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Occludin antibody [EPR20992] (AB216327)</h6>
+              <p>Immunohistochemical analysis of paraffin-embedded Human colon labeling Occludin with ab216327 at 1/200 dilution, followed by Goat Anti-Rabbit IgG H&#x26;L (Alexa Fluor® 488) preadsorbed (<a href="/products/secondary-antibodies/goat-rabbit-igg-h-l-alexa-fluor-488-preadsorbed-ab150081">ab150081</a>). Heat mediated antigen retrieval was performed using <a href="/products/buffers/antigen-retrieval-buffer-100x-tris-edta-buffer-ph-90-ab93684">ab93684</a> (Tris/EDTA buffer, pH 9.0). Positive staining on human colon. The section was incubated with ab216327 at 4°C overnight. The section was then mounted using Fluoromount®. Image was taken with a confocal microscope (Leica-Microsystems, TCS SP8).</p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <img src="https://content.abcam.com/products/images/occludin-antibody-epr20992-ab216327--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img132763.jpg/_jcr_content/renditions/webp-768.webp" alt="Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Occludin antibody [EPR20992] (AB216327)" loading="lazy">
+            </div>
+            <div>
+              <ul>
+                <li>IHC-P</li>
+              </ul>
+              <p><strong>Supplier Data</strong></p>
+              <h6 id="immunohistochemistry-formalinpfa-fixed-paraffin-embedded-sections---anti-occludin-antibody-epr20992-ab216327-2">Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Occludin antibody [EPR20992] (AB216327)</h6>
+              <p>Immunohistochemical analysis of paraffin-embedded human breast tissue labeling Occludin with ab216327 at 1/200 dilution, followed by Goat Anti-Rabbit IgG H&#x26;L (HRP) ready to use. Membranous staining on human breast is observed. Counter stained with Hematoxylin.</p>
+              <p>Secondary antibody only control : <a href="/products/ihc-kits/rabbit-specific-ihc-polymer-detection-kit-hrp-dab-ab209101">ab209101</a> (Rabbit specific IHC polymer detection kit HRP/DAB).</p>
+              <p>Perform heat mediated antigen retrieval with Tris/EDTA buffer pH 9.0 before commencing with IHC staining protocol.</p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <img src="https://content.abcam.com/products/images/occludin-antibody-epr20992-ab216327--flow-cytometry-intracellular-img26076.jpg/_jcr_content/renditions/webp-768.webp" alt="Flow Cytometry (Intracellular) - Anti-Occludin antibody [EPR20992] (AB216327)" loading="lazy">
+            </div>
+            <div>
+              <ul>
+                <li>Flow Cyt (Intra)</li>
+              </ul>
+              <p><strong>Supplier Data</strong></p>
+              <h6 id="flow-cytometry-intracellular---anti-occludin-antibody-epr20992-ab216327">Flow Cytometry (Intracellular) - Anti-Occludin antibody [EPR20992] (AB216327)</h6>
+              <p>Intracellular flow cytometric analysis of 4% paraformaldehyde-fixed, 90% methanol-permeabilized Caco-2 (human colorectal adenocarcinoma cell line) cell line labeling Occludin with ab216327 at 1/60 dilution (red) compared with a Rabbit IgG, monoclonal [EPR25A] - Isotype Control (<a href="/products/primary-antibodies/rabbit-igg-monoclonal-epr25a-isotype-control-ab172730">ab172730</a>) (black) and an unlabeled control (cells without incubation with primary antibody and secondary antibody) (blue). Goat Anti-Rabbit IgG H&#x26;L (Alexa Fluor<sup>®</sup> 488) (<a href="/products/secondary-antibodies/goat-rabbit-igg-h-l-alexa-fluor-488-ab150077">ab150077</a>) at 1/2000 dilution was used as the secondary antibody.</p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <img src="https://content.abcam.com/products/images/occludin-antibody-epr20992-ab216327--immunocytochemistry-immunofluorescence-img71841.jpg/_jcr_content/renditions/webp-768.webp" alt="Immunocytochemistry/ Immunofluorescence - Anti-Occludin antibody [EPR20992] (AB216327)" loading="lazy">
+            </div>
+            <div>
+              <ul>
+                <li>ICC/IF</li>
+              </ul>
+              <p><strong>Supplier Data</strong></p>
+              <h6 id="immunocytochemistry-immunofluorescence---anti-occludin-antibody-epr20992-ab216327">Immunocytochemistry/ Immunofluorescence - Anti-Occludin antibody [EPR20992] (AB216327)</h6>
+              <p>Immunofluorescent analysis of 4% paraformaldehyde-fixed, 0.1% Triton X-100 permeabilized Caco-2 (human colorectal adenocarcinoma cell line) cells labeling Occludin with ab216327 at 1/100 dilution, followed by Goat Anti-Rabbit IgG H&#x26;L (Alexa Fluor<sup>®</sup> 488) (<a href="/products/secondary-antibodies/goat-rabbit-igg-h-l-alexa-fluor-488-ab150077">ab150077</a>) secondary antibody at 1/1000 dilution (green). Confocal image showing membrane staining on Caco-2 cell line.</p>
+              <p>The nuclear counter stain is DAPI (blue). Tubulin is detected with Anti-alpha Tubulin antibody [DM1A] - Microtubule Marker (Alexa Fluor® 594) (<a href="/products/primary-antibodies/alexa-fluor-594-alpha-tubulin-antibody-dm1a-microtubule-marker-ab195889">ab195889</a>) at 1/200 dilution (red).</p>
+              <p>Secondary antibody only control : Used PBS instead of primary antibody, secondary antibody is Goat Anti-Rabbit IgG H&#x26;L (Alexa Fluor<sup>®</sup> 488) (<a href="/products/secondary-antibodies/goat-rabbit-igg-h-l-alexa-fluor-488-ab150077">ab150077</a>) secondary antibody at 1/1000 dilution.</p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <img src="https://content.abcam.com/products/images/occludin-antibody-epr20992-ab216327--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img417483.jpg/_jcr_content/renditions/webp-768.webp" alt="Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Occludin antibody [EPR20992] (AB216327)" loading="lazy">
+            </div>
+            <div>
+              <ul>
+                <li>IHC-P</li>
+              </ul>
+              <p><strong>Lab</strong></p>
+              <h6 id="immunohistochemistry-formalinpfa-fixed-paraffin-embedded-sections---anti-occludin-antibody-epr20992-ab216327-3">Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Occludin antibody [EPR20992] (AB216327)</h6>
+              <p>Immunohistochemical analysis of paraffin-embedded human thyroid carcinoma labeling Occludin with ab216327 at 1/200 dilution, followed by Goat Anti-Rabbit IgG H&#x26;L (HRP polymer) (<a href="/products/secondary-antibodies/goat-rabbit-igg-h-l-hrp-polymer-ab214880">ab214880</a>), ready to use. Counter stained with Hematoxylin. Antigen retrieval was heat mediated antigen retrieval was performed using <a href="/products/buffers/antigen-retrieval-buffer-100x-tris-edta-buffer-ph-90-ab93684">ab93684</a> (Tris/EDTA buffer, pH 9.0). Secondary antibody only control : <a href="/products/ihc-kits/rabbit-specific-ihc-polymer-detection-kit-hrp-dab-ab209101">ab209101</a> (Rabbit specific IHC polymer detection kit HRP/DAB). Positive staining on human thyroid carcinoma. The section was incubated with ab216327 at 4°C overnight.</p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <img src="https://content.abcam.com/products/images/occludin-antibody-epr20992-ab216327--immunoprecipitation-img5037.jpg/_jcr_content/renditions/webp-768.webp" alt="Immunoprecipitation - Anti-Occludin antibody [EPR20992] (AB216327)" loading="lazy">
+            </div>
+            <div>
+              <ul>
+                <li>IP</li>
+              </ul>
+              <p><strong>Supplier Data</strong></p>
+              <h6 id="immunoprecipitation---anti-occludin-antibody-epr20992-ab216327">Immunoprecipitation - Anti-Occludin antibody [EPR20992] (AB216327)</h6>
+              <p>Occludin was immunoprecipitated from 0.35 mg of Caco-2 (human colorectal adenocarcinoma cell line) whole cell lysate with ab216327 at 1/40 dilution. Western blot was performed from the immunoprecipitate using ab216327 at 1/1000 dilution. VeriBlot for IP Detection Reagent (HRP) (<a href="/products/reagents/veriblot-for-ip-detection-reagent-hrp-ab131366">ab131366</a>), was used for detection at 1/10,000 dilution</p>
+              <p><strong>Lane 1 :</strong> Caco-2 whole cell lysate 10 μg (Input).</p>
+              <p><strong>Lane 2 :</strong> ab216327 IP in Caco-2 whole cell lysate.</p>
+              <p><strong>Lane 3 :</strong> Rabbit monoclonal IgG (<a href="/products/primary-antibodies/rabbit-igg-monoclonal-epr25a-isotype-control-ab172730">ab172730</a>) instead of ab216327 in Caco-2 whole cell lysate.</p>
+              <p>Blocking and dilution buffer and concentration : 5% NFDM/TBST.</p>
+              <p>Exposure time : 1 second.</p>
+              <p>The molecular weight observed is consistent with what has been described in the literature (PMID : 18647175, PMID : 19821483).</p>
+              <p>All lanes:</p>
+              <p>Immunoprecipitation - Anti-Occludin antibody [EPR20992] (ab216327)</p>
+              <p>Predicted band size: 59 kDa</p>
+              <p><em>false</em></p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <img src="https://content.abcam.com/products/images/occludin-antibody-epr20992-ab216327--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img131030.jpg/_jcr_content/renditions/webp-768.webp" alt="Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Occludin antibody [EPR20992] (AB216327)" loading="lazy">
+            </div>
+            <div>
+              <ul>
+                <li>IHC-P</li>
+              </ul>
+              <p><strong>Supplier Data</strong></p>
+              <h6 id="immunohistochemistry-formalinpfa-fixed-paraffin-embedded-sections---anti-occludin-antibody-epr20992-ab216327-4">Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Occludin antibody [EPR20992] (AB216327)</h6>
+              <p>Immunohistochemical analysis of paraffin-embedded rat kidney tissue labeling Occludin with ab216327 at 1/200 dilution, followed by Goat Anti-Rabbit IgG H&#x26;L (HRP) ready to use. Cytoplasmic staining on distal tubules of rat kidney is observed. Counter stained with Hematoxylin.</p>
+              <p>Secondary antibody only control : <a href="/products/ihc-kits/rabbit-specific-ihc-polymer-detection-kit-hrp-dab-ab209101">ab209101</a> (Rabbit specific IHC polymer detection kit HRP/DAB).</p>
+              <p>Perform heat mediated antigen retrieval with Tris/EDTA buffer pH 9.0 before commencing with IHC staining protocol.</p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <img src="https://content.abcam.com/products/images/occludin-antibody-epr20992-ab216327--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img438036.jpg/_jcr_content/renditions/webp-768.webp" alt="Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Occludin antibody [EPR20992] (AB216327)" loading="lazy">
+            </div>
+            <div>
+              <ul>
+                <li>IHC-P</li>
+              </ul>
+              <p><strong>Lab</strong></p>
+              <h6 id="immunohistochemistry-formalinpfa-fixed-paraffin-embedded-sections---anti-occludin-antibody-epr20992-ab216327-5">Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Occludin antibody [EPR20992] (AB216327)</h6>
+              <p>Immunohistochemical analysis of paraffin-embedded Rat colon labeling Occludin with ab216327 at 1/200 dilution, followed by Goat Anti-Rabbit IgG H&#x26;L (Alexa Fluor® 488) preadsorbed (<a href="/products/secondary-antibodies/goat-rabbit-igg-h-l-alexa-fluor-488-preadsorbed-ab150081">ab150081</a>). Heat mediated antigen retrieval was performed using <a href="/products/buffers/antigen-retrieval-buffer-100x-tris-edta-buffer-ph-90-ab93684">ab93684</a> (Tris/EDTA buffer, pH 9.0). Positive staining on Rat colon. The section was incubated with ab216327 at 4°C overnight. The section was then mounted using Fluoromount®. Image was taken with a confocal microscope (Leica-Microsystems, TCS SP8).</p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <img src="https://content.abcam.com/products/images/occludin-antibody-epr20992-ab216327--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img67007.jpg/_jcr_content/renditions/webp-768.webp" alt="Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Occludin antibody [EPR20992] (AB216327)" loading="lazy">
+            </div>
+            <div>
+              <ul>
+                <li>IHC-P</li>
+              </ul>
+              <p><strong>Supplier Data</strong></p>
+              <h6 id="immunohistochemistry-formalinpfa-fixed-paraffin-embedded-sections---anti-occludin-antibody-epr20992-ab216327-6">Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Occludin antibody [EPR20992] (AB216327)</h6>
+              <p>Immunohistochemical analysis of paraffin-embedded mouse kidney tissue labeling Occludin with ab216327 at 1/200 dilution, followed by Goat Anti-Rabbit IgG H&#x26;L (HRP) ready to use. Cytoplasmic staining on distal tubules of mouse kidney is observed. Counter stained with Hematoxylin.</p>
+              <p>Secondary antibody only control : <a href="/products/ihc-kits/rabbit-specific-ihc-polymer-detection-kit-hrp-dab-ab209101">ab209101</a> (Rabbit specific IHC polymer detection kit HRP/DAB).</p>
+              <p>Perform heat mediated antigen retrieval with Tris/EDTA buffer pH 9.0 before commencing with IHC staining protocol.</p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <img src="https://content.abcam.com/products/images/occludin-antibody-epr20992-ab216327--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img438037.jpg/_jcr_content/renditions/webp-768.webp" alt="Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Occludin antibody [EPR20992] (AB216327)" loading="lazy">
+            </div>
+            <div>
+              <ul>
+                <li>IHC-P</li>
+              </ul>
+              <p><strong>Lab</strong></p>
+              <h6 id="immunohistochemistry-formalinpfa-fixed-paraffin-embedded-sections---anti-occludin-antibody-epr20992-ab216327-7">Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Occludin antibody [EPR20992] (AB216327)</h6>
+              <p>Immunohistochemical analysis of paraffin-embedded Mouse colon labeling Occludin with ab216327 at 1/200 dilution, followed by Goat Anti-Rabbit IgG H&#x26;L (Alexa Fluor® 488) preadsorbed (<a href="/products/secondary-antibodies/goat-rabbit-igg-h-l-alexa-fluor-488-preadsorbed-ab150081">ab150081</a>). Heat mediated antigen retrieval was performed using <a href="/products/buffers/antigen-retrieval-buffer-100x-tris-edta-buffer-ph-90-ab93684">ab93684</a> (Tris/EDTA buffer, pH 9.0). Positive staining on Mouse colon. The section was incubated with ab216327 at 4°C overnight. The section was then mounted using Fluoromount®. Image was taken with a confocal microscope (Leica-Microsystems, TCS SP8).</p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <img src="https://content.abcam.com/products/images/occludin-antibody-epr20992-ab216327--western-blot-img165487.jpg/_jcr_content/renditions/webp-768.webp" alt="Western blot - Anti-Occludin antibody [EPR20992] (AB216327)" loading="lazy">
+            </div>
+            <div>
+              <ul>
+                <li>WB</li>
+              </ul>
+              <p><strong>Unknown</strong></p>
+              <h6 id="western-blot---anti-occludin-antibody-epr20992-ab216327">Western blot - Anti-Occludin antibody [EPR20992] (AB216327)</h6>
+              <p>Blocking/Dilution buffer : 5% NFDM/TBST.</p>
+              <p>All lanes:</p>
+              <p>Western blot - Anti-Occludin antibody [EPR20992] (ab216327) at 1/1000 dilution</p>
+              <p>Lane 1:</p>
+              <p>Caco-2 (Human colorectal adenocarcinoma epithelial cell) whole cell lysate at 20 µg</p>
+              <p>Lane 2:</p>
+              <p>bEnd.3 (Mouse brain endothelioma) whole cell lysate at 20 µg</p>
+              <p><strong>Secondary</strong></p>
+              <p>All lanes:</p>
+              <p>Western blot - Goat Anti-Rabbit IgG H&#x26;L (HRP) (&#x3C;a href='/products/secondary-antibodies/goat-rabbit-igg-h-l-hrp-ab97051'>ab97051&#x3C;/a>) at 1/10000 dilution</p>
+              <p>Predicted band size: 59 kDa</p>
+              <p>Observed band size: 65 kDa</p>
+              <p><em>false</em></p>
+              <p>Exposure time: 60s</p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <img src="https://content.abcam.com/products/images/occludin-antibody-epr20992-ab216327--western-blot-img139434.jpg/_jcr_content/renditions/webp-768.webp" alt="Western blot - Anti-Occludin antibody [EPR20992] (AB216327)" loading="lazy">
+            </div>
+            <div>
+              <ul>
+                <li>WB</li>
+              </ul>
+              <p><strong>Lab</strong></p>
+              <h6 id="western-blot---anti-occludin-antibody-epr20992-ab216327-1">Western blot - Anti-Occludin antibody [EPR20992] (AB216327)</h6>
+              <p><strong>Lanes 1 - 4 :</strong> Merged signal (red and green). Green - ab216327 observed at 59 kDa. Red - loading control, <a href="/products/primary-antibodies/gapdh-antibody-mabcam-9484-loading-control-ab9484">ab9484</a>, observed at 37 kDa.<br><br>ab216327 was shown to recognize Occludin in wild-type HAP1 cells as signal was lost at the expected MW in OCLN (Occludin) knockout cells. Additional cross-reactive bands were observed in the wild-type and knockout cells. Wild-type and OCLN (Occludin) knockout samples were subjected to SDS-PAGE. ab216327 and <a href="/products/primary-antibodies/gapdh-antibody-mabcam-9484-loading-control-ab9484">ab9484</a> (Mouse anti-GAPDH loading control) were incubated overnight at 4°C at 1/1000 dilution and 1/20000 dilution respectively. Blots were developed with Goat anti-Rabbit IgG H&#x26;L (IRDye<sup>®</sup> 800CW) preabsorbed <a href="/products/secondary-antibodies/goat-rabbit-igg-h-l-irdye-800cw-preadsorbed-ab216773">ab216773</a> and Goat anti-Mouse IgG H&#x26;L (IRDye<sup>®</sup> 680RD) preabsorbed <a href="/products/secondary-antibodies/goat-mouse-igg-h-l-irdye-680rd-preadsorbed-ab216776">ab216776</a> secondary antibodies at 1/20000 dilution for 1 hour at room temperature before imaging.<br><br>Occludin expression in HeLa is expected to be negative.</p>
+              <p>All lanes:</p>
+              <p>Western blot - Anti-Occludin antibody [EPR20992] (ab216327) at 1/1000 dilution</p>
+              <p>Lane 1:</p>
+              <p>Wild-type HAP1 whole cell lysate at 40 µg</p>
+              <p>Lane 2:</p>
+              <p>OCLN (Occludin) knockout HAP1 whole cell lysate at 40 µg</p>
+              <p>Lane 3:</p>
+              <p>HeLa whole cell lysate (Low Occludin expression) at 20 µg</p>
+              <p>Lane 4:</p>
+              <p>HepG2 whole cell lysate lysate (High Occludin expression) at 20 µg</p>
+              <p>Predicted band size: 59 kDa</p>
+              <p><em>false</em></p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <img src="https://content.abcam.com/products/images/occludin-antibody-epr20992-ab216327--western-blot-img438232.jpg/_jcr_content/renditions/webp-768.webp" alt="Western blot - Anti-Occludin antibody [EPR20992] (AB216327)" loading="lazy">
+            </div>
+            <div>
+              <ul>
+                <li>WB</li>
+              </ul>
+              <p><strong>Lab</strong></p>
+              <h6 id="western-blot---anti-occludin-antibody-epr20992-ab216327-2">Western blot - Anti-Occludin antibody [EPR20992] (AB216327)</h6>
+              <p>For cells express relatively low level of Occludin, we suggest optimizing experimental protocols (increasing lysate amount, using lower dilution or higher sensitivity ECL substrate) to improve results.</p>
+              <p>Blocking and Diluting buffer and concentration : 5% NFDM /TBST</p>
+              <p><a href="/products/primary-antibodies/gapdh-antibody-epr16891-loading-control-ab181602">ab181602</a> was used as a GAPDH loading control.</p>
+              <p>All lanes:</p>
+              <p>Western blot - Anti-Occludin antibody [EPR20992] (ab216327) at 1/1000 dilution</p>
+              <p>Lane 1:</p>
+              <p>Caco-2 (human colorectal adenocarcinoma epithelial cell) whole cell lysate at 20 µg</p>
+              <p>Lane 2:</p>
+              <p>DLD-1(human colorectal adenocarcinoma cell) whole cell lysate at 20 µg</p>
+              <p>Lane 3:</p>
+              <p>A431 (human epidermoid carcinoma epithelial cell) whole cell lysate at 20 µg</p>
+              <p>Lane 4:</p>
+              <p>A549 (human lung carcinoma epithelial cell) whole cell lysate at 20 µg</p>
+              <p>Lane 5:</p>
+              <p>HT-29 (human colorectal adenocarcinoma epithelial cell) whole cell lysate at 20 µg</p>
+              <p><strong>Secondary</strong></p>
+              <p>All lanes:</p>
+              <p>Western blot - Goat Anti-Rabbit IgG H&#x26;L (HRP) (&#x3C;a href='/products/secondary-antibodies/goat-rabbit-igg-h-l-hrp-ab97051'>ab97051&#x3C;/a>) at 1/20000 dilution</p>
+              <p>Observed band size: 16-60 kDa</p>
+              <p><em>false</em></p>
+              <p>Exposure time: 20s</p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <img src="https://content.abcam.com/products/images/occludin-antibody-epr20992-ab216327--western-blot-img438233.jpg/_jcr_content/renditions/webp-768.webp" alt="Western blot - Anti-Occludin antibody [EPR20992] (AB216327)" loading="lazy">
+            </div>
+            <div>
+              <ul>
+                <li>WB</li>
+              </ul>
+              <p><strong>Lab</strong></p>
+              <h6 id="western-blot---anti-occludin-antibody-epr20992-ab216327-3">Western blot - Anti-Occludin antibody [EPR20992] (AB216327)</h6>
+              <p>Occludin contains multiple isoforms, and the molecular weight range of different isoforms varies greatly (8kDa~59kDa). In addition, there are various post-translational modifications such as ubiquitination and proteolytic cleavage, so the band sizes and number of bands detected in different samples may vary. (PMID : 18647175, PMID : 19821483, PMID : 19457074, PMID : 11782481, PMID : 22083955)</p>
+              <p>Blocking and Diluting buffer and concentration : 5% NFDM /TBST</p>
+              <p><a href="/products/primary-antibodies/gapdh-antibody-epr16891-loading-control-ab181602">ab181602</a> was used as a GAPDH loading control.</p>
+              <p>All lanes:</p>
+              <p>Western blot - Anti-Occludin antibody [EPR20992] (ab216327) at 1/1000 dilution</p>
+              <p>Lane 1:</p>
+              <p>Mouse colon tissue lysate at 20 µg</p>
+              <p>Lane 2:</p>
+              <p>Mouse small intestine tissue lysate at 20 µg</p>
+              <p>Lane 3:</p>
+              <p>Mouse ileum tissue lysate at 20 µg</p>
+              <p>Lane 4:</p>
+              <p>Mouse liver tissue lysate at 20 µg</p>
+              <p>Lane 5:</p>
+              <p>Mouse Kidney tissue lysate at 20 µg</p>
+              <p>Lane 6:</p>
+              <p>Human colon tissue lysate at 20 µg</p>
+              <p><strong>Secondary</strong></p>
+              <p>All lanes:</p>
+              <p>Western blot - Goat Anti-Rabbit IgG H&#x26;L (HRP) (&#x3C;a href='/products/secondary-antibodies/goat-rabbit-igg-h-l-hrp-ab97051'>ab97051&#x3C;/a>) at 1/20000 dilution</p>
+              <p>Observed band size: 16-60 kDa</p>
+              <p><em>false</em></p>
+              <p>Exposure time: 100s</p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <img src="https://content.abcam.com/products/images/occludin-antibody-epr20992-ab216327--western-blot-img170764.jpg/_jcr_content/renditions/webp-768.webp" alt="Western blot - Anti-Occludin antibody [EPR20992] (AB216327)" loading="lazy">
+            </div>
+            <div>
+              <ul>
+                <li>WB</li>
+              </ul>
+              <p><strong>Unknown</strong></p>
+              <h6 id="western-blot---anti-occludin-antibody-epr20992-ab216327-4">Western blot - Anti-Occludin antibody [EPR20992] (AB216327)</h6>
+              <p>Blocking/Dilution buffer : 5% NFDM/TBST.</p>
+              <p>All lanes:</p>
+              <p>Western blot - Anti-Occludin antibody [EPR20992] (ab216327) at 1/1000 dilution</p>
+              <p>Lane 1:</p>
+              <p>Mouse colon tissue lysate at 20 µg</p>
+              <p>Lane 2:</p>
+              <p>Mouse brain tissue lysate at 20 µg</p>
+              <p>Lane 3:</p>
+              <p>Mouse lung tissue lysate at 20 µg</p>
+              <p>Lane 4:</p>
+              <p>Rat colon tissue lysate at 20 µg</p>
+              <p>Lane 5:</p>
+              <p>Rat brain tissue lysate at 20 µg</p>
+              <p>Lane 6:</p>
+              <p>Rat lung tissue lysate at 20 µg</p>
+              <p><strong>Secondary</strong></p>
+              <p>All lanes:</p>
+              <p>Western blot - Goat Anti-Rabbit IgG H&#x26;L (HRP) (&#x3C;a href='/products/secondary-antibodies/goat-rabbit-igg-h-l-hrp-ab97051'>ab97051&#x3C;/a>) at 1/10000 dilution</p>
+              <p>Predicted band size: 59 kDa</p>
+              <p>Observed band size: 65 kDa</p>
+              <p><em>false</em></p>
+              <p>Exposure time: 100s</p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <img src="https://content.abcam.com/products/images/occludin-antibody-epr20992-ab216327--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img417797.jpg/_jcr_content/renditions/webp-768.webp" alt="Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Occludin antibody [EPR20992] (AB216327)" loading="lazy">
+            </div>
+            <div>
+              <ul>
+                <li>IHC-P</li>
+              </ul>
+              <p><strong>Lab</strong></p>
+              <h6 id="immunohistochemistry-formalinpfa-fixed-paraffin-embedded-sections---anti-occludin-antibody-epr20992-ab216327-8">Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Occludin antibody [EPR20992] (AB216327)</h6>
+              <p>Tissue Microarrays stained for Anti-Occludin antibody [EPR20992] using ab216327 in immunohistochemical analysis. This table provides a detailed overview of positive (tick mark) and negaive (cross mark) staining per sample type tested. The sections were incubated with ab216327 at 4°C overnight used at 1 : 2000 dilution (1.05 μg/ml) followed by a ready to use Rabbit specific IHC polymer detection kit HRP/DAB secondary antibody (<a href="/products/ihc-kits/rabbit-specific-ihc-polymer-detection-kit-hrp-dab-ab209101">ab209101</a>). Counterstain was Hematoxylin. Heat mediated antigen retrieval was performed using <a href="/products/buffers/antigen-retrieval-buffer-100x-tris-edta-buffer-ph-90-ab93684">ab93684</a> (Tris/EDTA buffer, pH 9.0).</p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <img src="https://content.abcam.com/products/images/occludin-antibody-epr20992-ab216327--immunocytochemistry-immunofluorescence-img22922.jpg/_jcr_content/renditions/webp-768.webp" alt="Immunocytochemistry/ Immunofluorescence - Anti-Occludin antibody [EPR20992] (AB216327)" loading="lazy">
+            </div>
+            <div>
+              <ul>
+                <li>ICC/IF</li>
+              </ul>
+              <p><strong>Supplier Data</strong></p>
+              <h6 id="immunocytochemistry-immunofluorescence---anti-occludin-antibody-epr20992-ab216327-1">Immunocytochemistry/ Immunofluorescence - Anti-Occludin antibody [EPR20992] (AB216327)</h6>
+              <p>Immunofluorescent analysis of 4% paraformaldehyde-fixed, 0.1% Triton X-100 permeabilized MDCK (canine kidney cell line) cells labeling Occludin with ab216327 at 1/100 dilution, followed by Goat Anti-Rabbit IgG H&#x26;L (Alexa Fluor<sup>®</sup> 488) (<a href="/products/secondary-antibodies/goat-rabbit-igg-h-l-alexa-fluor-488-ab150077">ab150077</a>) secondary antibody at 1/1000 dilution (green). Confocal image showing membrane staining on MDCK (NBL-2) cell line.</p>
+              <p>The nuclear counter stain is DAPI (blue). Tubulin is detected with Anti-alpha Tubulin antibody [DM1A] - Microtubule Marker (Alexa Fluor® 594) (<a href="/products/primary-antibodies/alexa-fluor-594-alpha-tubulin-antibody-dm1a-microtubule-marker-ab195889">ab195889</a>) at 1/200 dilution (red).</p>
+              <p>Secondary antibody only control : Used PBS instead of primary antibody, secondary antibody is Goat Anti-Rabbit IgG H&#x26;L (Alexa Fluor<sup>®</sup> 488) (<a href="/products/secondary-antibodies/goat-rabbit-igg-h-l-alexa-fluor-488-ab150077">ab150077</a>) secondary antibody at 1/1000 dilution.</p>
+            </div>
+          </div>
+        </div>
+        <div class="product-variations reduced-width">
+          <div>
+            <div>
+              <h3 id="不同偶联物与剂型-1">不同偶联物与剂型 (1)</h3>
+            </div>
+          </div>
+          <div>
+            <div>
+              <ul>
+                <li>
+                  <p><a href="/products/primary-antibodies/occludin-antibody-epr20992-bsa-and-azide-free-ab224526">Carrier free</a></p>
+                  <p>Anti-Occludin antibody [EPR20992] - BSA and Azide free</p>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="product-keyfacts pdp-key-facts reduced-width expand-block">
+          <div>
+            <div>
+              <h3 id="关键信息">关键信息</h3>
+            </div>
+          </div>
+          <div>
+            <div>
+              <h6 id="宿主种属">宿主种属</h6>
+              <p>Rabbit</p>
+            </div>
+            <div>
+              <h6 id="克隆">克隆</h6>
+              <p>Monoclonal</p>
+            </div>
+            <div>
+              <h6 id="克隆号">克隆号</h6>
+              <p>EPR20992</p>
+            </div>
+            <div>
+              <h6 id="亚型">亚型</h6>
+              <p>IgG</p>
+            </div>
+            <div>
+              <h6 id="不含载体蛋白">不含载体蛋白</h6>
+              <p>No</p>
+            </div>
+            <div>
+              <h6 id="反应种属">反应种属</h6>
+              <p>Mouse, Rat, Dog, Human</p>
+            </div>
+            <div>
+              <h6 id="应用">应用</h6>
+              <p>IP, IHC-P, WB, Flow Cyt (Intra), IHC-Fr, ICC/IF</p>
+              <p><a href="#">applications</a></p>
+            </div>
+            <div>
+              <h6 id="免疫原">免疫原</h6>
+              <p>The exact immunogen used to generate this antibody is proprietary information.</p>
+            </div>
+            <div>
+              <h6 id="特异性">特异性</h6>
+              <p>&#x3C;p>This antibody is not suitable for ICC in mouse or rat species or for any testing rat intestinal tissues.&#x3C;/p>&#x3C;p>FURTHER INFORMATION ON SPECIFICITY (Chinese Version) available under the product protocols section. This file includes key technical notes of experience when using this product.&#x3C;/p></p>
+            </div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="related-products reduced-width">
+          <div>
+            <div>
+              <h3 id="替代产品">替代产品</h3>
+            </div>
+            <div>
+              <h5 id="primary-antibodies">Primary Antibodies</h5>
+              <p>AB242202</p>
+              <p><a href="/products/primary-antibodies/occludin-antibody-cl1555-ab242202">Anti-Occludin antibody [CL1555]</a></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/occludin-antibody-cl1555-ab242202--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img125662.jpg" alt="Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Occludin antibody [CL1555] (AB242202)" loading="lazy">
+              </p>
+              <ul>
+                <li>4</li>
+                <li>1</li>
+              </ul>
+            </div>
+            <div>
+              <h5 id="primary-antibodies-1">Primary Antibodies</h5>
+              <p>AB31721</p>
+              <p><a href="/products/primary-antibodies/occludin-antibody-ab31721">Anti-Occludin antibody</a></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/occludin-antibody-ab31721--western-blot-img102038.jpg" alt="Western blot - Anti-Occludin antibody (AB31721)" loading="lazy">
+              </p>
+              <ul>
+                <li>4</li>
+                <li>19</li>
+              </ul>
+            </div>
+            <div>
+              <h5 id="primary-antibodies-2">Primary Antibodies</h5>
+              <p>AB235986</p>
+              <p><a href="/products/primary-antibodies/occludin-antibody-ab235986">Anti-Occludin antibody</a></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/occludin-antibody-ab235986--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img63257.jpg" alt="Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Occludin antibody (AB235986)" loading="lazy">
+              </p>
+              <ul>
+                <li>0</li>
+                <li>0</li>
+              </ul>
+            </div>
+            <div>
+              <h5 id="primary-antibodies-3">Primary Antibodies</h5>
+              <p>AB222691</p>
+              <p><a href="/products/primary-antibodies/occludin-antibody-ab222691">Anti-Occludin antibody</a></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/occludin-antibody-ab222691--flow-cytometry-img173796.jpg" alt="Flow Cytometry - Anti-Occludin antibody (AB222691)" loading="lazy">
+              </p>
+              <ul>
+                <li>5</li>
+                <li>1</li>
+              </ul>
+            </div>
+          </div>
+          <div>
+            <div>
+              <h3 id="搭配使用产品">搭配使用产品</h3>
+            </div>
+            <div>
+              <h5 id="primary-antibodies-4">Primary Antibodies</h5>
+              <p>AB221547</p>
+              <p><a href="/products/primary-antibodies/zo1-tight-junction-protein-antibody-epr19945-296-ab221547">Anti-ZO1 tight junction protein antibody [EPR19945-296]</a></p>
+              <p></p>
+              <p><em>20ul selling size|RabMAb|Recombinant</em></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/zo1-tight-junction-protein-antibody-epr19945-296-ab221547--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img41359.jpg" alt="Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-ZO1 tight junction protein antibody [EPR19945-296] (AB221547)" loading="lazy">
+              </p>
+              <ul>
+                <li>5</li>
+                <li>6</li>
+              </ul>
+            </div>
+            <div>
+              <h5 id="primary-antibodies-5">Primary Antibodies</h5>
+              <p>AB307692</p>
+              <p><a href="/products/primary-antibodies/claudin-1-antibody-epr25359-48-ab307692">Anti-Claudin 1 antibody [EPR25359-48]</a></p>
+              <p></p>
+              <p><em>BOND RX™ Validated|20ul selling size|RabMAb|Recombinant|KO Validated</em></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/claudin-1-antibody-epr25359-48-ab307692--immunocytochemistry-immunofluorescence-img446326.jpg" alt="Immunocytochemistry/ Immunofluorescence - Anti-Claudin 1 antibody [EPR25359-48] (AB307692)" loading="lazy">
+              </p>
+              <ul>
+                <li>0</li>
+                <li>0</li>
+              </ul>
+            </div>
+            <div>
+              <h5 id="primary-antibodies-6">Primary Antibodies</h5>
+              <p>AB131259</p>
+              <p><a href="/products/primary-antibodies/claudin-5-antibody-epr7583-ab131259">Anti-Claudin 5 antibody [EPR7583]</a></p>
+              <p></p>
+              <p><em>RabMAb|Recombinant|20ul selling size</em></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/claudin-5-antibody-epr7583-ab131259--western-blot-img105262.jpg" alt="Western blot - Anti-Claudin 5 antibody [EPR7583] (AB131259)" loading="lazy">
+              </p>
+              <ul>
+                <li>4</li>
+                <li>7</li>
+              </ul>
+            </div>
+            <div>
+              <h5 id="primary-antibodies-7">Primary Antibodies</h5>
+              <p>AB272692</p>
+              <p><a href="/products/primary-antibodies/muc2-antibody-epr23479-47-ab272692">Anti-MUC2 antibody [EPR23479-47]</a></p>
+              <p></p>
+              <p><em>BOND RX™ Validated|20ul selling size|RabMAb|Advanced Validation|Recombinant|Trial Size</em></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/muc2-antibody-epr23479-47-ab272692--immunohistochemistry-frozen-sections-img107731.jpg" alt="Immunohistochemistry (Frozen sections) - Anti-MUC2 antibody [EPR23479-47] (AB272692)" loading="lazy">
+              </p>
+              <ul>
+                <li>5</li>
+                <li>7</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-reactivity reduced-width">
+          <div>
+            <div>
+              <h3 id="反应性数据">反应性数据</h3>
+            </div>
+          </div>
+          <div>
+            <div>{ "title": "Reactivity Data", "filters": { "stats": ["", "Species", "Dilution Info", "Notes"], "tabs": { "all-applications": {"fullname" : "All Applications", "shortname": "All Applications"}, "IP" : {"fullname" : "Immunoprecipitation", "shortname":"IP"}, "IHCFr" : {"fullname" : "Immunohistochemistry (Frozen sections)", "shortname":"IHC-Fr"}, "WB" : {"fullname" : "Western blot", "shortname":"WB"}, "ICCIF" : {"fullname" : "Immunocytochemistry/ Immunofluorescence", "shortname":"ICC/IF"}, "IHCP" : {"fullname" : "Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections)", "shortname":"IHC-P"}, "FlowCytIntra" : {"fullname" : "Flow Cytometry (Intracellular)", "shortname":"Flow Cyt (Intra)"} }, "product-promise": { "all": "all", "testedAndGuaranteed": "tested", "guaranteed": "expected", "predicted": "predicted", "notRecommended": "not-recommended" } }, "values": { "Human": { "IP-species-checked": "testedAndGuaranteed", "IP-species-dilution-info": "1/40", "IP-species-notes": "&#x3C;p>&#x3C;/p>", "IHCFr-species-checked": "testedAndGuaranteed", "IHCFr-species-dilution-info": "1/200", "IHCFr-species-notes": "&#x3C;p>&#x3C;/p>", "WB-species-checked": "testedAndGuaranteed", "WB-species-dilution-info": "1/1000", "WB-species-notes": "&#x3C;p>Please upload more of the lysate or use lower dilution of ab216327 when testing bEnd.3.&#x3C;/p>&#x3C;p>Occludin contains multiple isoforms, and the molecular weight range of different isoforms varies greatly (8kDa~59kDa). In addition, there are various post-translational modifications such as ubiquitination and proteolytic cleavage, so the band sizes and number of bands detected in different samples may vary. (PMID: 18647175, PMID: 19821483, PMID: 19457074, PMID: 11782481, PMID: 22083955).&#x3C;/p>", "ICCIF-species-checked": "testedAndGuaranteed", "ICCIF-species-dilution-info": "1/100", "ICCIF-species-notes": "&#x3C;p>This antibody is not suitable for ICC in mouse or rat species.&#x3C;/p>", "IHCP-species-checked": "testedAndGuaranteed", "IHCP-species-dilution-info": "1/200", "IHCP-species-notes": "&#x3C;p>&#x3C;/p> Perform heat-mediated antigen retrieval with Tris/EDTA buffer pH 9.0 before commencing with IHC staining protocol.", "FlowCytIntra-species-checked": "testedAndGuaranteed", "FlowCytIntra-species-dilution-info": "1/60", "FlowCytIntra-species-notes": "&#x3C;p>&#x3C;/p>" }, "Mouse": { "IP-species-checked": "guaranteed", "IP-species-dilution-info": "", "IP-species-notes": "", "IHCFr-species-checked": "guaranteed", "IHCFr-species-dilution-info": "", "IHCFr-species-notes": "", "WB-species-checked": "testedAndGuaranteed", "WB-species-dilution-info": "1/1000", "WB-species-notes": "&#x3C;p>Please upload more of the lysate or use lower dilution of ab216327 when testing bEnd.3.&#x3C;/p>&#x3C;p>Occludin contains multiple isoforms, and the molecular weight range of different isoforms varies greatly (8kDa~59kDa). In addition, there are various post-translational modifications such as ubiquitination and proteolytic cleavage, so the band sizes and number of bands detected in different samples may vary. (PMID: 18647175, PMID: 19821483, PMID: 19457074, PMID: 11782481, PMID: 22083955).&#x3C;/p>", "ICCIF-species-checked": "notRecommended", "ICCIF-species-dilution-info": "1/100", "ICCIF-species-notes": "&#x3C;p>This antibody is not suitable for ICC in mouse or rat species.&#x3C;/p>", "IHCP-species-checked": "testedAndGuaranteed", "IHCP-species-dilution-info": "1/200", "IHCP-species-notes": "&#x3C;p>&#x3C;/p> Perform heat-mediated antigen retrieval with Tris/EDTA buffer pH 9.0 before commencing with IHC staining protocol.", "FlowCytIntra-species-checked": "guaranteed", "FlowCytIntra-species-dilution-info": "", "FlowCytIntra-species-notes": "" }, "Rat": { "IP-species-checked": "guaranteed", "IP-species-dilution-info": "", "IP-species-notes": "", "IHCFr-species-checked": "guaranteed", "IHCFr-species-dilution-info": "", "IHCFr-species-notes": "", "WB-species-checked": "testedAndGuaranteed", "WB-species-dilution-info": "1/1000", "WB-species-notes": "&#x3C;p>Please upload more of the lysate or use lower dilution of ab216327 when testing bEnd.3.&#x3C;/p>&#x3C;p>Occludin contains multiple isoforms, and the molecular weight range of different isoforms varies greatly (8kDa~59kDa). In addition, there are various post-translational modifications such as ubiquitination and proteolytic cleavage, so the band sizes and number of bands detected in different samples may vary. (PMID: 18647175, PMID: 19821483, PMID: 19457074, PMID: 11782481, PMID: 22083955).&#x3C;/p>", "ICCIF-species-checked": "notRecommended", "ICCIF-species-dilution-info": "1/100", "ICCIF-species-notes": "&#x3C;p>This antibody is not suitable for ICC in mouse or rat species.&#x3C;/p>", "IHCP-species-checked": "testedAndGuaranteed", "IHCP-species-dilution-info": "1/200", "IHCP-species-notes": "&#x3C;p>&#x3C;/p> Perform heat-mediated antigen retrieval with Tris/EDTA buffer pH 9.0 before commencing with IHC staining protocol.", "FlowCytIntra-species-checked": "guaranteed", "FlowCytIntra-species-dilution-info": "", "FlowCytIntra-species-notes": "" }, "Dog": { "IP-species-checked": "guaranteed", "IP-species-dilution-info": "", "IP-species-notes": "", "IHCFr-species-checked": "guaranteed", "IHCFr-species-dilution-info": "", "IHCFr-species-notes": "", "WB-species-checked": "testedAndGuaranteed", "WB-species-dilution-info": "1/1000", "WB-species-notes": "&#x3C;p>Please upload more of the lysate or use lower dilution of ab216327 when testing bEnd.3.&#x3C;/p>&#x3C;p>Occludin contains multiple isoforms, and the molecular weight range of different isoforms varies greatly (8kDa~59kDa). In addition, there are various post-translational modifications such as ubiquitination and proteolytic cleavage, so the band sizes and number of bands detected in different samples may vary. (PMID: 18647175, PMID: 19821483, PMID: 19457074, PMID: 11782481, PMID: 22083955).&#x3C;/p>", "ICCIF-species-checked": "testedAndGuaranteed", "ICCIF-species-dilution-info": "1/100", "ICCIF-species-notes": "&#x3C;p>This antibody is not suitable for ICC in mouse or rat species.&#x3C;/p>", "IHCP-species-checked": "guaranteed", "IHCP-species-dilution-info": "", "IHCP-species-notes": "", "FlowCytIntra-species-checked": "guaranteed", "FlowCytIntra-species-dilution-info": "", "FlowCytIntra-species-notes": "" }, "Recombinant full length protein - Human": { "IP-species-checked": "notRecommended", "IP-species-dilution-info": "", "IP-species-notes": "", "IHCFr-species-checked": "notRecommended", "IHCFr-species-dilution-info": "", "IHCFr-species-notes": "", "WB-species-checked": "testedAndGuaranteed", "WB-species-dilution-info": "1/1000", "WB-species-notes": "&#x3C;p>Please upload more of the lysate or use lower dilution of ab216327 when testing bEnd.3.&#x3C;/p>&#x3C;p>Occludin contains multiple isoforms, and the molecular weight range of different isoforms varies greatly (8kDa~59kDa). In addition, there are various post-translational modifications such as ubiquitination and proteolytic cleavage, so the band sizes and number of bands detected in different samples may vary. (PMID: 18647175, PMID: 19821483, PMID: 19457074, PMID: 11782481, PMID: 22083955).&#x3C;/p>", "ICCIF-species-checked": "notRecommended", "ICCIF-species-dilution-info": "", "ICCIF-species-notes": "", "IHCP-species-checked": "notRecommended", "IHCP-species-dilution-info": "", "IHCP-species-notes": "", "FlowCytIntra-species-checked": "notRecommended", "FlowCytIntra-species-dilution-info": "", "FlowCytIntra-species-notes": "" } } }</div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-notes reduced-width">
+          <div>
+            <div>
+              <h3 id="产品详情">产品详情</h3>
+            </div>
+          </div>
+          <div>
+            <div>
+              <p>Anti-Occludin antibody [EPR20992] (ab216327) was developed by Abcam using patented rabbit monoclonal antibody technology and is validated for use in Flow Cyt (Intra), ICC/IF, IHC-Fr, IHC-P, IP and WB.<br><br>Anti-Occludin antibody [EPR20992] (ab216327) was first used in a scientific publication in 2018 and has been cited over 237 times in peer reviewed journals. It's performance in Western blot in human, mouse and rat samples is trusted by the scientific community.<br><br>Abcam's high quality manufacturing and validation processes ensure Anti-Occludin antibody [EPR20992] (ab216327) has high sensitivity and specificity alongside high lot-to-lot consistency and reproducibility.<br><br>The specificity of Anti-Occludin antibody [EPR20992] (ab216327) has been confirmed by Western Blot testing in Occludin knockout HAP1 cells.<br><br>Anti-Occludin antibody [EPR20992] (ab216327) has 8 independent reviews from customers.<br><br>Anti-Occludin antibody [EPR20992] (ab216327) specifically detects Occludin (UniProt ID: Q16625; Molecular weight: 60kDa) and is sold in a convenient trial size to enable initial testing (10 µL) and larger sizes for subsequent scaling up experiments (100 µL and 1 mL).<br><br>Conjugation-ready, carrier free format available for antibody clone EPR20992 - <a href="/products/primary-antibodies/occludin-antibody-epr20992-bsa-and-azide-free-ab224526">ab224526</a>.<br><br>Occludin is a tight junction protein that plays a crucial role in maintaining the integrity of epithelial and endothelial barriers. In oncology, its downregulation is associated with increased tumorigenic and metastatic potential in cancers such as lung carcinoma, making it a potential prognostic biomarker and therapeutic target.</p>
+              <p><strong>Patented technology</strong><br>Our RabMAb<sup>®</sup> technology is a patented hybridoma-based technology for making rabbit monoclonal antibodies. For details on our patents, please refer to <a href="/legal/rabmab-patents">RabMAb<sup>®</sup> patents</a>.</p>
+              <p><strong>What are the advantages of a recombinant monoclonal antibody?</strong><br>This product is a recombinant monoclonal antibody, which offers several advantages including:</p>
+              <ul>
+                <li>- High batch-to-batch consistency and reproducibility</li>
+                <li>- Improved sensitivity and specificity</li>
+                <li>- Long-term security of supply</li>
+                <li>- Animal-free batch production</li>
+              </ul>
+              <p>For more information, read more on <a href="/products/primary-antibodies/monoclonal-recombinant-antibodies/recombinant-antibodies">recombinant antibodies</a>.</p>
+            </div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-storage-info reduced-width">
+          <div>
+            <div>
+              <h3 id="性能和储存信息">性能和储存信息</h3>
+            </div>
+          </div>
+          <div>
+            <div>
+              <h5 id="形式">形式</h5>
+            </div>
+            <div>Liquid</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="纯化工艺">纯化工艺</h5>
+            </div>
+            <div>Affinity purification Protein A</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="存储溶液">存储溶液</h5>
+            </div>
+            <div>pH: 7.2 - 7.4 Preservative: 0.01% Sodium azide Constituents: PBS, 40% Glycerol (glycerin, glycerine), 0.05% BSA</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="运输条件">运输条件</h5>
+            </div>
+            <div>Conditional Ambient</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="推荐的短期储存时间">推荐的短期储存时间</h5>
+            </div>
+            <div>1-2 weeks</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="推荐的短期储存条件">推荐的短期储存条件</h5>
+            </div>
+            <div>+4°C</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="推荐的长期储存条件">推荐的长期储存条件</h5>
+            </div>
+            <div>-20°C</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="分装信息">分装信息</h5>
+            </div>
+            <div>Upon delivery aliquot</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="储存信息">储存信息</h5>
+            </div>
+            <div>Avoid freeze / thaw cycle</div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-supplementary-info reduced-width">
+          <div>
+            <div>
+              <h3 id="补充信息">补充信息</h3>
+              <p>This supplementary information is collated from multiple sources and compiled automatically.</p>
+            </div>
+          </div>
+          <div>
+            <div>Occludin is a protein that plays an important mechanical role in forming tight junctions which are specialized connections between neighboring cell membranes. Alternative names for this target include occludin-1. The occludin protein has a molecular weight of approximately 65 kDa. It is expressed in a variety of tissues but levels tend to be high in epithelial and endothelial cells where tight junctions are essential for barrier functions. Occludin acts as integral membrane protein contributing to the complex structures that seal spaces between cells.</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="biological-function-summary">Biological function summary</h5>
+              <p>Occludin serves as an important component in maintaining cell-to-cell adhesion within tight junction complexes. It interacts with other tight junction proteins such as claudins and junctional adhesion molecules to regulate paracellular permeability. These interactions help maintain selective barrier properties of epithelial and endothelial layers preventing the passage of large molecules and pathogens while allowing passage of ions and small molecules. Occludin stabilizes the tight junctions by interacting with the cytoskeleton and signaling proteins that are important for tight junction assembly and maintenance.</p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <h5 id="pathways">Pathways</h5>
+              <p>Occludin functions prominently in the regulation of tight junction integrity and barrier function. It participates in pathways such as the tight junction signaling pathway and the paracellular transport pathway. Occludin interacts with ZO-1 a scaffolding protein bridging its interaction with the actin cytoskeleton which supports the structural organization and function of tight junctions. This connectivity allows for regulation of the permeability and transport across the epithelial barrier.</p>
+            </div>
+          </div>
+          <div>
+            <div>Disruptions in occludin function are connected to conditions such as inflammatory bowel disease (IBD) and some cancers. In IBD abnormal occludin expression can compromise intestinal barrier function leading to increased intestinal permeability and an inflammatory response. In certain cancers loss of occludin expression is linked to increased invasiveness and metastasis due to weakened cell adhesion. The dysfunction of proteins like ZO-1 which interact with occludin in these pathways also contributes to these pathological states highlighting the importance of occludin's regulatory roles in maintaining cellular barrier integrity.</div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-protocols reduced-width">
+          <div>
+            <div>
+              <h3 id="产品实验方案">产品实验方案</h3>
+            </div>
+          </div>
+          <div>
+            <div>For this product, it's our understanding that no specific protocols are required. You can visit:</div>
+            <div>
+              <ul>
+                <li>Visit the <a href="/technical-resources/protocols">General protocols</a></li>
+                <li>Visit the <a href="/technical-resources/troubleshooting">Troubleshooting</a></li>
+                <li>Download <a href="https://content.abcam.com/content/dam/abcam/product/documents/216/ab216327/Anti-Occludin-antibody-EPR20992-FURTHER-INFORMATION-ON-SPECIFICITY-Chinese-v4-ab216327%20(website).pdf">websiteProtocolBooklet|zh</a></li>
+              </ul>
+            </div>
+          </div>
+          <div>
+            <div></div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-target-data reduced-width">
+          <div>
+            <div>
+              <h3 id="靶点信息">靶点信息</h3>
+            </div>
+          </div>
+          <div>
+            <div>May play a role in the formation and regulation of the tight junction (TJ) paracellular permeability barrier. It is able to induce adhesion when expressed in cells lacking tight junctions.. (Microbial infection) Acts as a coreceptor for hepatitis C virus (HCV) in hepatocytes.</div>
+          </div>
+          <div>
+            <div><a href="/targets/ocln/8884">See full target information OCLN</a></div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-publications reduced-width">
+          <div>
+            <div>
+              <h3 id="文献-452">文献 (452)</h3>
+              <p>Recent publications for all applications. Explore the <a href="/products/publications?productId=ab216327">full list</a> and refine your search</p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <p>Frontiers in physiology 16:1643482 <a href="https://www.ncbi.nlm.nih.gov/pubmed/41059495?dopt=Abstract">PubMed41059495</a></p>
+              <p>2025</p>
+            </div>
+            <div>Development of a refined neonatal rabbit model of necrotizing enterocolitis with relatively longer survival.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Qing-Qing Guo,Hao Lin,Zhi-Xin Wang,Jian-Bo Wen,Juan-Juan Yang,Shi-Yun Lu</div>
+          </div>
+          <div>
+            <div>
+              <p>NPJ science of food 9:201 <a href="https://www.ncbi.nlm.nih.gov/pubmed/41028005?dopt=Abstract">PubMed41028005</a></p>
+              <p>2025</p>
+            </div>
+            <div>Fructophilic Apilactobacillus kunkeei alleviates high-fructose diet-induced lipid accumulation by modulating gut microbiota and intestinal barrier function in mice.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Haiyan Xu,Wenjia Ba,Rongzhuzhu Yu,Zijia He,Peizhi Wang,Xun Gou,Xiaoyu Zhang,Fang Wang</div>
+          </div>
+          <div>
+            <div>
+              <p>BMC sports science, medicine &#x26; rehabilitation 17:279 <a href="https://www.ncbi.nlm.nih.gov/pubmed/41024199?dopt=Abstract">PubMed41024199</a></p>
+              <p>2025</p>
+            </div>
+            <div>The impact of altered intestinal microbiota on intestinal immune function after acute exhaustive exercise in mice.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Guang Yang,Lina Gao,Yuqian Liu,Xiaoyang Xu,Wenqian Yang</div>
+          </div>
+          <div>
+            <div>
+              <p>Molecular medicine reports 32: <a href="https://www.ncbi.nlm.nih.gov/pubmed/40999974?dopt=Abstract">PubMed40999974</a></p>
+              <p>2025</p>
+            </div>
+            <div>Atractylodin inhibits ferroptosis in sepsis‑induced acute gastrointestinal injury via SIRT3/PRDX3.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Yun-Xia Hu,Ming-Qi Chen,Jian-Lin Wang,Tao Wu,Hai-Dong Zhang,Tong-Tong Li,Hui Gao,Yu Bai</div>
+          </div>
+          <div>
+            <div>
+              <p>Theranostics 15:9221-9239 <a href="https://www.ncbi.nlm.nih.gov/pubmed/40963908?dopt=Abstract">PubMed40963908</a></p>
+              <p>2025</p>
+            </div>
+            <div>Neutrophil extracellular traps induce endothelial damage and exacerbate vasospasm in traumatic brain injury.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Jinchao Wang,Lei Li,Jianye Xu,Dilmurat Gheyret,Kaiji Li,Xu Zhang,Haoran Jia,Ye Tian,Xiao Liu,Shenghui Li,Guili Yang,Yalong Gao,Ruilong Peng,Huajie Liu,Bin Liu,Jianfeng Zhuang,Cong Wang,Xin Chen,Yafan Liu,Bo Chen,Chuan Huang,Yuhan Li,Xin Chen,Jianning Zhang,Shu Zhang</div>
+          </div>
+          <div>
+            <div>
+              <p>Frontiers in physiology 16:1658389 <a href="https://www.ncbi.nlm.nih.gov/pubmed/40964620?dopt=Abstract">PubMed40964620</a></p>
+              <p>2025</p>
+            </div>
+            <div>Blood-spinal cord barrier alterations in a mouse model of centrifugation-induced hypergravity.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>David Dubayle,Jean-Luc Morel,Sighild Lemarchant</div>
+          </div>
+          <div>
+            <div>
+              <p>Frontiers in medicine 12:1636860 <a href="https://www.ncbi.nlm.nih.gov/pubmed/40933575?dopt=Abstract">PubMed40933575</a></p>
+              <p>2025</p>
+            </div>
+            <div>Identification of novel gut microbiota-related biomarkers in cerebral hemorrhagic stroke.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Fengli Ye,Huili Li,Hongying Li,Xiue Mu</div>
+          </div>
+          <div>
+            <div>
+              <p>Journal of cellular and molecular medicine 29:e70799 <a href="https://www.ncbi.nlm.nih.gov/pubmed/40922382?dopt=Abstract">PubMed40922382</a></p>
+              <p>2025</p>
+            </div>
+            <div>The Role of Endometriosis in Intestinal Inflammation: A Combined Mendelian Randomization and Cellular Study.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Zhigang Li,Fang Wang,Ernv Kang,Xiaoguang Zhen,Jianli Liu,Wenhao Wang</div>
+          </div>
+          <div>
+            <div>
+              <p>Cell death discovery 11:417 <a href="https://www.ncbi.nlm.nih.gov/pubmed/40883266?dopt=Abstract">PubMed40883266</a></p>
+              <p>2025</p>
+            </div>
+            <div>METTL3-mediated m6A modification of circCDKAL1 regulates macrophage M1 polarization and nasal epithelial cell barrier function in allergic rhinitis through IGF2BP2/JARID2/HMGB1 axis.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Jiabin Zhan,Dan Luo,Yunlong Fu,Yu Zhou,Rui Li,Xin Wei</div>
+          </div>
+          <div>
+            <div>
+              <p>Exploration (Beijing, China) 5:20240363 <a href="https://www.ncbi.nlm.nih.gov/pubmed/40873647?dopt=Abstract">PubMed40873647</a></p>
+              <p>2025</p>
+            </div>
+            <div>Suppresses CD8 T Cell Effector Function and Intestinal Inflammation.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Yingying Lin,Yuqi Wang,Yuning Zhang,Yao Lu,Juan Chen,Yongting Luo,Jian He,Qingfeng Luo,Heng Quan,Weiru Yu,Yujia Luo,Peng Xue,Yi Xue,Xiaoya Lin,Rui Ding,Lining Chen,Yiran Wang,Zenghui Xia,Liang Zhao,Hao Zhang,Ran Wang,Qingyu Wang,Xifan Wang,Jiaqi Su,Fazheng Ren,Cong Lv,Yixuan Li,Huiyuan Guo</div>
+          </div>
+          <div>
+            <div><a href="/products/publications?productId=ab216327">View all publications</a></div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="customer-reviews reduced-width">
+          <div>
+            <div></div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-buybox">
+          <div>
+            <div></div>
+          </div>
+        </div>
+        <div class="product-downloads">
+          <div>
+            <div><em>websiteProtocolBooklet</em></div>
+            <div>zh</div>
+            <div><a href="https://content.abcam.com/content/dam/abcam/product/documents/216/ab216327/Anti-Occludin-antibody-EPR20992-FURTHER-INFORMATION-ON-SPECIFICITY-Chinese-v4-ab216327%20(website).pdf"></a></div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>right-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="recently-viewed">
+          <div>
+            <div></div>
+          </div>
+        </div>
+        <div class="product-pricing hidden">
+          <div>
+            <div>Price: Starts from ¥1902</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-promise reduced-width">
+          <div>
+            <div>
+              <h3 id="abcam-product-promise">Abcam Product Promise</h3>
+            </div>
+          </div>
+          <div>
+            <div>我们致力于为您的研究提供高质量的试剂，为您科研的每一步提供支持。若我们的产品未能达到预期性能，我们向您提供 Abcam Product Promise 保障。</div>
+            <div>详情请参阅我们的<a href="/legal/product-promise-terms-conditions">条款与条件。</a></div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <p>Please note: All products are 'FOR RESEARCH USE ONLY. NOT FOR USE IN DIAGNOSTIC OR THERAPEUTIC PROCEDURES'.</p>
+        <p>For licensing inquiries, please contact partnerships@abcam.com</p>
+      </div>
+    </main>
+    <footer></footer>
+  </body>
+</html>
