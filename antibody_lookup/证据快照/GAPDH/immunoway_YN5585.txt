@@ -1,114 +1,109 @@
-联系我们
+Contact Us
 
-400-8787-807
-
-积分商城
-登录/注册
-快速订购
- 加入购物车
-产品
-抗体
-一抗
-二抗
-精品
-兔多克隆抗体
-精品
-小鼠单克隆抗体
-重组
-兔单克隆抗体
-磷酸化抗体
-甲基化抗体
-乙酰化抗体
-瓜氨酸化抗体
-泛修饰性抗体
-乳酸化抗体
-泛素化抗体
-流式细胞术抗体
-纳米抗体
+Rewards Store
+Register / Sign In
+Quick order
+ Add to car
+PRODUCTS
+Antibodies
+Primary Antibodies
+Secondary Antibodies
+Rabbit Monoclonal Antibodies
+Mouse Monoclonal Antibodies
+Rabbit Polyclonal Antibodies
+Phospho Specific Antibodies
+Methyl Antibodies
+Acetyl Antibodies
+Citrullination Antibodies
+Pan PTM Antibodies
+Lactyl Antibodies
+Ubiquityl Antibodies
+Flow Cytometry Antibodies
+Nanobodies
 hot
-IHC抗体/即用型
-直标一抗
-同型对照抗体
-内参抗体
-标签抗体
-Polymer酶标二抗
+IHC Antibodies & Ready-to-Use
+Fluorescent Conjugated Primary Antibodies
+Isotype Control Antibodies
+Control Antibodies
+Tag Antibodies
+Polymer HRP IHC Reagents
 hot
-IP专用二抗
-抗体套装
-试剂盒
-mIHC/mIF检测试剂盒
-IHC抗体试剂盒
-Sandwich ELISA试剂盒
-Cell Based ELISA试剂盒
-免疫组化试剂盒
-实验试剂
-Western Blot实验试剂
-IHC辅助试剂
-IF辅助试剂
-mIHC/mIF辅助试剂
-实验佐剂
-阳性对照
-重组蛋白
-真核重组蛋白
-原核重组蛋白
-研究领域
-癌症
-免疫学
-心血管
-细胞生物学
-表观遗传学
-干细胞
-代谢
-神经科学
-微生物学
-发育生物学
-信号通路
-查看所有细胞信号转导通路
-定制服务
-抗体定制服务
-病理检测服务
-蛋白免疫功能服务
-蛋白表达服务
-激光切割服务
-支持信息
-实验Protocols
+IP-Grade Secondary Antibody
+Antibody Package
+Assay Kits
+mIHC/mIF Kits
+IHC Kits
+Sandwich ELISA Kits
+Cell-Based Colorimetric ELISA Kits
+IHC kits
+Reagents
+WB Reagents
+IHC Auxiliary Reagents
+IF Auxiliary Reagents
+mIHC/mIF Auxiliary Reagents
+Immune Adjuvant
+Positive control
+Proteins
+Eukaryotic Recombinant Proteins
+Prokaryotic Recombinant Proteins
+RESEARCH
+Cancer
+Immunology
+Cardiovascular
+Cell Biology
+Epigenetics
+Stem Cells
+Metabolism
+Neuroscience
+Microbiology
+Developmental Biology
+PATHWAYS
+View All Pathways
+CUSTOMIZED
+Antibody Customization Service
+Pathological Testing Service
+Protein Immune Function Service
+Protein Expression Service
+Laser Cutting Service
+SUPPORT
+Protocols
 Western Blot
 IHC
 IF/ICC
 IP
-实验疑难解答
-Western Blot疑难排除
-IHC疑难排除
-IF/ICC疑难排除
-ELISA 疑难排除
-其他常见问题
-网站资源
-基因&蛋白信息库
-文献检索科学网站
-视频与学术研讨会
-实验教学视频
-学术会议
-宣传资料
-产品/专题刊物
-文献中心
-公司简介
-关于我们
-加入我们
-合作伙伴
-联系我们
-我的购物车
-Chinese
-Chinese
+Troubleshooting
+Western Blot Troubleshooting
+IHC Troubleshooting
+IF/ICC Troubleshooting
+ELISA Troubleshooting
+Other Common Questions
+Website Resources
+Gene&Protein Information Database
+Literature Retrieval Science Website
+Video
+Experimental Teaching video
+Academic Conferences
+Marketing Materials
+Product/Special Issue
+Documentation
+ABOUT US
+About Us
+Join Us
+Partner
+Contact Us
+(0)
 English
-双十一购物狂欢：抗体买一送一！
-双十一购物狂欢：抗体买一送一！
-双十一购物狂欢：抗体买一送一！
-产品
-研究领域
-信号通路
-定制服务
-支持信息
-公司简介
+English
+Chinese
+Company Updates: Exhibition Participation and New Office Location
+Company Updates: Exhibition Participation and New Office Location
+Company Updates: Exhibition Participation and New Office Location
+PRODUCTS
+RESEARCH
+PATHWAYS
+CUSTOMIZED
+SUPPORT
+ABOUT US
 All Products
 Primary Antibodies
 Secondary Antibodies
@@ -117,13 +112,13 @@ Sandwich ELISA Kits
 IHC reagents
 WB reagents
 
-相关搜索记录
+Related Search Records
 
-清除记录
+Clear
 
-搜索建议
+Suggestions
 
-首页
+Home
 >
 Products
 >
@@ -137,15 +132,18 @@ GAPDH Rabbit pAb
 
 -YN5585
 
-文献引用（37）
+Citations(37)
 
-说明书
+Datasheet
 
 SDS
 
 FAQ
 
-主要信息
+All
+WB
+1 / 2
+Main Information
 Target
 
 GAPDH
@@ -168,71 +166,69 @@ MW
 
 Conjugate/Modification
 
+
 Unmodified
 
-All
-WB
-1 / 2
-详细信息
-相关产品
-抗原&靶点信息
-信号通路
-文献引用(37)
-详细信息
-推荐稀释比
+Detailed Information
+Related Products
+Antigen&Target
+Signaling Pathway
+Citations(37)
+Detailed Information
+Recommended Dilution Ratio
 WB 1:5000; IHC 1:200; IF 1:50-200
 Note: For IHC, we suggest antigen retrieval with TE buffer pH 9.0 (Cat#YS0004)
-组成
+Formulation
 PBS, pH 7.4, containing 0.5%BSA, 0.02% sodium azide as Preservative and 50% Glycerol.
-特异性
+Specificity
 The antibody detects endogenous GAPDH protein.
-纯化工艺
+Purification
 The antibody was affinity-purified from rabbit antiserum by affinity-chromatography using epitope-specific immunogen.
-储存
+Storage
 -15°C to -25°C/1 year (Do not lower than -25°C)
-实测条带
+MW(Observed)
 37kD
-修饰
+Modification
 Unmodified
-克隆性
+Clonality
 Polyclonal
-同种型
+Isotype
 IgG
-相关产品
+Related Products
 Secondary Antibodies
 Goat Anti Mouse IgG(H+L) (HRP)
 RS0001
 
-预览→
+More→
 
 Secondary Antibodies
 Goat Anti Rabbit IgG(H+L) (HRP)
 RS0002
 
-预览→
+More→
 
 Primary Antibodies
 β-actin (PTR2364) Mouse mAb
 YM3028
 
-预览→
+More→
 
 Primary Antibodies
 GAPDH (PTR2304) Mouse mAb
 YM3029
 
-预览→
+More→
 
-抗原&靶点信息
-免疫原:
+Antigen&Target Information
+Immunogen:
 Recombinant Protein of GAPDH. AA range:125-175
-特异性:
+Specificity:
 The antibody detects endogenous GAPDH protein.
-基因名称:
+Gene Name:
 GAPDH
-蛋白名称:
+Protein Name:
 Glyceraldehyde-3-phosphate dehydrogenase
-别名:
+Other Name:
 GAPDH ;
 GAPD ;
 CDABP0047 ;
@@ -240,24 +236,24 @@ OK/SW-cl.12 ;
 Glyceraldehyde-3-phosphate dehydrogenase ;
 GAPDH ;
 Peptidyl-cysteine S-nitrosylase GAPDH
-展开内容
-数据库链接:
-Organism	基因 ID	SwissProt
+show all
+Database Link:
+Organism	Gene ID	SwissProt
 Human	2597;	P04406;
 Mouse	100042025;	P16858;
 Rat	24383;	P04797;
-背景:
+Background:
 glyceraldehyde-3-phosphate dehydrogenase (GAPDH) Homo sapiens This gene encodes a member of the glyceraldehyde-3-phosphate dehydrogenase protein family. The encoded protein has been identified as a moonlighting protein based on its ability to perform mechanistically distinct functions. The product of this gene catalyzes an important energy-yielding step in carbohydrate metabolism , the reversible oxidative phosphorylation of glyceraldehyde-3-phosphate in the presence of inorganic phosphate and nicotinamide adenine dinucleotide (NAD) . The encoded protein has additionally been identified to have uracil DNA glycosylase activity in the nucleus. Also , this protein contains a peptide that has antimicrobial activity against E. coli , P. aeruginosa , and C. albicans. Studies of a similar protein in mouse have assigned a variety of additional functions including nitrosylation of nuclear proteins , the regulation of mRNA stability , and acting as a transferri
-展开内容
-功能:
+show all
+Function:
 Catalytic activity:D-glyceraldehyde 3-phosphate + phosphate + NAD (+) = 3-phospho-D-glyceroyl phosphate + NADH. ,Function:Independent of its glycolytic activity it is also involved in membrane trafficking in the early secretory pathway. ,online information:Glyceraldehyde 3-phosphate dehydrogenase entry ,pathway:Carbohydrate degradation; glycolysis; pyruvate from D-glyceraldehyde 3-phosphate: step 1. ,pathway:Carbohydrate degradation; glycolysis; pyruvate from D-glyceraldehyde 3-phosphate: step 1/5. ,PTM:Reversible S-nitrosylation of Cys-152 inhibits enzymatic activity and increases endogenous ADP-ribosylation , which inhibits the enzyme in a non-reversible manner. The latter modification is more likely to be a pathophysiological event associated with inhibition of gluconeogenesis. ,sequence Caution:Differs quite extensively. ,similarity:Belongs to the glyceraldehyde-3-phosphate dehydrogenase family. ,subcellular location:Postnuclear and Perinuclear regions. ,subunit:Homotetramer. ,subunit:Homotetramer. Binds PRKCI. ,
-展开内容
-细胞定位:
+show all
+Cellular Localization:
 Cytoplasm , cytosol . Nucleus . Cytoplasm , perinuclear region . Membrane . Cytoplasm , cytoskeleton . Translocates to the nucleus following S-nitrosylation and interaction with SIAH1 , which contains a nuclear localization signal (By similarity) . Postnuclear and Perinuclear regions (PubMed:12829261) . .
-展开内容
-组织表达:
+show all
+Tissue Expression:
 Astrocytoma ,Brain ,Cajal-Retzius cell ,Colon adenocarcinoma ,Epitheliu
-研究领域:
+Research Areas:
 >>Glycolysis / Gluconeogenesis ;
 >>Metabolic pathways ;
 >>Carbon metabolism ;
@@ -267,11 +263,11 @@ Astrocytoma ,Brain ,Cajal-Retzius cell ,Colon adenocarcinoma ,Epitheliu
 >>Pathogenic Escherichia coli infection ;
 >>Salmonella infection ;
 >>Diabetic cardiomyopathy
-展开内容
-信号通路
+show all
+Signaling Pathway
 Human Diseases >> Neurodegenerative disease >> Alzheimer disease
 Environmental Information Processing >> Signal transduction >> HIF-1 signaling pathway
-文献引用（37）
+Reference Citation(37)
 Filter by
 
 Applications:
@@ -283,7 +279,6 @@ Reactivity:
 Human (6)
 Mouse (8)
 Rat (9)
-others (21)
 
 Sort by:
 
@@ -466,35 +461,35 @@ Reactivity：
 Fish
 
 1234
-货号: YN5585
-规格
-价格
-货期
-数量
+Catalog: YN5585
+Size
+Price
+Status
+Qty.
 1mL
-￥6800
-现货
+$1360
+3 weeks
 
 0
 
 500μL
-￥4000
-现货
+$800
+3 weeks
 
 0
 
 100μL
-￥920
-现货
+$184
+3 weeks
 
 0
 
-加入购物车
+Add to cart
 
-收藏
+Collect
 
-定制服务咨询
-偶联抗体
+Customized Service
+Conjugated antibody
 GAPDH (2B8) Mouse mAb (AbFluor 350)
 GAPDH (2B8) Mouse mAb (AbFluor 405)
 GAPDH (2B8) Mouse mAb (AbFluor 488)
@@ -509,47 +504,42 @@ GAPDH (2B8) Mouse mAb (FITC)
 GAPDH (2B8) Mouse mAb (HRP)
 Recently Viewed Products
 Clear all
-产品
-一抗
-二抗
-磷酸化抗体
-乙酰化抗体
-瓜氨酸化抗体
-纳米抗体
+PRODUCTS
+Primary Antibodies
+Secondary Antibodies
+Phospho Specific Antibodies
+Acetyl Antibodies
+Citrullination Antibodies
+Nanobodies
 hot
-IHC抗体/即用型
-直标一抗
-mIHC/mIF检测试剂盒
-Sandwich ELISA试剂盒
-定制服务
-抗体定制服务
-病理检测服务
-蛋白免疫功能服务
-蛋白表达服务
-激光切割服务
-支持信息
-实验Protocols
-实验疑难解答
-网站资源
-视频与学术研讨会
-宣传资料
-公司简介
-关于我们
-加入我们
-合作伙伴
-联系我们
+IHC Antibodies & Ready-to-Use
+Fluorescent Conjugated Primary Antibodies
+mIHC/mIF Kits
+Sandwich ELISA Kits
+WB Reagents
+Eukaryotic Recombinant Proteins
+CUSTOMIZED
+Antibody Customization Service
+Pathological Testing Service
+Protein Immune Function Service
+Protein Expression Service
+Laser Cutting Service
+SUPPORT
+Protocols
+Troubleshooting
+Website Resources
+Video
+Marketing Materials
+ABOUT US
+About Us
+Join Us
+Partner
+Contact Us
 
-We believe that every breakthrough in life sciences is the result of collaborative efforts.. Our mission is to empower the scientific community to advance the frontiers of knowledge, accelerate the pace of research, and ultimately contribute to the progress of human health and well-being.
+We believe that every breakthrough in life sciences is the result of collaborative efforts. Our mission is to empower the scientific community to advance the frontiers of knowledge, accelerate the pace of research, and ultimately contribute to the progress of human health and well-being.
 
-微信公众号
-
-丁香通
-
-小红书
-
-Copyright © 2024 Immunoway Biotechnology Co., LTD. All rights reserved Xiang ICP 苏ICP备15021248号-3
+Copyright © 2024 Immunoway Biotechnology Co., LTD. All rights reserved Xiang ICP No.2023067238
 |
-隐私政策
+Privacy Policy
 |
-使用条款
-×
+Terms Of Use

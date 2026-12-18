@@ -1,0 +1,1382 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>p21抗体[EPR362] (ab109520)| Abcam中文官网</title>
+    <link rel="canonical" href="https://www.abcam.cn/products/primary-antibodies/p21-antibody-epr362-ab109520">
+    <meta name="description" content="购买经敲除验证的重组p21兔单克隆抗体[EPR362](ab109520)，p21抗体经WB,IP验证，可与人样本反应。391篇文献引用，14个独立用户反馈。中国现货速达。">
+    <meta property="og:title" content="p21抗体[EPR362] (ab109520)| Abcam中文官网">
+    <meta property="og:description" content="购买经敲除验证的重组p21兔单克隆抗体[EPR362](ab109520)，p21抗体经WB,IP验证，可与人样本反应。391篇文献引用，14个独立用户反馈。中国现货速达。">
+    <meta property="og:url" content="https://www.abcam.cn/products/primary-antibodies/p21-antibody-epr362-ab109520">
+    <meta property="og:image" content="https://content.abcam.com/products/images/p21-antibody-epr362-ab109520--western-blot-img422025.jpg/_jcr_content/renditions/webp-768.webp">
+    <meta property="og:image:secure_url" content="https://content.abcam.com/products/images/p21-antibody-epr362-ab109520--western-blot-img422025.jpg/_jcr_content/renditions/webp-768.webp">
+    <meta property="og:image:alt" content="Western blot - Anti-p21 antibody [EPR362] (AB109520)">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="p21抗体[EPR362] (ab109520)| Abcam中文官网">
+    <meta name="twitter:description" content="购买经敲除验证的重组p21兔单克隆抗体[EPR362](ab109520)，p21抗体经WB,IP验证，可与人样本反应。391篇文献引用，14个独立用户反馈。中国现货速达。">
+    <meta name="twitter:image" content="https://content.abcam.com/products/images/p21-antibody-epr362-ab109520--western-blot-img422025.jpg/_jcr_content/renditions/webp-768.webp">
+    <meta name="published-time" content="2026-09-24T21:36:37">
+    <meta name="modified-time" content="2026-09-24T21:36:37">
+    <meta name="published-pim" content="2011-05-13T10:52:22">
+    <meta name="category-type" content="Primary Antibodies">
+    <meta name="product-slug" content="p21-antibody-epr362-ab109520">
+    <meta name="product-seo-level-one" content="primary-antibodies">
+    <meta name="product-id" content="AB109520">
+    <meta name="clickableuri" content="/en-us/products/primary-antibodies/p21-antibody-epr362-ab109520">
+    <meta name="pageurl" content="/en-us/products/primary-antibodies/p21-antibody-epr362-ab109520">
+    <meta name="template" content="product-detail-page">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org/",
+  "@type": "Product",
+  "name": "p21抗体[EPR362] (ab109520)| Abcam中文官网",
+  "description": "购买经敲除验证的重组p21兔单克隆抗体[EPR362](ab109520)，p21抗体经WB,IP验证，可与人样本反应。391篇文献引用，14个独立用户反馈。中国现货速达。",
+  "brand": {
+    "@type": "Brand",
+    "name": "Abcam Limited"
+  },
+  "sku": "AB109520",
+  "offers": {
+    "@type": "Offer",
+    "url": "https://www.abcam.cn/products/primary-antibodies/p21-antibody-epr362-ab109520",
+    "priceCurrency": "CNY",
+    "price": "2242",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition",
+    "seller": {
+      "@type": "Organization",
+      "name": "Abcam Trading (Shanghai) Co., Ltd."
+    }
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5",
+    "bestRating": "5",
+    "worstRating": "1",
+    "reviewCount": "17",
+    "ratingCount": "17"
+  },
+  "image": [
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://content.abcam.com/products/images/p21-antibody-epr362-ab109520--western-blot-img422025.jpg",
+      "name": "Western blot - Anti-p21 antibody [EPR362] (AB109520)",
+      "creator": {
+        "@type": "Organization",
+        "name": "Abcam Limited"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://content.abcam.com/products/images/p21-antibody-epr362-ab109520--flow-cytometry-intracellular-img465597.jpg",
+      "name": "Flow Cytometry (Intracellular) - Anti-p21 antibody [EPR362] (AB109520)",
+      "creator": {
+        "@type": "Organization",
+        "name": "Abcam Limited"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://content.abcam.com/products/images/p21-antibody-epr362-ab109520--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img83505.jpg",
+      "name": "Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-p21 antibody [EPR362] (AB109520)",
+      "creator": {
+        "@type": "Organization",
+        "name": "Abcam Limited"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://content.abcam.com/products/images/p21-antibody-epr362-ab109520--immunocytochemistry-immunofluorescence-img16687.jpg",
+      "name": "Immunocytochemistry/ Immunofluorescence - Anti-p21 antibody [EPR362] (AB109520)",
+      "creator": {
+        "@type": "Organization",
+        "name": "Abcam Limited"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://content.abcam.com/products/images/p21-antibody-epr362-ab109520--immunocytochemistry-immunofluorescence-img135657.jpg",
+      "name": "Immunocytochemistry/ Immunofluorescence - Anti-p21 antibody [EPR362] (AB109520)",
+      "creator": {
+        "@type": "Organization",
+        "name": "Abcam Limited"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://content.abcam.com/products/images/p21-antibody-epr362-ab109520--immunoprecipitation-img60165.jpg",
+      "name": "Immunoprecipitation - Anti-p21 antibody [EPR362] (AB109520)",
+      "creator": {
+        "@type": "Organization",
+        "name": "Abcam Limited"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://content.abcam.com/products/images/p21-antibody-epr362-ab109520--western-blot-img459029.jpg",
+      "name": "Western blot - Anti-p21 antibody [EPR362] (AB109520)",
+      "creator": {
+        "@type": "Organization",
+        "name": "Abcam Limited"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://content.abcam.com/products/images/p21-antibody-epr362-ab109520--western-blot-img175714.jpg",
+      "name": "Western blot - Anti-p21 antibody [EPR362] (AB109520)",
+      "creator": {
+        "@type": "Organization",
+        "name": "Abcam Limited"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://content.abcam.com/products/images/p21-antibody-epr362-ab109520--western-blot-img175389.jpg",
+      "name": "Western blot - Anti-p21 antibody [EPR362] (AB109520)",
+      "creator": {
+        "@type": "Organization",
+        "name": "Abcam Limited"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://content.abcam.com/products/images/p21-antibody-epr362-ab109520--western-blot-img3645.jpg",
+      "name": "Western blot - Anti-p21 antibody [EPR362] (AB109520)",
+      "creator": {
+        "@type": "Organization",
+        "name": "Abcam Limited"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://content.abcam.com/products/images/p21-antibody-epr362-ab109520--western-blot-img19438.jpg",
+      "name": "Western blot - Anti-p21 antibody [EPR362] (AB109520)",
+      "creator": {
+        "@type": "Organization",
+        "name": "Abcam Limited"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://content.abcam.com/products/images/p21-antibody-epr362-ab109520--western-blot-img64196.jpg",
+      "name": "Western blot - Anti-p21 antibody [EPR362] (AB109520)",
+      "creator": {
+        "@type": "Organization",
+        "name": "Abcam Limited"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://content.abcam.com/products/images/p21-antibody-epr362-ab109520--western-blot-img83854.jpg",
+      "name": "Western blot - Anti-p21 antibody [EPR362] (AB109520)",
+      "creator": {
+        "@type": "Organization",
+        "name": "Abcam Limited"
+      }
+    }
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Storage buffer",
+      "value": "pH: 7.2 - 7.4\nPreservative: 0.01% Sodium azide\nConstituents: PBS, 40% Glycerol (glycerin, glycerine), 0.05% BSA"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Isotype",
+      "value": "IgG"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Clonality",
+      "value": "Monoclonal"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Purification technique",
+      "value": "Affinity purification Protein A"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Form",
+      "value": "Liquid"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Reactive species",
+      "value": [
+        "Human"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Host species",
+      "value": "Rabbit"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Applications",
+      "value": [
+        "ICC/IF",
+        "IP",
+        "WB",
+        "Flow Cyt (Intra)",
+        "IHC-P"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Citation Count",
+      "value": 555
+    }
+  ],
+  "isRelatedTo": [
+    {
+      "@type": "Product",
+      "url": "https://www.abcam.cn/products/primary-antibodies/p21-antibody-ab227443"
+    },
+    {
+      "@type": "Product",
+      "url": "https://www.abcam.cn/products/primary-antibodies/p21-antibody-cip1-823-ab220206"
+    },
+    {
+      "@type": "Product",
+      "url": "https://www.abcam.cn/products/primary-antibodies/p21-phospho-t145-antibody-ab47300"
+    },
+    {
+      "@type": "Product",
+      "url": "https://www.abcam.cn/products/primary-antibodies/p21-antibody-hugo291-ab107099"
+    },
+    {
+      "@type": "Product",
+      "url": "https://www.abcam.cn/products/primary-antibodies/p21-antibody-epr3993-ab109199"
+    },
+    {
+      "@type": "Product",
+      "url": "https://www.abcam.cn/products/primary-antibodies/p21-antibody-epr18021-ab188224"
+    },
+    {
+      "@type": "Product",
+      "url": "https://www.abcam.cn/products/primary-antibodies/p21-antibody-epr3993-bsa-and-azide-free-ab215971"
+    },
+    {
+      "@type": "Product",
+      "url": "https://www.abcam.cn/products/primary-antibodies/p21-antibody-cip1-823-bsa-and-azide-free-ab212247"
+    },
+    {
+      "@type": "Product",
+      "url": "https://www.abcam.cn/products/primary-antibodies/p21-antibody-epr18021-bsa-and-azide-free-ab232512"
+    }
+  ]
+}</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="preload" href="/eds/styles/styles.css" as="style">
+    <link rel="preload" href="/eds/placeholders.json" as="fetch" crossorigin=""><!-- TRANSLATION SCRIPT (runs before main JS) -->
+    <script>
+  (function () {
+    function getLocale() {
+      const host = window.location.hostname;
+      const pathname = window.location.pathname;
+      const pathLocale = pathname.split('/')[1]?.toLowerCase();
+      if (pathLocale === 'jp-ja') return 'ja-jp';
+      if (pathLocale === 'ko-kr' || pathLocale === 'ko') return 'ko';
+      if (host.includes('.co.jp') || host.includes('-jp')) return 'ja-jp';
+      if (host.includes('.cn') || host.includes('-cn')) return 'zh-cn';
+      const locale = pathname.split('/')[1];
+      return locale ? locale.toLowerCase() : 'en-us';
+    }
+
+    function getContentLanguage(locale) {
+      const normalizedLocale = (locale || '').toLowerCase();
+      // Live locales for content-language. Add future locales here.
+      const contentLanguageByLocale = {
+        ko: 'ko',
+        'ko-kr': 'ko',
+        // 'en-us': 'en',
+        // 'zh-cn': 'zh',
+        // 'ja-jp': 'ja',
+        // 'jp-ja': 'ja',
+      };
+
+      return contentLanguageByLocale[normalizedLocale] || '';
+    }
+
+    const locale = getLocale();
+    const contentLanguage = getContentLanguage(locale);
+    if (contentLanguage) {
+      const meta = document.createElement('meta');
+      meta.setAttribute('http-equiv', 'content-language');
+      meta.setAttribute('content', contentLanguage);
+      document.head.appendChild(meta);
+    }
+
+    if (locale !== 'en-us') {
+      const script = document.createElement('script');
+      script.src = 'https://www.onelink-edge.com/moxie.min.js';
+      script.setAttribute('referrerpolicy', 'no-referrer-when-downgrade');
+      script.setAttribute('type', 'text/javascript');
+      script.setAttribute('data-oljs', locale === 'ja-jp' || locale === 'zh-cn' ? 'P40B9-6A17-377D-0038' : 'P2CB2-36A8-D4D6-47C9');
+      document.head.appendChild(script);
+    }
+  })();
+</script>
+    <script src="/eds/scripts/aem.js" type="module"></script>
+    <script src="/eds/scripts/scripts.js" type="module"></script>
+    <link rel="stylesheet" href="/eds/styles/styles.css">
+    <noscript>
+      <style>
+    body {
+      display: block;
+    }
+  </style>
+      <div class="js-disabled-warning" style="text-align: center; padding: 20px;">JavaScript is disabled in your browser. Please enable JavaScript to view this website.</div>
+    </noscript>
+  </head>
+  <body>
+    <header></header>
+    <main>
+      <div>
+        <div class="breadcrumb">
+          <div>
+            <div></div>
+          </div>
+        </div>
+        <div class="product-header reduced-width">
+          <div>
+            <div><em>AB109520</em></div>
+            <div>
+              <h1 id="anti-p21-抗体-epr362">Anti-p21 抗体 [EPR362]</h1>
+              <h2 id="anti-p21-antibody-epr362">Anti-p21 antibody [EPR362]</h2>
+              <ul>
+                <li>RabMAb</li>
+                <li>Recombinant</li>
+                <li>KO Validated</li>
+                <li>Lab Essentials</li>
+                <li>20ul selling size</li>
+                <li><a href="#">了解详情</a></li>
+              </ul>
+              <p><em>5</em></p>
+              <p></p>
+              <p><em>(17 Reviews)</em></p>
+              <p>|</p>
+              <p><em>(555 Publications)</em></p>
+            </div>
+            <div>
+              <p>Anti-p21 antibody [EPR362] (ab109520) is a rabbit monoclonal antibody detecting p21 in <strong>Western Blot, Flow Cytometry (Intra), IP, IHC-P, ICC/IF</strong>. Suitable for <strong>Human</strong>.<br><br>- KO validated for confirmed specificity<br>- Biophysical QC for unrivalled batch-batch consistency<br>- Over 390 publications</p>
+              <p>查看别名</p>
+              <p>CAP20, CDKN1, CIP1, MDA6, PIC1, SDI1, WAF1, CDKN1A, Cyclin-dependent kinase inhibitor 1, CDK-interacting protein 1, Melanoma differentiation-associated protein 6, p21, MDA-6</p>
+            </div>
+          </div>
+        </div>
+        <div class="product-overview reduced-width">
+          <div>
+            <div>13 Images</div>
+          </div>
+          <div>
+            <div>
+              <img src="https://content.abcam.com/products/images/p21-antibody-epr362-ab109520--western-blot-img422025.jpg/_jcr_content/renditions/webp-768.webp" alt="Western blot - Anti-p21 antibody [EPR362] (AB109520)" loading="lazy">
+            </div>
+            <div>
+              <ul>
+                <li>WB</li>
+              </ul>
+              <p><strong>Lab</strong></p>
+              <h6 id="western-blot---anti-p21-antibody-epr362-ab109520">Western blot - Anti-p21 antibody [EPR362] (AB109520)</h6>
+              <p>Western blot : Anti-CDKN1A antibody [EPR362] (ab109520) staining at 1/1000 dilution, shown in green; Mouse anti-GAPDH antibody [6C5] (<a href="/products/primary-antibodies/gapdh-antibody-6c5-loading-control-ab8245">ab8245</a>) loading control staining at 1/20000 dilution, shown in red. In Western blot, ab109520 was shown to bind specifically to CDKN1A. A band was observed at 21 kDa in wild-type HCT 116 cell lysates with no signal observed at this size in CDKN1A knockout cell line. To generate this image, wild-type and CDKN1A knockout HCT 116 cell lysates were analysed. First, samples were run on an SDS-PAGE gel then transferred onto a nitrocellulose membrane. Membranes were blocked in 3 % milk in TBS-0.1 % Tween® 20 (TBS-T) before incubation with primary antibodies overnight at 4 °C. Blots were washed four times in TBS-T, incubated with secondary antibodies for 1 h at room temperature, washed again four times then imaged. Secondary antibodies used were Goat anti-Rabbit IgG H&#x26;L 800CW and Goat anti-Mouse IgG H&#x26;L 680RD at 1/20000 dilution.</p>
+              <p>All lanes:</p>
+              <p>Western blot - Anti-p21 antibody [EPR362] (ab109520) at 1/1000 dilution</p>
+              <p>Lane 1:</p>
+              <p>Wild-type HCT 116 cell lysate at 20 µg</p>
+              <p>Lane 2:</p>
+              <p>CDKN1A knockout HCT 116 cell lysate at 20 µg</p>
+              <p>Lane 3:</p>
+              <p>Wild-type MCF7 cell lysate at 20 µg</p>
+              <p>Lane 4:</p>
+              <p>CDKN1A knockout MCF7 cell lysate at 20 µg</p>
+              <p>Lane 5:</p>
+              <p>Wild-type A549 cell lysate at 20 µg</p>
+              <p>Lane 6:</p>
+              <p>CDKN1A knockout A549 cell lysate at 20 µg</p>
+              <p><strong>Secondary</strong></p>
+              <p>All lanes:</p>
+              <p>Goat anti-Rabbit IgG H&#x26;L 800CW and Goat anti-Mouse IgG H&#x26;L 680RD at 1/20000 dilution</p>
+              <p>Predicted band size: 21 kDa</p>
+              <p>Observed band size: 21 kDa</p>
+              <p><em>false</em></p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <img src="https://content.abcam.com/products/images/p21-antibody-epr362-ab109520--flow-cytometry-intracellular-img465597.jpg/_jcr_content/renditions/webp-768.webp" alt="Flow Cytometry (Intracellular) - Anti-p21 antibody [EPR362] (AB109520)" loading="lazy">
+            </div>
+            <div>
+              <ul>
+                <li>Flow Cyt (Intra)</li>
+              </ul>
+              <p><strong>Lab</strong></p>
+              <h6 id="flow-cytometry-intracellular---anti-p21-antibody-epr362-ab109520">Flow Cytometry (Intracellular) - Anti-p21 antibody [EPR362] (AB109520)</h6>
+              <p>Intracellular flow cytometric analysis of 90% methanol permeabilized HeLa cells labelling p21 with ab109520 at a dilution of 1/100 (red). Cells were fixed with 4% paraformaldehyde. Goat anti-Rabbit IgG H&#x26;L (Alexa Fluor® 488, <a href="/products/secondary-antibodies/goat-rabbit-igg-h-l-alexa-fluor-488-preadsorbed-ab150081">ab150081</a>) preadsorbed (1/5000) was used as the secondary antibody. Black - Isotype control, rabbit monoclonal IgG (<a href="/products/primary-antibodies/rabbit-igg-monoclonal-epr25a-isotype-control-ab172730">ab172730</a>). Blue - Unlabelled control, cells without incubation with primary and secondary antibodies.</p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <img src="https://content.abcam.com/products/images/p21-antibody-epr362-ab109520--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img83505.jpg/_jcr_content/renditions/webp-768.webp" alt="Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-p21 antibody [EPR362] (AB109520)" loading="lazy">
+            </div>
+            <div>
+              <ul>
+                <li>IHC-P</li>
+              </ul>
+              <p><strong>Lab</strong></p>
+              <h6 id="immunohistochemistry-formalinpfa-fixed-paraffin-embedded-sections---anti-p21-antibody-epr362-ab109520">Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-p21 antibody [EPR362] (AB109520)</h6>
+              <p>Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) analysis of human thyroid carcinoma tissue labelling p21 with purified ab109520 at 1/100. Heat mediated antigen retrieval was performed using Tris/EDTA buffer pH 9. <a href="/products/secondary-antibodies/goat-rabbit-igg-h-l-hrp-ab97051">ab97051</a>, a HRP-conjugated goat anti-rabbit IgG (H+L) was used as the secondary antibody (1/500). Negative control using PBS instead of primary antibody. Counterstained with hematoxylin.</p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <img src="https://content.abcam.com/products/images/p21-antibody-epr362-ab109520--immunocytochemistry-immunofluorescence-img16687.jpg/_jcr_content/renditions/webp-768.webp" alt="Immunocytochemistry/ Immunofluorescence - Anti-p21 antibody [EPR362] (AB109520)" loading="lazy">
+            </div>
+            <div>
+              <ul>
+                <li>ICC/IF</li>
+              </ul>
+              <p><strong>Lab</strong></p>
+              <h6 id="immunocytochemistry-immunofluorescence---anti-p21-antibody-epr362-ab109520">Immunocytochemistry/ Immunofluorescence - Anti-p21 antibody [EPR362] (AB109520)</h6>
+              <p>Immunocytochemistry/Immunofluorescence analysis of MCF7 cells labeling p21 with purified ab109520 at 1/1000. Cells were fixed with 4% paraformaldehyde and permeabilized with 0.1% Triton X-100. <a href="/products/secondary-antibodies/goat-rabbit-igg-h-l-alexa-fluor-488-ab150077">ab150077</a>, an Alexa Fluor<sup>®</sup> 488-conjugated goat anti-rabbit IgG (1/500) was used as the secondary antibody. DAPI (blue) was used as the nuclear counterstain. <a href="/products/primary-antibodies/alpha-tubulin-antibody-dm1a-loading-control-ab7291">ab7291</a>, a mouse anti-tubulin (1/1000) and <a href="/products/secondary-antibodies/goat-mouse-igg-h-l-alexa-fluor-594-preadsorbed-ab150120">ab150120</a>, an Alexa Fluor<sup>®</sup> 594-conjugated goat anti-mouse IgG (1/500) were also used.</p>
+              <p>Control 1 : primary antibody (1/1000) and secondary antibody, <a href="/products/secondary-antibodies/goat-mouse-igg-h-l-alexa-fluor-594-preadsorbed-ab150120">ab150120</a>, an Alexa Fluor<sup>®</sup> 594-conjugated goat anti-mouse IgG (1/500).</p>
+              <p>Control 2 : <a href="/products/primary-antibodies/alpha-tubulin-antibody-dm1a-loading-control-ab7291">ab7291</a> (1/1000) and secondary antibody, <a href="/products/secondary-antibodies/goat-rabbit-igg-h-l-alexa-fluor-488-ab150077">ab150077</a>, an Alexa Fluor<sup>®</sup> 488-conjugated goat anti-rabbit IgG (1/500).</p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <img src="https://content.abcam.com/products/images/p21-antibody-epr362-ab109520--immunocytochemistry-immunofluorescence-img135657.jpg/_jcr_content/renditions/webp-768.webp" alt="Immunocytochemistry/ Immunofluorescence - Anti-p21 antibody [EPR362] (AB109520)" loading="lazy">
+            </div>
+            <div>
+              <ul>
+                <li>ICC/IF</li>
+              </ul>
+              <p><strong>Lab</strong></p>
+              <h6 id="immunocytochemistry-immunofluorescence---anti-p21-antibody-epr362-ab109520-1">Immunocytochemistry/ Immunofluorescence - Anti-p21 antibody [EPR362] (AB109520)</h6>
+              <p>Immunocytochemistry/ Immunofluorescence analysis of MCF7 (Human breast adenocarcinoma cell line) labeling p21 with ab109520 at 1/500 (2 μg/ml). <a href="/products/secondary-antibodies/goat-rabbit-igg-h-l-alexa-fluor-488-ab150077">ab150077</a>, Alexa Fluor<sup>®</sup>488 Goat anti-Rabbit at 1/1000 (2 μg/ml) was used as secondary antibody. <a href="/products/primary-antibodies/alexa-fluor-594-alpha-tubulin-antibody-dm1a-microtubule-marker-ab195889">ab195889</a>, Anti-alpha Tubulin antibody [DM1A] - Microtubule Marker (Alexa Fluor<sup>®</sup> 594) at 1/200 (2.5 μg/ml) was used as counterstain AbID. Cells were fixed with 4% Paraformaldehyde and permeabilised with 0.1% tritonX-100. Nuclei were counter stained blue with DAPI.</p>
+              <p>Confocal image showing nuclear staining on MCF7 cell line.</p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <img src="https://content.abcam.com/products/images/p21-antibody-epr362-ab109520--immunoprecipitation-img60165.jpg/_jcr_content/renditions/webp-768.webp" alt="Immunoprecipitation - Anti-p21 antibody [EPR362] (AB109520)" loading="lazy">
+            </div>
+            <div>
+              <ul>
+                <li>IP</li>
+              </ul>
+              <p><strong>Lab</strong></p>
+              <h6 id="immunoprecipitation---anti-p21-antibody-epr362-ab109520">Immunoprecipitation - Anti-p21 antibody [EPR362] (AB109520)</h6>
+              <p>ab109520 (purified) at 1/50 immunoprecipitating p21 in HEK293 whole cell lysate.</p>
+              <p>Lane 1 (input) : HEK293 whole cell lysate (10μg)</p>
+              <p>Lane 2 (+) : ab109520 + HEK293 whole cell lysate (10μg).</p>
+              <p>Lane 3 (-) : Rabbit monoclonal IgG (<a href="/products/primary-antibodies/rabbit-igg-monoclonal-epr25a-isotype-control-ab172730">ab172730</a>) instead of ab109520 in HEK293 whole cell lysate.</p>
+              <p>For western blotting, VeriBlot for IP Detection Reagent (HRP) (<a href="/products/reagents/veriblot-for-ip-detection-reagent-hrp-ab131366">ab131366</a>), was used for detection at 1/1500 dilution.</p>
+              <p>Blocking buffer and concentration : 5% NFDM/TBST.</p>
+              <p>Diluting buffer and concentration : 5% NFDM /TBST.</p>
+              <p>All lanes:</p>
+              <p>Immunoprecipitation - Anti-p21 antibody [EPR362] (ab109520)</p>
+              <p>Predicted band size: 18 kDa</p>
+              <p>Observed band size: 21 kDa</p>
+              <p><em>false</em></p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <img src="https://content.abcam.com/products/images/p21-antibody-epr362-ab109520--western-blot-img459029.jpg/_jcr_content/renditions/webp-768.webp" alt="Western blot - Anti-p21 antibody [EPR362] (AB109520)" loading="lazy">
+            </div>
+            <div>
+              <ul>
+                <li>WB</li>
+              </ul>
+              <p><strong>Lab</strong></p>
+              <h6 id="western-blot---anti-p21-antibody-epr362-ab109520-1">Western blot - Anti-p21 antibody [EPR362] (AB109520)</h6>
+              <p>This blot was produced using 4-20% SDS-PAGE containing 15 μg of HEK-293 whole cell lysate per lane at 150V for 1hr before being transferred onto a 0.45 μm PVDF membrane at 75V for 1hr. The membrane was then blocked for 1hr using 5% NFDM/TBST, then incubated with ab109520 (1/2000) at room temperature for 1hr. After being washed three times in TBST, the membrane was incubated with Peroxidase conjugated goat anti-rabbit IgG (H+L) (<a href="/products/secondary-antibodies/goat-rabbit-igg-h-l-hrp-ab97051">ab97051</a>) at 1/20,000 dilution for 1hr at room temperature. The membrane was washed three times again. Then the signal was developed using the ECL technique.</p>
+              <p>ab109520 was stored at a range of temperatures (+4°C, +22°C, +37°C) for 1 week before being tested in WB. The image shows the band intensity remains relatively constant across all storage temperatures, demonstrating that antibody activity is not affected under these conditions. This data was generated as part of a structured <a href="https://www.abcam.com/en-us/support/shipping-storage-support/ambient-shipping-whitepaper">antibody stability study</a> supporting Abcam’s transition from cold‑chain to ambient shipping.</p>
+              <p>All lanes:</p>
+              <p>Western blot - Anti-p21 antibody [EPR362] (ab109520) at 1/2000 dilution</p>
+              <p>All lanes:</p>
+              <p>HEK-293 whole cell lysate at 15 µg with NDFM/TBST</p>
+              <p><strong>Secondary</strong></p>
+              <p>All lanes:</p>
+              <p>Western blot - Goat Anti-Rabbit IgG H&#x26;L (HRP) (&#x3C;a href='/products/secondary-antibodies/goat-rabbit-igg-h-l-hrp-ab97051'>ab97051&#x3C;/a>) at 1/20000 dilution</p>
+              <p><em>false</em></p>
+              <p>Exposure time: 40s</p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <img src="https://content.abcam.com/products/images/p21-antibody-epr362-ab109520--western-blot-img175714.jpg/_jcr_content/renditions/webp-768.webp" alt="Western blot - Anti-p21 antibody [EPR362] (AB109520)" loading="lazy">
+            </div>
+            <div>
+              <ul>
+                <li>WB</li>
+              </ul>
+              <p><strong>Lab</strong></p>
+              <h6 id="western-blot---anti-p21-antibody-epr362-ab109520-2">Western blot - Anti-p21 antibody [EPR362] (AB109520)</h6>
+              <p>Different batches of ab109520 were tested on MCF7 (Human breast adenocarcinoma epithelial cell) lysate at 0.2 µg/ml. 15 µg of lysate was loaded in each lane. Bands observed at 21 kDa.</p>
+              <p>All lanes:</p>
+              <p>Western blot - Anti-p21 antibody [EPR362] (ab109520)</p>
+              <p>Predicted band size: 18 kDa</p>
+              <p><em>false</em></p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <img src="https://content.abcam.com/products/images/p21-antibody-epr362-ab109520--western-blot-img175389.jpg/_jcr_content/renditions/webp-768.webp" alt="Western blot - Anti-p21 antibody [EPR362] (AB109520)" loading="lazy">
+            </div>
+            <div>
+              <ul>
+                <li>WB</li>
+              </ul>
+              <p><strong>Lab</strong></p>
+              <h6 id="western-blot---anti-p21-antibody-epr362-ab109520-3">Western blot - Anti-p21 antibody [EPR362] (AB109520)</h6>
+              <p>False colour image of Western blot : Anti-p21 antibody [EPR362] staining at 1/1000 dilution, shown in green; Mouse anti-Alpha Tubulin [DM1A] (<a href="/products/primary-antibodies/alpha-tubulin-antibody-dm1a-loading-control-ab7291">ab7291</a>) loading control staining at 1/20000 dilution, shown in red. In Western blot, ab109520 was shown to bind specifically to p21. A band was observed at 21 kDa in wild-type HeLa cell lysates with no signal observed at this size in CDKN1A knockout cell line <a href="/products/cell-lines/human-cdkn1a-knockout-hela-cell-line-ab255349">ab255349</a> (knockout cell lysate <a href="/products/unavailable/human-cdkn1a-knockout-hela-cell-lysate-ab263812">ab263812</a>). To generate this image, wild-type and CDKN1A knockout cell lysates were analysed. First, samples were run on an SDS-PAGE gel then transferred onto a nitrocellulose membrane. Membranes were blocked in 3 % milk in TBS-0.1 % Tween<sup>®</sup> 20 (TBS-T) before incubation with primary antibodies overnight at 4°C. Blots were washed four times in TBS-T, incubated with secondary antibodies for 1 h at room temperature, washed again four times then imaged.Secondary antibodies used were Goat anti-Rabbit IgG H&#x26;L (IRDye<sup>®</sup> 800CW) preabsorbed (<a href="/products/secondary-antibodies/goat-rabbit-igg-h-l-irdye-800cw-preadsorbed-ab216773">ab216773</a>) and Goat anti-Mouse IgG H&#x26;L (IRDye<sup>®</sup> 680RD) preabsorbed (<a href="/products/secondary-antibodies/goat-mouse-igg-h-l-irdye-680rd-preadsorbed-ab216776">ab216776</a>) at 1/20000 dilution.</p>
+              <p>All lanes:</p>
+              <p>Western blot - Anti-p21 antibody [EPR362] (ab109520) at 1/1000 dilution</p>
+              <p>Lane 1:</p>
+              <p>wild-type HeLa Vehicle Control Fluvastatin (20 uM, 24 h) cell lysate at 20 µg</p>
+              <p>Lane 2:</p>
+              <p>wild-type HeLa Treated Fluvastatin (50 uM, 24 h) cell lysate at 20 µg</p>
+              <p>Lane 3:</p>
+              <p>CDKN1A knockout HeLa Vehicle Control Fluvastatin (20 uM, 24 h) cell lysate at 20 µg</p>
+              <p>Lanes 3 - 4:</p>
+              <p>Western blot - Human CDKN1A knockout HeLa cell line (&#x3C;a href='/products/cell-lines/human-cdkn1a-knockout-hela-cell-line-ab255349'>ab255349&#x3C;/a>)</p>
+              <p>Lane 4:</p>
+              <p>CDKN1A knockout HeLa Treated Fluvastatin (50 uM, 24 h) cell lysate at 20 µg</p>
+              <p>Lane 5:</p>
+              <p>MCF7 cell lysate at 20 µg</p>
+              <p>Lane 6:</p>
+              <p>SH-SY5Y cell lysate at 20 µg</p>
+              <p>Predicted band size: 18 kDa</p>
+              <p>Observed band size: 21 kDa</p>
+              <p><em>false</em></p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <img src="https://content.abcam.com/products/images/p21-antibody-epr362-ab109520--western-blot-img3645.jpg/_jcr_content/renditions/webp-768.webp" alt="Western blot - Anti-p21 antibody [EPR362] (AB109520)" loading="lazy">
+            </div>
+            <div>
+              <ul>
+                <li>WB</li>
+              </ul>
+              <p><strong>Lab</strong></p>
+              <h6 id="western-blot---anti-p21-antibody-epr362-ab109520-4">Western blot - Anti-p21 antibody [EPR362] (AB109520)</h6>
+              <p><strong>Lane 1</strong> : Wild-type DLD-1 cell lysate (20 μg)</p>
+              <p><strong>Lane 2</strong> : Wild-type DLD-1 20 μM 2,3-DCPE for 16hrs treated cell lysate (20 μg)</p>
+              <p><strong>Lane 3</strong> : p21 knockout DLD-1 cell lysate (20 μg)</p>
+              <p><strong>Lane 4</strong> : p21 knockout 20 μM 2,3-DCPE for 16hrs DLD-1 cell lysate (20 μg)</p>
+              <p><strong>Lane 5 :</strong> HT1080 cell lysate (20 μg)</p>
+              <p><strong>Lanes 1 - 5</strong> : Merged signal (red and green). Green - ab109520 observed at 20 kDa. Red - loading control, <a href="/products/primary-antibodies/gapdh-antibody-6c5-loading-control-ab8245">ab8245</a>, observed at 37 kDa.</p>
+              <p>ab109520 was shown to specifically recognize p21 in wild-type DLD-1 cells treated with 20 μM 2,3-DCPE. No band was observed when p21 knockout samples +/- 2,3-DCPE treatment were used. Wild-type and p21 knockout samples were subjected to SDS-PAGE. ab109520 and <a href="/products/primary-antibodies/gapdh-antibody-6c5-loading-control-ab8245">ab8245</a> (loading control to GAPDH) were diluted 1/1000 and 1/10 000 respectively and incubated overnight at 4°C. Blots were developed with Goat anti-Rabbit IgG H&#x26;L (IRDye<sup>®</sup> 800CW) preadsorbed (<a href="/products/secondary-antibodies/goat-rabbit-igg-h-l-irdye-800cw-preadsorbed-ab216773">ab216773</a>) and Goat anti-Mouse IgG H&#x26;L (IRDye<sup>®</sup> 680RD) preadsorbed (<a href="/products/secondary-antibodies/goat-mouse-igg-h-l-irdye-680rd-preadsorbed-ab216776">ab216776</a>) secondary antibodies at 1/10 000 dilution for 1 h at room temperature before imaging.</p>
+              <p>All lanes:</p>
+              <p>Western blot - Anti-p21 antibody [EPR362] (ab109520)</p>
+              <p>Predicted band size: 18 kDa</p>
+              <p>Observed band size: 20 kDa</p>
+              <p><em>false</em></p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <img src="https://content.abcam.com/products/images/p21-antibody-epr362-ab109520--western-blot-img19438.jpg/_jcr_content/renditions/webp-768.webp" alt="Western blot - Anti-p21 antibody [EPR362] (AB109520)" loading="lazy">
+            </div>
+            <div>
+              <ul>
+                <li>WB</li>
+              </ul>
+              <p><strong>Lab</strong></p>
+              <h6 id="western-blot---anti-p21-antibody-epr362-ab109520-5">Western blot - Anti-p21 antibody [EPR362] (AB109520)</h6>
+              <p><strong>Lane 1</strong> : Wild-type DLD-1 cell lysate (20 μg)<br><strong>Lane 2</strong> : Wild-type DLD-1 20 μM 2,3-DCPE for 16hrs treated cell lysate (20 μg)<br><strong>Lane 3</strong> : p21 knockout DLD-1 cell lysate (20 μg)<br><strong>Lane 4</strong> : p21 knockout 20 μM 2,3-DCPE for 16hrs DLD-1 cell lysate (20 μg)<br><strong>Lane 5 :</strong> HT1080 cell lysate (20 μg)<br><br><strong>Lanes 1 - 5</strong> : Merged signal (red and green). Green - ab109520 observed at 20 kDa. Red - loading control, <a href="/products/primary-antibodies/gapdh-antibody-6c5-loading-control-ab8245">ab8245</a>, observed at 37 kDa.</p>
+              <p>This western blot image is a comparison between ab109520 and a competitor's top cited rabbit polyclonal antibody.</p>
+              <p>All lanes:</p>
+              <p>Western blot - Anti-p21 antibody [EPR362] (ab109520)</p>
+              <p>Predicted band size: 18 kDa</p>
+              <p><em>false</em></p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <img src="https://content.abcam.com/products/images/p21-antibody-epr362-ab109520--western-blot-img64196.jpg/_jcr_content/renditions/webp-768.webp" alt="Western blot - Anti-p21 antibody [EPR362] (AB109520)" loading="lazy">
+            </div>
+            <div>
+              <ul>
+                <li>WB</li>
+              </ul>
+              <p><strong>Lab</strong></p>
+              <h6 id="western-blot---anti-p21-antibody-epr362-ab109520-6">Western blot - Anti-p21 antibody [EPR362] (AB109520)</h6>
+              <p>Blocking and dilution buffer : 5% NFDM/TBST.</p>
+              <p>All lanes:</p>
+              <p>Western blot - Anti-p21 antibody [EPR362] (ab109520) at 1/2000 dilution</p>
+              <p>Lane 1:</p>
+              <p>MCF7 cell lysate at 20 µg</p>
+              <p>Lane 2:</p>
+              <p>HEK293 cell lysate at 20 µg</p>
+              <p>Lane 3:</p>
+              <p>U87-MG cell lysate at 20 µg</p>
+              <p><strong>Secondary</strong></p>
+              <p>All lanes:</p>
+              <p>Peroxidase-conjugated goat anti-rabbit IgG, (H+L) at 1/1000 dilution</p>
+              <p>Predicted band size: 18 kDa,24 kDa,57 kDa</p>
+              <p>Observed band size: 21 kDa</p>
+              <p><em>false</em></p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <img src="https://content.abcam.com/products/images/p21-antibody-epr362-ab109520--western-blot-img83854.jpg/_jcr_content/renditions/webp-768.webp" alt="Western blot - Anti-p21 antibody [EPR362] (AB109520)" loading="lazy">
+            </div>
+            <div>
+              <ul>
+                <li>WB</li>
+              </ul>
+              <p><strong>Lab</strong></p>
+              <h6 id="western-blot---anti-p21-antibody-epr362-ab109520-7">Western blot - Anti-p21 antibody [EPR362] (AB109520)</h6>
+              <p>Blocking and dilution buffer : 5% NFDM/TBST.</p>
+              <p>All lanes:</p>
+              <p>Western blot - Anti-p21 antibody [EPR362] (ab109520) at 1/10000 dilution</p>
+              <p>All lanes:</p>
+              <p>LnCaP cell lysate at 20 µg</p>
+              <p><strong>Secondary</strong></p>
+              <p>All lanes:</p>
+              <p>Peroxidase-conjugated goat anti-rabbit IgG, (H+L) at 1/1000 dilution</p>
+              <p>Predicted band size: 18 kDa</p>
+              <p>Observed band size: 21 kDa</p>
+              <p><em>false</em></p>
+            </div>
+          </div>
+        </div>
+        <div class="product-variations reduced-width">
+          <div>
+            <div>
+              <h3 id="不同偶联物与剂型-2">不同偶联物与剂型 (2)</h3>
+            </div>
+          </div>
+          <div>
+            <div>
+              <ul>
+                <li>
+                  <p><a href="/products/primary-antibodies/p21-antibody-epr362-bsa-and-azide-free-ab218311">Carrier free</a></p>
+                  <p>Anti-p21 antibody [EPR362] - BSA and Azide free</p>
+                </li>
+                <li>
+                  <p><em>519</em> <a href="/products/primary-antibodies/alexa-fluor-488-p21-antibody-epr362-ab282187">Alexa Fluor® 488</a></p>
+                  <p>Alexa Fluor® 488 Anti-p21 antibody [EPR362]</p>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="product-keyfacts pdp-key-facts reduced-width expand-block">
+          <div>
+            <div>
+              <h3 id="关键信息">关键信息</h3>
+            </div>
+          </div>
+          <div>
+            <div>
+              <h6 id="宿主种属">宿主种属</h6>
+              <p>Rabbit</p>
+            </div>
+            <div>
+              <h6 id="克隆">克隆</h6>
+              <p>Monoclonal</p>
+            </div>
+            <div>
+              <h6 id="克隆号">克隆号</h6>
+              <p>EPR362</p>
+            </div>
+            <div>
+              <h6 id="亚型">亚型</h6>
+              <p>IgG</p>
+            </div>
+            <div>
+              <h6 id="不含载体蛋白">不含载体蛋白</h6>
+              <p>No</p>
+            </div>
+            <div>
+              <h6 id="反应种属">反应种属</h6>
+              <p>Human</p>
+            </div>
+            <div>
+              <h6 id="应用">应用</h6>
+              <p>ICC/IF, IP, WB, Flow Cyt (Intra), IHC-P</p>
+              <p><a href="#">applications</a></p>
+            </div>
+            <div>
+              <h6 id="免疫原">免疫原</h6>
+              <p>The exact immunogen used to generate this antibody is proprietary information.</p>
+            </div>
+            <div>
+              <h6 id="特异性">特异性</h6>
+              <p>&#x3C;p>Expression levels of the target protein vary between different tissue/cell lines and in some cases induction may be required before a signal is observed.&#x3C;/p></p>
+            </div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="related-products reduced-width">
+          <div>
+            <div>
+              <h3 id="替代产品">替代产品</h3>
+            </div>
+            <div>
+              <h5 id="primary-antibodies">Primary Antibodies</h5>
+              <p>AB227443</p>
+              <p><a href="/products/primary-antibodies/p21-antibody-ab227443">Anti-p21 antibody</a></p>
+              <p></p>
+              <p><em>Lab Essentials</em></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/p21-antibody-ab227443--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img4068.jpg" alt="Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-p21 antibody (AB227443)" loading="lazy">
+              </p>
+              <ul>
+                <li>0</li>
+                <li>1</li>
+              </ul>
+            </div>
+            <div>
+              <h5 id="primary-antibodies-1">Primary Antibodies</h5>
+              <p>AB220206</p>
+              <p><a href="/products/primary-antibodies/p21-antibody-cip1-823-ab220206">Anti-p21 antibody [CIP1/823]</a></p>
+              <p></p>
+              <p><em>KO Validated|Lab Essentials</em></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/p21-antibody-cip1-823-ab220206--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img140449.jpg" alt="Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-p21 antibody [CIP1/823] (AB220206)" loading="lazy">
+              </p>
+              <ul>
+                <li>0</li>
+                <li>0</li>
+              </ul>
+            </div>
+            <div>
+              <h5 id="primary-antibodies-2">Primary Antibodies</h5>
+              <p>AB47300</p>
+              <p><a href="/products/primary-antibodies/p21-phospho-t145-antibody-ab47300">Anti-p21 (phospho T145) antibody</a></p>
+              <p></p>
+              <p><em>Lab Essentials</em></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/p21-phospho-t145-antibody-ab47300--immunocytochemistry-immunofluorescence-img111440.jpg" alt="Immunocytochemistry/ Immunofluorescence - Anti-p21 (phospho T145) antibody (AB47300)" loading="lazy">
+              </p>
+              <ul>
+                <li>4</li>
+                <li>1</li>
+              </ul>
+            </div>
+            <div>
+              <h5 id="primary-antibodies-3">Primary Antibodies</h5>
+              <p>AB107099</p>
+              <p><a href="/products/primary-antibodies/p21-antibody-hugo291-ab107099">Anti-p21 antibody [HUGO291]</a></p>
+              <p></p>
+              <p><em>BOND RX™ Validated|Lab Essentials|Recombinant</em></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/p21-antibody-hugo291-ab107099--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img129729.jpg" alt="Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-p21 antibody [HUGO291] (AB107099)" loading="lazy">
+              </p>
+              <ul>
+                <li>3</li>
+                <li>4</li>
+              </ul>
+            </div>
+            <div>
+              <h5 id="primary-antibodies-4">Primary Antibodies</h5>
+              <p>AB109199</p>
+              <p><a href="/products/primary-antibodies/p21-antibody-epr3993-ab109199">Anti-p21 antibody [EPR3993]</a></p>
+              <p></p>
+              <p><em>20ul selling size|KO Validated|RabMAb|Recombinant|Lab Essentials</em></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/p21-antibody-epr3993-ab109199--western-blot-img181580.jpg" alt="Western blot - Anti-p21 antibody [EPR3993] (AB109199)" loading="lazy">
+              </p>
+              <ul>
+                <li>4</li>
+                <li>12</li>
+              </ul>
+            </div>
+            <div>
+              <h5 id="primary-antibodies-5">Primary Antibodies</h5>
+              <p>AB188224</p>
+              <p><a href="/products/primary-antibodies/p21-antibody-epr18021-ab188224">Anti-p21 antibody [EPR18021]</a></p>
+              <p></p>
+              <p><em>BOND RX™ Validated|RabMAb|Recombinant|Lab Essentials|20ul selling size</em></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/p21-antibody-epr18021-ab188224--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img98501.jpg" alt="Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-p21 antibody [EPR18021] (AB188224)" loading="lazy">
+              </p>
+              <ul>
+                <li>5</li>
+                <li>11</li>
+              </ul>
+            </div>
+            <div>
+              <h5 id="primary-antibodies-6">Primary Antibodies</h5>
+              <p>AB215971</p>
+              <p><a href="/products/primary-antibodies/p21-antibody-epr3993-bsa-and-azide-free-ab215971">Anti-p21 antibody [EPR3993] - BSA and Azide free</a></p>
+              <p></p>
+              <p><em>RabMAb|Recombinant|KO Validated</em></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/p21-antibody-epr3993-bsa-and-azide-free-ab215971--western-blot-img96607.jpg" alt="Western blot - Anti-p21 antibody [EPR3993] - BSA and Azide free (AB215971)" loading="lazy">
+              </p>
+              <ul>
+                <li>0</li>
+                <li>0</li>
+              </ul>
+            </div>
+            <div>
+              <h5 id="primary-antibodies-7">Primary Antibodies</h5>
+              <p>AB212247</p>
+              <p><a href="/products/primary-antibodies/p21-antibody-cip1-823-bsa-and-azide-free-ab212247">Anti-p21 antibody [CIP1/823] - BSA and Azide free</a></p>
+              <p></p>
+              <p><em>KO Validated</em></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/p21-antibody-cip1-823-bsa-and-azide-free-ab212247--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img141184.jpg" alt="Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-p21 antibody [CIP1/823] - BSA and Azide free (AB212247)" loading="lazy">
+              </p>
+              <ul>
+                <li>0</li>
+                <li>0</li>
+              </ul>
+            </div>
+            <div>
+              <h5 id="primary-antibodies-8">Primary Antibodies</h5>
+              <p>AB232512</p>
+              <p><a href="/products/primary-antibodies/p21-antibody-epr18021-bsa-and-azide-free-ab232512">Anti-p21 antibody [EPR18021] - BSA and Azide free</a></p>
+              <p></p>
+              <p><em>BOND RX™ Validated|RabMAb|Recombinant</em></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/p21-antibody-epr18021-bsa-and-azide-free-ab232512--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img120883.jpg" alt="Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-p21 antibody [EPR18021] - BSA and Azide free (AB232512)" loading="lazy">
+              </p>
+              <ul>
+                <li>4</li>
+                <li>2</li>
+              </ul>
+            </div>
+          </div>
+          <div>
+            <div>
+              <h3 id="搭配使用产品">搭配使用产品</h3>
+            </div>
+            <div>
+              <h5 id="assay-kits">Assay Kits</h5>
+              <p>AB214658</p>
+              <p><a href="/products/elisa-kits/human-p21-elisa-kit-ab214658">Human p21 ELISA Kit</a></p>
+              <p></p>
+              <p><em>Recombinant|SimpleStep</em></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/human-p21-elisa-kit-ab214658--elisa-img447851.jpg" alt="ELISA - Human p21 ELISA Kit (AB214658)" loading="lazy">
+              </p>
+              <ul>
+                <li>0</li>
+                <li>0</li>
+              </ul>
+            </div>
+            <div>
+              <h5 id="primary-antibodies-9">Primary Antibodies</h5>
+              <p>AB108349</p>
+              <p><a href="/products/primary-antibodies/cdkn2a-p16ink4a-antibody-epr1473-c-terminal-ab108349">Anti-CDKN2A/p16INK4a antibody [EPR1473] - C-terminal</a></p>
+              <p></p>
+              <p><em>BOND RX™ Validated|20ul selling size|KO Validated|RabMAb|Recombinant</em></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/cdkn2a-p16ink4a-antibody-epr1473-c-terminal-ab108349--flow-cytometry-intracellular-img421235.jpg" alt="Flow Cytometry (Intracellular) - Anti-CDKN2A/p16INK4a antibody [EPR1473] - C-terminal (AB108349)" loading="lazy">
+              </p>
+              <ul>
+                <li>4</li>
+                <li>7</li>
+              </ul>
+            </div>
+            <div>
+              <h5 id="primary-antibodies-10">Primary Antibodies</h5>
+              <p>AB1101</p>
+              <p><a href="/products/primary-antibodies/p53-antibody-do-1-ab1101">Anti-p53 antibody [DO-1]</a></p>
+              <p></p>
+              <p><em>BOND RX™ Validated|KO Validated|Lab Essentials</em></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/p53-antibody-do-1-ab1101--western-blot-img406981.jpg" alt="Western blot - Anti-p53 antibody [DO-1] (AB1101)" loading="lazy">
+              </p>
+              <ul>
+                <li>4</li>
+                <li>14</li>
+              </ul>
+            </div>
+            <div>
+              <h5 id="primary-antibodies-11">Primary Antibodies</h5>
+              <p>AB184787</p>
+              <p><a href="/products/primary-antibodies/caspase-3-antibody-epr18297-ab184787">Anti-Caspase-3 antibody [EPR18297]</a></p>
+              <p></p>
+              <p><em>20ul selling size|RabMAb|Recombinant|KO Validated</em></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/caspase-3-antibody-epr18297-ab184787--immunohistochemistry-formalin-pfa-fixed-paraffin-embedded-sections-img134695.jpg" alt="Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections) - Anti-Caspase-3 antibody [EPR18297] (AB184787)" loading="lazy">
+              </p>
+              <ul>
+                <li>3</li>
+                <li>3</li>
+              </ul>
+            </div>
+            <div>
+              <h5 id="primary-antibodies-12">Primary Antibodies</h5>
+              <p>AB108357</p>
+              <p><a href="/products/primary-antibodies/cdk4-antibody-epr4513-32-7-ab108357">Anti-Cdk4 antibody [EPR4513-32-7]</a></p>
+              <p></p>
+              <p><em>20ul selling size|RabMAb|Recombinant|KO Validated</em></p>
+              <p></p>
+              <p>
+                <img src="https://content.abcam.com/products/images/cdk4-antibody-epr4513-32-7-ab108357--flow-cytometry-intracellular-img6317.jpg" alt="Flow Cytometry (Intracellular) - Anti-Cdk4 antibody [EPR4513-32-7] (AB108357)" loading="lazy">
+              </p>
+              <ul>
+                <li>5</li>
+                <li>1</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-reactivity reduced-width">
+          <div>
+            <div>
+              <h3 id="反应性数据">反应性数据</h3>
+            </div>
+          </div>
+          <div>
+            <div>{ "title": "Reactivity Data", "filters": { "stats": ["", "Species", "Dilution Info", "Notes"], "tabs": { "all-applications": {"fullname" : "All Applications", "shortname": "All Applications"}, "IHCP" : {"fullname" : "Immunohistochemistry (Formalin/PFA-fixed paraffin-embedded sections)", "shortname":"IHC-P"}, "IP" : {"fullname" : "Immunoprecipitation", "shortname":"IP"}, "WB" : {"fullname" : "Western blot", "shortname":"WB"}, "ICCIF" : {"fullname" : "Immunocytochemistry/ Immunofluorescence", "shortname":"ICC/IF"}, "FlowCytIntra" : {"fullname" : "Flow Cytometry (Intracellular)", "shortname":"Flow Cyt (Intra)"} }, "product-promise": { "all": "all", "testedAndGuaranteed": "tested", "guaranteed": "expected", "predicted": "predicted", "notRecommended": "not-recommended" } }, "values": { "Human": { "IHCP-species-checked": "testedAndGuaranteed", "IHCP-species-dilution-info": "1/100 - 1/250", "IHCP-species-notes": "&#x3C;p>&#x3C;/p> Perform heat-mediated antigen retrieval before commencing with IHC staining protocol.", "IP-species-checked": "testedAndGuaranteed", "IP-species-dilution-info": "1/10 - 1/100", "IP-species-notes": "&#x3C;p>&#x3C;/p>", "WB-species-checked": "testedAndGuaranteed", "WB-species-dilution-info": "1/1000 - 1/10000", "WB-species-notes": "&#x3C;p>&#x3C;/p>", "ICCIF-species-checked": "testedAndGuaranteed", "ICCIF-species-dilution-info": "1/1000", "ICCIF-species-notes": "&#x3C;p>&#x3C;/p>", "FlowCytIntra-species-checked": "testedAndGuaranteed", "FlowCytIntra-species-dilution-info": "1/100", "FlowCytIntra-species-notes": "&#x3C;p>&#x3C;/p>" } } }</div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-notes reduced-width">
+          <div>
+            <div>
+              <h3 id="产品详情">产品详情</h3>
+            </div>
+          </div>
+          <div>
+            <div>
+              <p>Anti-p21 antibody [EPR362] (ab109520) was developed by Abcam using patented rabbit monoclonal antibody technology and is validated for use in Flow Cyt (Intra), ICC/IF, IHC-P, IP and WB.<br><br>Anti-p21 antibody [EPR362] (ab109520) was first used in a scientific publication in 2014 and has been cited over 391 times in peer reviewed journals. It's performance in Western Blot in human samples is trusted by the scientific community.<br><br>Abcam's high quality manufacturing and validation processes ensure Anti-p21 antibody [EPR362] (ab109520) has high sensitivity and specificity alongside high lot-to-lot consistency and reproducibility.<br><br>The specificity of Anti-p21 antibody [EPR362] (ab109520) has been confirmed by Western Blot testing in p21 knockout HeLa cells (<a href="/products/cell-lines/human-cdkn1a-knockout-hela-cell-line-ab255349">ab255349</a>).<br><br>Anti-p21 antibody [EPR362] (ab109520) has 13 independent reviews from customers.<br><br>Anti-p21 antibody [EPR362] (ab109520) specifically detects p21 (UniProt ID: P38936; Molecular weight: 18kDa) and is sold in a convenient trial size to enable initial testing (20 µL) and larger sizes for subsequent scaling up experiments (100 µL and 1 mL).<br><br>Conjugation-ready, carrier free format available for antibody clone EPR362 - <a href="/products/primary-antibodies/p21-antibody-epr362-bsa-and-azide-free-ab218311">ab218311</a>.<br><br>Antibody clone EPR362 is also available pre-conjugated to a variety of labels for your convenience - Alexa Fluor<sup>®</sup> 488 (<a href="/products/primary-antibodies/alexa-fluor-488-p21-antibody-epr362-ab282187">ab282187</a>).<br><br>p21 is a cyclin-dependent kinase inhibitor that regulates cell cycle progression, promoting cell cycle arrest in response to DNA damage. It plays a dual role in oncology by both suppressing tumor growth through cell cycle inhibition and contributing to cancer progression when localized in the cytoplasm.</p>
+              <p><strong>Patented technology</strong><br>Our RabMAb<sup>®</sup> technology is a patented hybridoma-based technology for making rabbit monoclonal antibodies. For details on our patents, please refer to <a href="/legal/rabmab-patents">RabMAb<sup>®</sup> patents</a>.</p>
+              <p><strong>What are the advantages of a recombinant monoclonal antibody?</strong><br>This product is a recombinant monoclonal antibody, which offers several advantages including:</p>
+              <ul>
+                <li>- High batch-to-batch consistency and reproducibility</li>
+                <li>- Improved sensitivity and specificity</li>
+                <li>- Long-term security of supply</li>
+                <li>- Animal-free batch production</li>
+              </ul>
+              <p>For more information, read more on <a href="/products/primary-antibodies/monoclonal-recombinant-antibodies/recombinant-antibodies">recombinant antibodies</a>.</p>
+            </div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-storage-info reduced-width">
+          <div>
+            <div>
+              <h3 id="性能和储存信息">性能和储存信息</h3>
+            </div>
+          </div>
+          <div>
+            <div>
+              <h5 id="形式">形式</h5>
+            </div>
+            <div>Liquid</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="纯化工艺">纯化工艺</h5>
+            </div>
+            <div>Affinity purification Protein A</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="存储溶液">存储溶液</h5>
+            </div>
+            <div>pH: 7.2 - 7.4 Preservative: 0.01% Sodium azide Constituents: PBS, 40% Glycerol (glycerin, glycerine), 0.05% BSA</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="运输条件">运输条件</h5>
+            </div>
+            <div>Conditional Ambient</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="推荐的短期储存时间">推荐的短期储存时间</h5>
+            </div>
+            <div>1-2 weeks</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="推荐的短期储存条件">推荐的短期储存条件</h5>
+            </div>
+            <div>+4°C</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="推荐的长期储存条件">推荐的长期储存条件</h5>
+            </div>
+            <div>-20°C</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="分装信息">分装信息</h5>
+            </div>
+            <div>Upon delivery aliquot</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="储存信息">储存信息</h5>
+            </div>
+            <div>Stable for 12 months at -20°C</div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-supplementary-info reduced-width">
+          <div>
+            <div>
+              <h3 id="补充信息">补充信息</h3>
+              <p>This supplementary information is collated from multiple sources and compiled automatically.</p>
+            </div>
+          </div>
+          <div>
+            <div>The p21 protein also known as CDKN1A is an important regulator of cell cycle progression. It acts as a cyclin-dependent kinase inhibitor where it binds to and inhibits the activity of cyclin-CDK2 or -CDK4 complexes. The molecular weight of p21 is approximately 21 kDa. Cellular expression of p21 is diverse; it occurs in various tissues reflecting its broad role in maintaining cell cycle control. This protein's expression level is often assessed using techniques such as p21 western blotting p21 ELISA and p21 IHC staining.</div>
+          </div>
+          <div>
+            <div>
+              <h5 id="biological-function-summary">Biological function summary</h5>
+              <p>P21 plays a critical role in cell cycle regulation and DNA damage response. It associates with the p53 tumor suppressor protein forming an essential part of the p53 signaling pathway under stress conditions. p21 arrests cells in G1 phase allowing DNA repair or leading to cellular senescence. Through these mechanisms p21 integrates signals from stress and damage emphasizing its importance as a mediator in cellular checkpoint control.</p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <h5 id="pathways">Pathways</h5>
+              <p>P21 is closely involved in the p53 and the Transforming Growth Factor-beta (TGF-β) signaling pathways. This integration helps in transmitting growth-inhibitory signals. p21 interacts with proteins such as p53 and cyclins ensuring precise regulation of the cell cycle and growth arrest when necessary. Triggered by p53 activation p21 contributes to preventing undisturbed cell proliferation acting as a safeguard against tumor formation.</p>
+            </div>
+          </div>
+          <div>
+            <div>P21's deregulation associates with cancer and age-related diseases. Its impairment is a common feature in many cancers often linked with defects in the p53 pathway. Reduced p21 expression can contribute to unchecked cell division and tumor progression. Moreover in age-related diseases p21's role in promoting cellular senescence connects it with degenerative conditions. The intricate relationship between p21 and proteins such as p53 and cyclins highlights its potential as a therapeutic target for these disorders.</div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-protocols reduced-width">
+          <div>
+            <div>
+              <h3 id="产品实验方案">产品实验方案</h3>
+            </div>
+          </div>
+          <div>
+            <div>For this product, it's our understanding that no specific protocols are required. You can visit:</div>
+            <div>
+              <ul>
+                <li>Visit the <a href="/technical-resources/protocols">General protocols</a></li>
+                <li>Visit the <a href="/technical-resources/troubleshooting">Troubleshooting</a></li>
+              </ul>
+            </div>
+          </div>
+          <div>
+            <div></div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-target-data reduced-width">
+          <div>
+            <div>
+              <h3 id="靶点信息">靶点信息</h3>
+            </div>
+          </div>
+          <div>
+            <div>Plays an important role in controlling cell cycle progression and DNA damage-induced G2 arrest (PubMed : 9106657). Involved in p53/TP53 mediated inhibition of cellular proliferation in response to DNA damage. Also involved in p53-independent DNA damage-induced G2 arrest mediated by CREB3L1 in astrocytes and osteoblasts (By similarity). Binds to and inhibits cyclin-dependent kinase activity, preventing phosphorylation of critical cyclin-dependent kinase substrates and blocking cell cycle progression. Functions in the nuclear localization and assembly of cyclin D-CDK4 complex and promotes its kinase activity towards RB1. At higher stoichiometric ratios, inhibits the kinase activity of the cyclin D-CDK4 complex. Inhibits DNA synthesis by DNA polymerase delta by competing with POLD3 for PCNA binding (PubMed : 11595739). Negatively regulates the CDK4- and CDK6-driven phosphorylation of RB1 in keratinocytes, thereby resulting in the release of E2F1 and subsequent transcription of E2F1-driven G1/S phase promoting genes (By similarity).</div>
+          </div>
+          <div>
+            <div><a href="/targets/cdkn1a/21611">See full target information CDKN1A</a></div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-publications reduced-width">
+          <div>
+            <div>
+              <h3 id="文献-555">文献 (555)</h3>
+              <p>Recent publications for all applications. Explore the <a href="/products/publications?productId=ab109520">full list</a> and refine your search</p>
+            </div>
+          </div>
+          <div>
+            <div>
+              <p>Cancer cell international 25:325 <a href="https://www.ncbi.nlm.nih.gov/pubmed/41044576?dopt=Abstract">PubMed41044576</a></p>
+              <p>2025</p>
+            </div>
+            <div>Kaempferol triggers cellular senescence via CDK1 ubiquitination in HCC cells.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Damin Liang,Min Tian,Guomei Hu,Yu Zhang,Lunyou Zhang,Juqi Chen,Xin Shen,Huayong Jian,Peng Tian,Tingchao Li,Xiaoju Cheng</div>
+          </div>
+          <div>
+            <div>
+              <p>Stem cell research &#x26; therapy 16:526 <a href="https://www.ncbi.nlm.nih.gov/pubmed/41024282?dopt=Abstract">PubMed41024282</a></p>
+              <p>2025</p>
+            </div>
+            <div>MSCs-derived HGF alleviates senescence after AKI by modulating mitoSTAT3-controlled copper flux and respiration.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Kaiting Zhuang,Wenjuan Wang,Cheng Xu,Siyang Wang,Yuhao Chen,Yingjie Zhang,Yanjun Liang,Xumin Zheng,Xiangmei Chen,Zhe Feng,Guangyan Cai</div>
+          </div>
+          <div>
+            <div>
+              <p>Histology and histopathology 40:1985-2009 <a href="https://www.ncbi.nlm.nih.gov/pubmed/40959856?dopt=Abstract">PubMed40959856</a></p>
+              <p>2025</p>
+            </div>
+            <div>Differential expression of ferroptosis markers, circadian regulators, KLOTHO, and classical tumor suppressors in colorectal cancer according to tumor stage: Influence of age, anatomical location, and correlation patterns.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Miguel A Saez,Cielo Garcia-Montero,Oscar Fraile-Martinez,Ana M Minaya-Bravo,Diego Liviu Boaru,Diego De Leon-Oliva,Patricia De Castro-Martinez,Majd N Michael Alhaddadin,Silvestra Barrena-Blázquez,Laura Lopez-Gonzalez,Luis G Guijarro,Natalio Garcia-Honduvilla,Víctor Roberto Baena Romero,Carlos Daniel Padilla Ansala,Mar Royuela,María Del Val Toledo Lobo,Leonel Pekarek,Roberto Fernández-Baillo Gallego de la Sacristana,Mauricio Hernández-Fernández,Montserrat Chao Crecente,Melchor Alvarez-Mon,Raul Diaz-Pedrero,Miguel A Ortega</div>
+          </div>
+          <div>
+            <div>
+              <p>Open life sciences 20:20251151 <a href="https://www.ncbi.nlm.nih.gov/pubmed/40822973?dopt=Abstract">PubMed40822973</a></p>
+              <p>2025</p>
+            </div>
+            <div>Inhibiting CXCR6 promotes senescence of activated hepatic stellate cells with limited proinflammatory SASP to attenuate hepatic fibrosis.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Liqin Sheng,Yiming Wu,Fei Shen,Chenzhou Xu</div>
+          </div>
+          <div>
+            <div>
+              <p>International journal of molecular sciences 26: <a href="https://www.ncbi.nlm.nih.gov/pubmed/40806270?dopt=Abstract">PubMed40806270</a></p>
+              <p>2025</p>
+            </div>
+            <div>Chemosensitizer Effects of Cisplatin- and 5-Fluorouracil-Treated Hepatocellular Carcinomas by Lidocaine.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Teng-Wei Chen,Hsiu-Lung Fan,Shu-Ting Liu,Shih-Ming Huang</div>
+          </div>
+          <div>
+            <div>
+              <p>Frontiers in pharmacology 16:1588722 <a href="https://www.ncbi.nlm.nih.gov/pubmed/40771929?dopt=Abstract">PubMed40771929</a></p>
+              <p>2025</p>
+            </div>
+            <div>Dual PI3K/mTOR inhibitor NVP-BEZ235 induces cell cycle arrest via autophagy mediated protein degradation of RPL19 in nephroblastoma cell.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Yan Gao,Xinran Xing,Ruizhi Cai,Dong Liu,Qili Feng,Jiaqi Luo,Yongzhao Zhu,Zeli Su</div>
+          </div>
+          <div>
+            <div>
+              <p>Science advances 11:eadv4238 <a href="https://www.ncbi.nlm.nih.gov/pubmed/40712009?dopt=Abstract">PubMed40712009</a></p>
+              <p>2025</p>
+            </div>
+            <div>Genetically engineered chondrocyte-mimetic nanoplatform attenuates osteoarthritis by blocking IL-1β and restoring sirtuin-3.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Caifeng Deng,Liukang Yu,Xuan Zhao,Yuxiao Chen,Jiabin Mei,Jie Wei,Xiaoyuan Chen,Guanghua Lei,Chao Zeng</div>
+          </div>
+          <div>
+            <div>
+              <p>American journal of translational research 17:4187-4197 <a href="https://www.ncbi.nlm.nih.gov/pubmed/40672597?dopt=Abstract">PubMed40672597</a></p>
+              <p>2025</p>
+            </div>
+            <div>Sirtuin 3 modulation by high phosphates: a potential mechanism in muscle aging and sarcopenia.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Chao Xu,Ling Xiong,Junhu Chen,Qingcheng Liu,Fang Wang,Xianxian Fu,Juan Huo,Yufei Bu,Shiyu Chen,Qian Liu</div>
+          </div>
+          <div>
+            <div>
+              <p>Frontiers in bioengineering and biotechnology 13:1570270 <a href="https://www.ncbi.nlm.nih.gov/pubmed/40635690?dopt=Abstract">PubMed40635690</a></p>
+              <p>2025</p>
+            </div>
+            <div>Development and application of a stepwise-assembled modular biomimetic lung chip for analyzing formaldehyde-induced cellular ferroptosis.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Siyu Chen,Zezhi Li,Quanping Yan,Chenfeng Hua,Pingping Shang,Kejian Liu,Junwei Zhao,Guangxiang Jin,Xiang Li,Fuwei Xie</div>
+          </div>
+          <div>
+            <div>
+              <p>Oncology research 33:1695-1708 <a href="https://www.ncbi.nlm.nih.gov/pubmed/40612863?dopt=Abstract">PubMed40612863</a></p>
+              <p>2025</p>
+            </div>
+            <div>Correlation of senescence-related gene FEN1 on neuroblastoma progression and cisplatin chemotherapy sensitivity.</div>
+            <div>
+              <p>Applications</p>
+              <p>Unspecified application</p>
+              <p>Species</p>
+              <p>Unspecified reactive species</p>
+            </div>
+            <div>Youyang Hu,Yishu Luo,Tianyue Xie,Yuehua Chen,Jun Zhao,Weichao Ji,Zhiwei Yan,Sitong Qiu,Kexin Gao,Haixia Zhu,Limin Ma,Qiyou Yin</div>
+          </div>
+          <div>
+            <div><a href="/products/publications?productId=ab109520">View all publications</a></div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="customer-reviews reduced-width">
+          <div>
+            <div></div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>left-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-buybox">
+          <div>
+            <div></div>
+          </div>
+        </div>
+        <div class="product-downloads">
+          <div>
+            <div></div>
+          </div>
+        </div>
+        <div class="section-metadata">
+          <div>
+            <div>style</div>
+            <div>right-column</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="recently-viewed">
+          <div>
+            <div></div>
+          </div>
+        </div>
+        <div class="product-pricing hidden">
+          <div>
+            <div>Price: Starts from ¥2242</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="product-promise reduced-width">
+          <div>
+            <div>
+              <h3 id="abcam-product-promise">Abcam Product Promise</h3>
+            </div>
+          </div>
+          <div>
+            <div>我们致力于为您的研究提供高质量的试剂，为您科研的每一步提供支持。若我们的产品未能达到预期性能，我们向您提供 Abcam Product Promise 保障。</div>
+            <div>详情请参阅我们的<a href="/legal/product-promise-terms-conditions">条款与条件。</a></div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <p>Please note: All products are 'FOR RESEARCH USE ONLY. NOT FOR USE IN DIAGNOSTIC OR THERAPEUTIC PROCEDURES'.</p>
+        <p>For licensing inquiries, please contact partnerships@abcam.com</p>
+      </div>
+    </main>
+    <footer></footer>
+  </body>
+</html>
